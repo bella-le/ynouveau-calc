@@ -1,0 +1,2022 @@
+{
+"firstimpression": {
+"name": "First Impression",
+"type": "Bug",
+"category": "Physical"
+},
+"pounce": {
+"name": "Pounce",
+"type": "Bug",
+"category": "Physical"
+},
+"silktrap": {
+"name": "Silk Trap",
+"type": "Bug",
+"category": "Status"
+},
+"obstruct": {
+"name": "Obstruct",
+"type": "Dark",
+"category": "Status"
+},
+"breakingswipe": {
+"name": "Breaking Swipe",
+"type": "Dragon",
+"category": "Physical"
+},
+"zingzap": {
+"name": "Zing Zap",
+"type": "Electric",
+"category": "Physical"
+},
+"spiritbreak": {
+"name": "Spirit Break",
+"type": "Fairy",
+"category": "Physical"
+},
+"bodypress": {
+"name": "Body Press",
+"type": "Fighting",
+"category": "Physical"
+},
+"bitterblade": {
+"name": "Bitter Blade",
+"type": "Fire",
+"category": "Physical"
+},
+"burningbulwark": {
+"name": "Burning Bulwark",
+"type": "Fire",
+"category": "Status"
+},
+"firelash": {
+"name": "Fire Lash",
+"type": "Fire",
+"category": "Physical"
+},
+"dualwingbeat": {
+"name": "Dual Wingbeat",
+"type": "Flying",
+"category": "Physical"
+},
+"solarblade": {
+"name": "Solar Blade",
+"type": "Grass",
+"category": "Physical"
+},
+"strengthsap": {
+"name": "Strength Sap",
+"type": "Grass",
+"category": "Status"
+},
+"trailblaze": {
+"name": "Trailblaze",
+"type": "Grass",
+"category": "Physical"
+},
+"tropkick": {
+"name": "Trop Kick",
+"type": "Grass",
+"category": "Physical"
+},
+"headlongrush": {
+"name": "Headlong Rush",
+"type": "Ground",
+"category": "Physical"
+},
+"scorchingsands": {
+"name": "Scorching Sands",
+"type": "Ground",
+"category": "Special"
+},
+"icehammer": {
+"name": "Ice Hammer",
+"type": "Ice",
+"category": "Physical"
+},
+"banefulbunker": {
+"name": "Baneful Bunker",
+"type": "Poison",
+"category": "Status"
+},
+"esperwing": {
+"name": "Esper Wing",
+"type": "Psychic",
+"category": "Special"
+},
+"psychicfangs": {
+"name": "Psychic Fangs",
+"type": "Psychic",
+"category": "Physical"
+},
+"psychicterrain": {
+"name": "Psychic Terrain",
+"type": "Psychic",
+"category": "Status"
+},
+"accelerock": {
+"name": "Accelerock",
+"type": "Rock",
+"category": "Physical"
+},
+"smartstrike": {
+"name": "Smart Strike",
+"type": "Steel",
+"category": "Physical"
+},
+"steelbeam": {
+"name": "Steel Beam",
+"type": "Steel",
+"category": "Special"
+},
+"aquacutter": {
+"name": "Aqua Cutter",
+"type": "Water",
+"category": "Physical"
+},
+"aquastep": {
+"name": "Aqua Step",
+"type": "Water",
+"category": "Physical"
+},
+"chillingwater": {
+"name": "Chilling Water",
+"type": "Water",
+"category": "Special"
+},
+"flipturn": {
+"name": "Flip Turn",
+"type": "Water",
+"category": "Physical"
+},
+"lifedew": {
+"name": "Life Dew",
+"type": "Water",
+"category": "Status"
+},
+"wavecrash": {
+"name": "Wave Crash",
+"type": "Water",
+"category": "Physical"
+},
+"scorchingswarm": {
+"name": "Scorching Swarm",
+"type": "Bug",
+"category": "Special"
+},
+"doom": {
+"name": "Doom",
+"type": "Dark",
+"category": "Special"
+},
+"gloom": {
+"name": "Gloom",
+"type": "Dark",
+"category": "Special"
+},
+"twilightterrain": {
+"name": "Twilight Terrain",
+"type": "Dark",
+"category": "Status"
+},
+"viciousbeating": {
+"name": "Vicious Beating",
+"type": "Dark",
+"category": "Physical"
+},
+"wearygaze": {
+"name": "Weary Gaze",
+"type": "Dark",
+"category": "Special"
+},
+"boltkick": {
+"name": "Bolt Kick",
+"type": "Electric",
+"category": "Physical"
+},
+"tussle": {
+"name": "Tussle",
+"type": "Fairy",
+"category": "Physical"
+},
+"vacuumburst": {
+"name": "Vacuum Burst",
+"type": "Fighting",
+"category": "Special"
+},
+"haunt": {
+"name": "Haunt",
+"type": "Ghost",
+"category": "Special"
+},
+"soulcleave": {
+"name": "Soul Cleave",
+"type": "Ghost",
+"category": "Physical"
+},
+"chromacrash": {
+"name": "Chroma Crash",
+"type": "Normal",
+"category": "Physical"
+},
+"exhaust": {
+"name": "Exhaust",
+"type": "Psychic",
+"category": "Status"
+},
+"fatesflourish": {
+"name": "Fate's Flourish",
+"type": "Psychic",
+"category": "Physical"
+},
+"psysmack": {
+"name": "Psysmack",
+"type": "Psychic",
+"category": "Physical"
+},
+"meteor": {
+"name": "Meteor",
+"type": "Rock",
+"category": "Special"
+},
+"pebblespray": {
+"name": "Pebble Spray",
+"type": "Rock",
+"category": "Special"
+},
+"disassemble": {
+"name": "Disassemble",
+"type": "Steel",
+"category": "Special"
+},
+"infestation": {
+"name": "Infestation",
+"type": "Bug",
+"category": "Special"
+},
+"fellstinger": {
+"name": "Fell Stinger",
+"type": "Bug",
+"category": "Physical"
+},
+"furycutter": {
+"name": "Fury Cutter",
+"type": "Bug",
+"category": "Physical"
+},
+"leechlife": {
+"name": "Leech Life",
+"type": "Bug",
+"category": "Physical"
+},
+"megahorn": {
+"name": "Megahorn",
+"type": "Bug",
+"category": "Physical"
+},
+"pinmissile": {
+"name": "Pin Missile",
+"type": "Bug",
+"category": "Physical"
+},
+"silverwind": {
+"name": "Silver Wind",
+"type": "Bug",
+"category": "Special"
+},
+"twineedle": {
+"name": "Twineedle",
+"type": "Bug",
+"category": "Physical"
+},
+"uturn": {
+"name": "U-turn",
+"type": "Bug",
+"category": "Physical"
+},
+"xscissor": {
+"name": "X-Scissor",
+"type": "Bug",
+"category": "Physical"
+},
+"darkpulse": {
+"name": "Dark Pulse",
+"type": "Dark",
+"category": "Special"
+},
+"nightdaze": {
+"name": "Night Daze",
+"type": "Dark",
+"category": "Special"
+},
+"nightslash": {
+"name": "Night Slash",
+"type": "Dark",
+"category": "Physical"
+},
+"snarl": {
+"name": "Snarl",
+"type": "Dark",
+"category": "Special"
+},
+"suckerpunch": {
+"name": "Sucker Punch",
+"type": "Dark",
+"category": "Physical"
+},
+"dracometeor": {
+"name": "Draco Meteor",
+"type": "Dragon",
+"category": "Special"
+},
+"dragonclaw": {
+"name": "Dragon Claw",
+"type": "Dragon",
+"category": "Physical"
+},
+"dragonpulse": {
+"name": "Dragon Pulse",
+"type": "Dragon",
+"category": "Special"
+},
+"dragonrush": {
+"name": "Dragon Rush",
+"type": "Dragon",
+"category": "Physical"
+},
+"dragontail": {
+"name": "Dragon Tail",
+"type": "Dragon",
+"category": "Physical"
+},
+"dualchop": {
+"name": "Dual Chop",
+"type": "Dragon",
+"category": "Physical"
+},
+"roaroftime": {
+"name": "Roar of Time",
+"type": "Dragon",
+"category": "Special"
+},
+"spacialrend": {
+"name": "Spacial Rend",
+"type": "Dragon",
+"category": "Special"
+},
+"chargebeam": {
+"name": "Charge Beam",
+"type": "Electric",
+"category": "Special"
+},
+"electroweb": {
+"name": "Electroweb",
+"type": "Electric",
+"category": "Special"
+},
+"nuzzle": {
+"name": "Nuzzle",
+"type": "Electric",
+"category": "Special"
+},
+"paraboliccharge": {
+"name": "Parabolic Charge",
+"type": "Electric",
+"category": "Special"
+},
+"thunder": {
+"name": "Thunder",
+"type": "Electric",
+"category": "Special"
+},
+"thunderfang": {
+"name": "Thunder Fang",
+"type": "Electric",
+"category": "Physical"
+},
+"voltswitch": {
+"name": "Volt Switch",
+"type": "Electric",
+"category": "Special"
+},
+"wildcharge": {
+"name": "Wild Charge",
+"type": "Electric",
+"category": "Physical"
+},
+"zapcannon": {
+"name": "Zap Cannon",
+"type": "Electric",
+"category": "Special"
+},
+"disarmingvoice": {
+"name": "Disarming Voice",
+"type": "Fairy",
+"category": "Special"
+},
+"drainingkiss": {
+"name": "Draining Kiss",
+"type": "Fairy",
+"category": "Special"
+},
+"lightofruin": {
+"name": "Light of Ruin",
+"type": "Fairy",
+"category": "Special"
+},
+"playrough": {
+"name": "Play Rough",
+"type": "Fairy",
+"category": "Physical"
+},
+"armthrust": {
+"name": "Arm Thrust",
+"type": "Fighting",
+"category": "Physical"
+},
+"brickbreak": {
+"name": "Brick Break",
+"type": "Fighting",
+"category": "Physical"
+},
+"circlethrow": {
+"name": "Circle Throw",
+"type": "Fighting",
+"category": "Physical"
+},
+"crosschop": {
+"name": "Cross Chop",
+"type": "Fighting",
+"category": "Physical"
+},
+"flyingpress": {
+"name": "Flying Press",
+"type": "Fighting",
+"category": "Physical"
+},
+"focusblast": {
+"name": "Focus Blast",
+"type": "Fighting",
+"category": "Special"
+},
+"hammerarm": {
+"name": "Hammer Arm",
+"type": "Fighting",
+"category": "Physical"
+},
+"poweruppunch": {
+"name": "Power-Up Punch",
+"type": "Fighting",
+"category": "Physical"
+},
+"rocksmash": {
+"name": "Rock Smash",
+"type": "Fighting",
+"category": "Physical"
+},
+"skyuppercut": {
+"name": "Sky Uppercut",
+"type": "Fighting",
+"category": "Physical"
+},
+"submission": {
+"name": "Submission",
+"type": "Fighting",
+"category": "Physical"
+},
+"triplekick": {
+"name": "Triple Kick",
+"type": "Fighting",
+"category": "Physical"
+},
+"vitalthrow": {
+"name": "Vital Throw",
+"type": "Fighting",
+"category": "Physical"
+},
+"blastburn": {
+"name": "Blast Burn",
+"type": "Fire",
+"category": "Special"
+},
+"blazekick": {
+"name": "Blaze Kick",
+"type": "Fire",
+"category": "Physical"
+},
+"fireblast": {
+"name": "Fire Blast",
+"type": "Fire",
+"category": "Special"
+},
+"firefang": {
+"name": "Fire Fang",
+"type": "Fire",
+"category": "Physical"
+},
+"firespin": {
+"name": "Fire Spin",
+"type": "Fire",
+"category": "Special"
+},
+"heatwave": {
+"name": "Heat Wave",
+"type": "Fire",
+"category": "Special"
+},
+"inferno": {
+"name": "Inferno",
+"type": "Fire",
+"category": "Special"
+},
+"magmastorm": {
+"name": "Magma Storm",
+"type": "Fire",
+"category": "Special"
+},
+"mysticalfire": {
+"name": "Mystical Fire",
+"type": "Fire",
+"category": "Special"
+},
+"overheat": {
+"name": "Overheat",
+"type": "Fire",
+"category": "Special"
+},
+"sacredfire": {
+"name": "Sacred Fire",
+"type": "Fire",
+"category": "Physical"
+},
+"vcreate": {
+"name": "V-create",
+"type": "Fire",
+"category": "Physical"
+},
+"aeroblast": {
+"name": "Aeroblast",
+"type": "Flying",
+"category": "Special"
+},
+"aircutter": {
+"name": "Air Cutter",
+"type": "Flying",
+"category": "Special"
+},
+"airslash": {
+"name": "Air Slash",
+"type": "Flying",
+"category": "Special"
+},
+"bounce": {
+"name": "Bounce",
+"type": "Flying",
+"category": "Physical"
+},
+"chatter": {
+"name": "Chatter",
+"type": "Flying",
+"category": "Special"
+},
+"drillpeck": {
+"name": "Drill Peck",
+"type": "Flying",
+"category": "Physical"
+},
+"fly": {
+"name": "Fly",
+"type": "Flying",
+"category": "Physical"
+},
+"hurricane": {
+"name": "Hurricane",
+"type": "Flying",
+"category": "Special"
+},
+"peck": {
+"name": "Peck",
+"type": "Flying",
+"category": "Physical"
+},
+"skyattack": {
+"name": "Sky Attack",
+"type": "Flying",
+"category": "Physical"
+},
+"skydrop": {
+"name": "Sky Drop",
+"type": "Flying",
+"category": "Physical"
+},
+"astonish": {
+"name": "Astonish",
+"type": "Ghost",
+"category": "Physical"
+},
+"ominouswind": {
+"name": "Ominous Wind",
+"type": "Ghost",
+"category": "Special"
+},
+"shadowball": {
+"name": "Shadow Ball",
+"type": "Ghost",
+"category": "Special"
+},
+"shadowclaw": {
+"name": "Shadow Claw",
+"type": "Ghost",
+"category": "Physical"
+},
+"shadowpunch": {
+"name": "Shadow Punch",
+"type": "Ghost",
+"category": "Physical"
+},
+"absorb": {
+"name": "Absorb",
+"type": "Grass",
+"category": "Special"
+},
+"bulletseed": {
+"name": "Bullet Seed",
+"type": "Grass",
+"category": "Physical"
+},
+"frenzyplant": {
+"name": "Frenzy Plant",
+"type": "Grass",
+"category": "Special"
+},
+"gigadrain": {
+"name": "Giga Drain",
+"type": "Grass",
+"category": "Special"
+},
+"hornleech": {
+"name": "Horn Leech",
+"type": "Grass",
+"category": "Physical"
+},
+"leafstorm": {
+"name": "Leaf Storm",
+"type": "Grass",
+"category": "Special"
+},
+"leaftornado": {
+"name": "Leaf Tornado",
+"type": "Grass",
+"category": "Special"
+},
+"megadrain": {
+"name": "Mega Drain",
+"type": "Grass",
+"category": "Special"
+},
+"needlearm": {
+"name": "Needle Arm",
+"type": "Grass",
+"category": "Physical"
+},
+"petalblizzard": {
+"name": "Petal Blizzard",
+"type": "Grass",
+"category": "Physical"
+},
+"powerwhip": {
+"name": "Power Whip",
+"type": "Grass",
+"category": "Physical"
+},
+"razorleaf": {
+"name": "Razor Leaf",
+"type": "Grass",
+"category": "Physical"
+},
+"seedflare": {
+"name": "Seed Flare",
+"type": "Grass",
+"category": "Special"
+},
+"boneclub": {
+"name": "Bone Club",
+"type": "Ground",
+"category": "Physical"
+},
+"bonerush": {
+"name": "Bone Rush",
+"type": "Ground",
+"category": "Physical"
+},
+"bonemerang": {
+"name": "Bonemerang",
+"type": "Ground",
+"category": "Physical"
+},
+"dig": {
+"name": "Dig",
+"type": "Ground",
+"category": "Physical"
+},
+"drillrun": {
+"name": "Drill Run",
+"type": "Ground",
+"category": "Physical"
+},
+"fissure": {
+"name": "Fissure",
+"type": "Ground",
+"category": "Physical"
+},
+"landswrath": {
+"name": "Land's Wrath",
+"type": "Ground",
+"category": "Physical"
+},
+"mudbomb": {
+"name": "Mud Bomb",
+"type": "Ground",
+"category": "Special"
+},
+"mudshot": {
+"name": "Mud Shot",
+"type": "Ground",
+"category": "Special"
+},
+"mudslap": {
+"name": "Mud-Slap",
+"type": "Ground",
+"category": "Special"
+},
+"sandtomb": {
+"name": "Sand Tomb",
+"type": "Ground",
+"category": "Physical"
+},
+"blizzard": {
+"name": "Blizzard",
+"type": "Ice",
+"category": "Special"
+},
+"freezedry": {
+"name": "Freeze-Dry",
+"type": "Ice",
+"category": "Special"
+},
+"freezeshock": {
+"name": "Freeze Shock",
+"type": "Ice",
+"category": "Physical"
+},
+"frostbreath": {
+"name": "Frost Breath",
+"type": "Ice",
+"category": "Special"
+},
+"glaciate": {
+"name": "Glaciate",
+"type": "Ice",
+"category": "Special"
+},
+"icebeam": {
+"name": "Ice Beam",
+"type": "Ice",
+"category": "Special"
+},
+"iceburn": {
+"name": "Ice Burn",
+"type": "Ice",
+"category": "Special"
+},
+"icefang": {
+"name": "Ice Fang",
+"type": "Ice",
+"category": "Physical"
+},
+"icepunch": {
+"name": "Ice Punch",
+"type": "Ice",
+"category": "Physical"
+},
+"iciclecrash": {
+"name": "Icicle Crash",
+"type": "Ice",
+"category": "Physical"
+},
+"iciclespear": {
+"name": "Icicle Spear",
+"type": "Ice",
+"category": "Physical"
+},
+"icywind": {
+"name": "Icy Wind",
+"type": "Ice",
+"category": "Special"
+},
+"sheercold": {
+"name": "Sheer Cold",
+"type": "Ice",
+"category": "Special"
+},
+"barrage": {
+"name": "Barrage",
+"type": "Normal",
+"category": "Physical"
+},
+"cometpunch": {
+"name": "Comet Punch",
+"type": "Normal",
+"category": "Physical"
+},
+"constrict": {
+"name": "Constrict",
+"type": "Normal",
+"category": "Physical"
+},
+"covet": {
+"name": "Covet",
+"type": "Normal",
+"category": "Physical"
+},
+"cut": {
+"name": "Cut",
+"type": "Normal",
+"category": "Physical"
+},
+"dizzypunch": {
+"name": "Dizzy Punch",
+"type": "Normal",
+"category": "Physical"
+},
+"doublehit": {
+"name": "Double Hit",
+"type": "Normal",
+"category": "Physical"
+},
+"eggbomb": {
+"name": "Egg Bomb",
+"type": "Normal",
+"category": "Physical"
+},
+"explosion": {
+"name": "Explosion",
+"type": "Normal",
+"category": "Physical"
+},
+"facade": {
+"name": "Facade",
+"type": "Normal",
+"category": "Physical"
+},
+"fakeout": {
+"name": "Fake Out",
+"type": "Normal",
+"category": "Physical"
+},
+"feint": {
+"name": "Feint",
+"type": "Normal",
+"category": "Physical"
+},
+"frustration": {
+"name": "Frustration",
+"type": "Normal",
+"category": "Physical"
+},
+"furyswipes": {
+"name": "Fury Swipes",
+"type": "Normal",
+"category": "Physical"
+},
+"gigaimpact": {
+"name": "Giga Impact",
+"type": "Normal",
+"category": "Physical"
+},
+"guillotine": {
+"name": "Guillotine",
+"type": "Normal",
+"category": "Physical"
+},
+"hiddenpower": {
+"name": "Hidden Power",
+"type": "Normal",
+"category": "Special"
+},
+"horndrill": {
+"name": "Horn Drill",
+"type": "Normal",
+"category": "Physical"
+},
+"hyperbeam": {
+"name": "Hyper Beam",
+"type": "Normal",
+"category": "Special"
+},
+"hyperfang": {
+"name": "Hyper Fang",
+"type": "Normal",
+"category": "Physical"
+},
+"megakick": {
+"name": "Mega Kick",
+"type": "Normal",
+"category": "Physical"
+},
+"megapunch": {
+"name": "Mega Punch",
+"type": "Normal",
+"category": "Physical"
+},
+"payday": {
+"name": "Pay Day",
+"type": "Normal",
+"category": "Physical"
+},
+"rage": {
+"name": "Rage",
+"type": "Normal",
+"category": "Physical"
+},
+"rapidspin": {
+"name": "Rapid Spin",
+"type": "Normal",
+"category": "Physical"
+},
+"razorwind": {
+"name": "Razor Wind",
+"type": "Normal",
+"category": "Special"
+},
+"return": {
+"name": "Return",
+"type": "Normal",
+"category": "Physical"
+},
+"rockclimb": {
+"name": "Rock Climb",
+"type": "Normal",
+"category": "Physical"
+},
+"selfdestruct": {
+"name": "Self-Destruct",
+"type": "Normal",
+"category": "Physical"
+},
+"skullbash": {
+"name": "Skull Bash",
+"type": "Normal",
+"category": "Physical"
+},
+"slam": {
+"name": "Slam",
+"type": "Normal",
+"category": "Physical"
+},
+"slash": {
+"name": "Slash",
+"type": "Normal",
+"category": "Physical"
+},
+"snore": {
+"name": "Snore",
+"type": "Normal",
+"category": "Special"
+},
+"spikecannon": {
+"name": "Spike Cannon",
+"type": "Normal",
+"category": "Physical"
+},
+"strength": {
+"name": "Strength",
+"type": "Normal",
+"category": "Physical"
+},
+"superfang": {
+"name": "Super Fang",
+"type": "Normal",
+"category": "Physical"
+},
+"tackle": {
+"name": "Tackle",
+"type": "Normal",
+"category": "Physical"
+},
+"tailslap": {
+"name": "Tail Slap",
+"type": "Normal",
+"category": "Physical"
+},
+"takedown": {
+"name": "Take Down",
+"type": "Normal",
+"category": "Physical"
+},
+"triattack": {
+"name": "Tri Attack",
+"type": "Normal",
+"category": "Special"
+},
+"wrap": {
+"name": "Wrap",
+"type": "Normal",
+"category": "Physical"
+},
+"acid": {
+"name": "Acid",
+"type": "Poison",
+"category": "Special"
+},
+"acidspray": {
+"name": "Acid Spray",
+"type": "Poison",
+"category": "Special"
+},
+"belch": {
+"name": "Belch",
+"type": "Poison",
+"category": "Special"
+},
+"crosspoison": {
+"name": "Cross Poison",
+"type": "Poison",
+"category": "Physical"
+},
+"gunkshot": {
+"name": "Gunk Shot",
+"type": "Poison",
+"category": "Physical"
+},
+"poisonfang": {
+"name": "Poison Fang",
+"type": "Poison",
+"category": "Physical"
+},
+"poisonsting": {
+"name": "Poison Sting",
+"type": "Poison",
+"category": "Physical"
+},
+"poisontail": {
+"name": "Poison Tail",
+"type": "Poison",
+"category": "Physical"
+},
+"sludge": {
+"name": "Sludge",
+"type": "Poison",
+"category": "Special"
+},
+"sludgewave": {
+"name": "Sludge Wave",
+"type": "Poison",
+"category": "Special"
+},
+"smog": {
+"name": "Smog",
+"type": "Poison",
+"category": "Special"
+},
+"dreameater": {
+"name": "Dream Eater",
+"type": "Psychic",
+"category": "Special"
+},
+"heartstamp": {
+"name": "Heart Stamp",
+"type": "Psychic",
+"category": "Physical"
+},
+"hyperspacehole": {
+"name": "Hyperspace Hole",
+"type": "Psychic",
+"category": "Special"
+},
+"lusterpurge": {
+"name": "Luster Purge",
+"type": "Psychic",
+"category": "Special"
+},
+"mistball": {
+"name": "Mist Ball",
+"type": "Psychic",
+"category": "Special"
+},
+"psychic": {
+"name": "Psychic",
+"type": "Psychic",
+"category": "Special"
+},
+"psychoboost": {
+"name": "Psycho Boost",
+"type": "Psychic",
+"category": "Special"
+},
+"psychocut": {
+"name": "Psycho Cut",
+"type": "Psychic",
+"category": "Physical"
+},
+"storedpower": {
+"name": "Stored Power",
+"type": "Psychic",
+"category": "Special"
+},
+"synchronoise": {
+"name": "Synchronoise",
+"type": "Psychic",
+"category": "Special"
+},
+"zenheadbutt": {
+"name": "Zen Headbutt",
+"type": "Psychic",
+"category": "Physical"
+},
+"ancientpower": {
+"name": "Ancient Power",
+"type": "Rock",
+"category": "Special"
+},
+"diamondstorm": {
+"name": "Diamond Storm",
+"type": "Rock",
+"category": "Physical"
+},
+"headsmash": {
+"name": "Head Smash",
+"type": "Rock",
+"category": "Physical"
+},
+"powergem": {
+"name": "Power Gem",
+"type": "Rock",
+"category": "Special"
+},
+"rockblast": {
+"name": "Rock Blast",
+"type": "Rock",
+"category": "Physical"
+},
+"rockslide": {
+"name": "Rock Slide",
+"type": "Rock",
+"category": "Physical"
+},
+"rocktomb": {
+"name": "Rock Tomb",
+"type": "Rock",
+"category": "Physical"
+},
+"rockwrecker": {
+"name": "Rock Wrecker",
+"type": "Rock",
+"category": "Physical"
+},
+"stoneedge": {
+"name": "Stone Edge",
+"type": "Rock",
+"category": "Physical"
+},
+"geargrind": {
+"name": "Gear Grind",
+"type": "Steel",
+"category": "Physical"
+},
+"irontail": {
+"name": "Iron Tail",
+"type": "Steel",
+"category": "Physical"
+},
+"metalclaw": {
+"name": "Metal Claw",
+"type": "Steel",
+"category": "Physical"
+},
+"meteormash": {
+"name": "Meteor Mash",
+"type": "Steel",
+"category": "Physical"
+},
+"mirrorshot": {
+"name": "Mirror Shot",
+"type": "Steel",
+"category": "Special"
+},
+"steelwing": {
+"name": "Steel Wing",
+"type": "Steel",
+"category": "Physical"
+},
+"aquatail": {
+"name": "Aqua Tail",
+"type": "Water",
+"category": "Physical"
+},
+"bubblebeam": {
+"name": "Bubble Beam",
+"type": "Water",
+"category": "Special"
+},
+"crabhammer": {
+"name": "Crabhammer",
+"type": "Water",
+"category": "Physical"
+},
+"dive": {
+"name": "Dive",
+"type": "Water",
+"category": "Physical"
+},
+"hydrocannon": {
+"name": "Hydro Cannon",
+"type": "Water",
+"category": "Special"
+},
+"hydropump": {
+"name": "Hydro Pump",
+"type": "Water",
+"category": "Special"
+},
+"muddywater": {
+"name": "Muddy Water",
+"type": "Water",
+"category": "Special"
+},
+"octazooka": {
+"name": "Octazooka",
+"type": "Water",
+"category": "Special"
+},
+"razorshell": {
+"name": "Razor Shell",
+"type": "Water",
+"category": "Physical"
+},
+"steameruption": {
+"name": "Steam Eruption",
+"type": "Water",
+"category": "Special"
+},
+"waterfall": {
+"name": "Waterfall",
+"type": "Water",
+"category": "Physical"
+},
+"waterpulse": {
+"name": "Water Pulse",
+"type": "Water",
+"category": "Special"
+},
+"watershuriken": {
+"name": "Water Shuriken",
+"type": "Water",
+"category": "Physical"
+},
+"whirlpool": {
+"name": "Whirlpool",
+"type": "Water",
+"category": "Special"
+},
+"defendorder": {
+"name": "Defend Order",
+"type": "Bug",
+"category": "Status"
+},
+"healorder": {
+"name": "Heal Order",
+"type": "Bug",
+"category": "Status"
+},
+"powder": {
+"name": "Powder",
+"type": "Bug",
+"category": "Status"
+},
+"quiverdance": {
+"name": "Quiver Dance",
+"type": "Bug",
+"category": "Status"
+},
+"ragepowder": {
+"name": "Rage Powder",
+"type": "Bug",
+"category": "Status"
+},
+"stickyweb": {
+"name": "Sticky Web",
+"type": "Bug",
+"category": "Status"
+},
+"stringshot": {
+"name": "String Shot",
+"type": "Bug",
+"category": "Status"
+},
+"tailglow": {
+"name": "Tail Glow",
+"type": "Bug",
+"category": "Status"
+},
+"darkvoid": {
+"name": "Dark Void",
+"type": "Dark",
+"category": "Status"
+},
+"faketears": {
+"name": "Fake Tears",
+"type": "Dark",
+"category": "Status"
+},
+"flatter": {
+"name": "Flatter",
+"type": "Dark",
+"category": "Status"
+},
+"honeclaws": {
+"name": "Hone Claws",
+"type": "Dark",
+"category": "Status"
+},
+"nastyplot": {
+"name": "Nasty Plot",
+"type": "Dark",
+"category": "Status"
+},
+"partingshot": {
+"name": "Parting Shot",
+"type": "Dark",
+"category": "Status"
+},
+"taunt": {
+"name": "Taunt",
+"type": "Dark",
+"category": "Status"
+},
+"dragondance": {
+"name": "Dragon Dance",
+"type": "Dragon",
+"category": "Status"
+},
+"charge": {
+"name": "Charge",
+"type": "Electric",
+"category": "Status"
+},
+"eerieimpulse": {
+"name": "Eerie Impulse",
+"type": "Electric",
+"category": "Status"
+},
+"electricterrain": {
+"name": "Electric Terrain",
+"type": "Electric",
+"category": "Status"
+},
+"magnetrise": {
+"name": "Magnet Rise",
+"type": "Electric",
+"category": "Status"
+},
+"thunderwave": {
+"name": "Thunder Wave",
+"type": "Electric",
+"category": "Status"
+},
+"aromaticmist": {
+"name": "Aromatic Mist",
+"type": "Fairy",
+"category": "Status"
+},
+"babydolleyes": {
+"name": "Baby-Doll Eyes",
+"type": "Fairy",
+"category": "Status"
+},
+"charm": {
+"name": "Charm",
+"type": "Fairy",
+"category": "Status"
+},
+"craftyshield": {
+"name": "Crafty Shield",
+"type": "Fairy",
+"category": "Status"
+},
+"geomancy": {
+"name": "Geomancy",
+"type": "Fairy",
+"category": "Status"
+},
+"mistyterrain": {
+"name": "Misty Terrain",
+"type": "Fairy",
+"category": "Status"
+},
+"moonlight": {
+"name": "Moonlight",
+"type": "Fairy",
+"category": "Status"
+},
+"sweetkiss": {
+"name": "Sweet Kiss",
+"type": "Fairy",
+"category": "Status"
+},
+"bulkup": {
+"name": "Bulk Up",
+"type": "Fighting",
+"category": "Status"
+},
+"detect": {
+"name": "Detect",
+"type": "Fighting",
+"category": "Status"
+},
+"matblock": {
+"name": "Mat Block",
+"type": "Fighting",
+"category": "Status"
+},
+"quickguard": {
+"name": "Quick Guard",
+"type": "Fighting",
+"category": "Status"
+},
+"sunnyday": {
+"name": "Sunny Day",
+"type": "Fire",
+"category": "Status"
+},
+"willowisp": {
+"name": "Will-O-Wisp",
+"type": "Fire",
+"category": "Status"
+},
+"defog": {
+"name": "Defog",
+"type": "Flying",
+"category": "Status"
+},
+"featherdance": {
+"name": "Feather Dance",
+"type": "Flying",
+"category": "Status"
+},
+"roost": {
+"name": "Roost",
+"type": "Flying",
+"category": "Status"
+},
+"tailwind": {
+"name": "Tailwind",
+"type": "Flying",
+"category": "Status"
+},
+"confuseray": {
+"name": "Confuse Ray",
+"type": "Ghost",
+"category": "Status"
+},
+"curse": {
+"name": "Curse",
+"type": "Ghost",
+"category": "Status"
+},
+"destinybond": {
+"name": "Destiny Bond",
+"type": "Ghost",
+"category": "Status"
+},
+"aromatherapy": {
+"name": "Aromatherapy",
+"type": "Grass",
+"category": "Status"
+},
+"cottonguard": {
+"name": "Cotton Guard",
+"type": "Grass",
+"category": "Status"
+},
+"cottonspore": {
+"name": "Cotton Spore",
+"type": "Grass",
+"category": "Status"
+},
+"grasswhistle": {
+"name": "Grass Whistle",
+"type": "Grass",
+"category": "Status"
+},
+"grassyterrain": {
+"name": "Grassy Terrain",
+"type": "Grass",
+"category": "Status"
+},
+"ingrain": {
+"name": "Ingrain",
+"type": "Grass",
+"category": "Status"
+},
+"leechseed": {
+"name": "Leech Seed",
+"type": "Grass",
+"category": "Status"
+},
+"sleeppowder": {
+"name": "Sleep Powder",
+"type": "Grass",
+"category": "Status"
+},
+"spikyshield": {
+"name": "Spiky Shield",
+"type": "Grass",
+"category": "Status"
+},
+"spore": {
+"name": "Spore",
+"type": "Grass",
+"category": "Status"
+},
+"stunspore": {
+"name": "Stun Spore",
+"type": "Grass",
+"category": "Status"
+},
+"synthesis": {
+"name": "Synthesis",
+"type": "Grass",
+"category": "Status"
+},
+"spikes": {
+"name": "Spikes",
+"type": "Ground",
+"category": "Status"
+},
+"hail": {
+"name": "Hail",
+"type": "Ice",
+"category": "Status"
+},
+"haze": {
+"name": "Haze",
+"type": "Ice",
+"category": "Status"
+},
+"mist": {
+"name": "Mist",
+"type": "Ice",
+"category": "Status"
+},
+"acupressure": {
+"name": "Acupressure",
+"type": "Normal",
+"category": "Status"
+},
+"attract": {
+"name": "Attract",
+"type": "Normal",
+"category": "Status"
+},
+"batonpass": {
+"name": "Baton Pass",
+"type": "Normal",
+"category": "Status"
+},
+"bellydrum": {
+"name": "Belly Drum",
+"type": "Normal",
+"category": "Status"
+},
+"captivate": {
+"name": "Captivate",
+"type": "Normal",
+"category": "Status"
+},
+"confide": {
+"name": "Confide",
+"type": "Normal",
+"category": "Status"
+},
+"defensecurl": {
+"name": "Defense Curl",
+"type": "Normal",
+"category": "Status"
+},
+"disable": {
+"name": "Disable",
+"type": "Normal",
+"category": "Status"
+},
+"encore": {
+"name": "Encore",
+"type": "Normal",
+"category": "Status"
+},
+"endure": {
+"name": "Endure",
+"type": "Normal",
+"category": "Status"
+},
+"focusenergy": {
+"name": "Focus Energy",
+"type": "Normal",
+"category": "Status"
+},
+"followme": {
+"name": "Follow Me",
+"type": "Normal",
+"category": "Status"
+},
+"glare": {
+"name": "Glare",
+"type": "Normal",
+"category": "Status"
+},
+"growl": {
+"name": "Growl",
+"type": "Normal",
+"category": "Status"
+},
+"growth": {
+"name": "Growth",
+"type": "Normal",
+"category": "Status"
+},
+"harden": {
+"name": "Harden",
+"type": "Normal",
+"category": "Status"
+},
+"healbell": {
+"name": "Heal Bell",
+"type": "Normal",
+"category": "Status"
+},
+"helpinghand": {
+"name": "Helping Hand",
+"type": "Normal",
+"category": "Status"
+},
+"howl": {
+"name": "Howl",
+"type": "Normal",
+"category": "Status"
+},
+"leer": {
+"name": "Leer",
+"type": "Normal",
+"category": "Status"
+},
+"lovelykiss": {
+"name": "Lovely Kiss",
+"type": "Normal",
+"category": "Status"
+},
+"milkdrink": {
+"name": "Milk Drink",
+"type": "Normal",
+"category": "Status"
+},
+"morningsun": {
+"name": "Morning Sun",
+"type": "Normal",
+"category": "Status"
+},
+"nobleroar": {
+"name": "Noble Roar",
+"type": "Normal",
+"category": "Status"
+},
+"painsplit": {
+"name": "Pain Split",
+"type": "Normal",
+"category": "Status"
+},
+"perishsong": {
+"name": "Perish Song",
+"type": "Normal",
+"category": "Status"
+},
+"playnice": {
+"name": "Play Nice",
+"type": "Normal",
+"category": "Status"
+},
+"protect": {
+"name": "Protect",
+"type": "Normal",
+"category": "Status"
+},
+"recover": {
+"name": "Recover",
+"type": "Normal",
+"category": "Status"
+},
+"recycle": {
+"name": "Recycle",
+"type": "Normal",
+"category": "Status"
+},
+"refresh": {
+"name": "Refresh",
+"type": "Normal",
+"category": "Status"
+},
+"roar": {
+"name": "Roar",
+"type": "Normal",
+"category": "Status"
+},
+"safeguard": {
+"name": "Safeguard",
+"type": "Normal",
+"category": "Status"
+},
+"scaryface": {
+"name": "Scary Face",
+"type": "Normal",
+"category": "Status"
+},
+"screech": {
+"name": "Screech",
+"type": "Normal",
+"category": "Status"
+},
+"sharpen": {
+"name": "Sharpen",
+"type": "Normal",
+"category": "Status"
+},
+"shellsmash": {
+"name": "Shell Smash",
+"type": "Normal",
+"category": "Status"
+},
+"sing": {
+"name": "Sing",
+"type": "Normal",
+"category": "Status"
+},
+"slackoff": {
+"name": "Slack Off",
+"type": "Normal",
+"category": "Status"
+},
+"sleeptalk": {
+"name": "Sleep Talk",
+"type": "Normal",
+"category": "Status"
+},
+"softboiled": {
+"name": "Soft-Boiled",
+"type": "Normal",
+"category": "Status"
+},
+"stockpile": {
+"name": "Stockpile",
+"type": "Normal",
+"category": "Status"
+},
+"substitute": {
+"name": "Substitute",
+"type": "Normal",
+"category": "Status"
+},
+"supersonic": {
+"name": "Supersonic",
+"type": "Normal",
+"category": "Status"
+},
+"swagger": {
+"name": "Swagger",
+"type": "Normal",
+"category": "Status"
+},
+"swordsdance": {
+"name": "Swords Dance",
+"type": "Normal",
+"category": "Status"
+},
+"tailwhip": {
+"name": "Tail Whip",
+"type": "Normal",
+"category": "Status"
+},
+"teeterdance": {
+"name": "Teeter Dance",
+"type": "Normal",
+"category": "Status"
+},
+"tickle": {
+"name": "Tickle",
+"type": "Normal",
+"category": "Status"
+},
+"whirlwind": {
+"name": "Whirlwind",
+"type": "Normal",
+"category": "Status"
+},
+"wish": {
+"name": "Wish",
+"type": "Normal",
+"category": "Status"
+},
+"workup": {
+"name": "Work Up",
+"type": "Normal",
+"category": "Status"
+},
+"yawn": {
+"name": "Yawn",
+"type": "Normal",
+"category": "Status"
+},
+"acidarmor": {
+"name": "Acid Armor",
+"type": "Poison",
+"category": "Status"
+},
+"coil": {
+"name": "Coil",
+"type": "Poison",
+"category": "Status"
+},
+"poisongas": {
+"name": "Poison Gas",
+"type": "Poison",
+"category": "Status"
+},
+"poisonpowder": {
+"name": "Poison Powder",
+"type": "Poison",
+"category": "Status"
+},
+"toxic": {
+"name": "Toxic",
+"type": "Poison",
+"category": "Status"
+},
+"toxicspikes": {
+"name": "Toxic Spikes",
+"type": "Poison",
+"category": "Status"
+},
+"venomdrench": {
+"name": "Venom Drench",
+"type": "Poison",
+"category": "Status"
+},
+"agility": {
+"name": "Agility",
+"type": "Psychic",
+"category": "Status"
+},
+"allyswitch": {
+"name": "Ally Switch",
+"type": "Psychic",
+"category": "Status"
+},
+"amnesia": {
+"name": "Amnesia",
+"type": "Psychic",
+"category": "Status"
+},
+"barrier": {
+"name": "Barrier",
+"type": "Psychic",
+"category": "Status"
+},
+"calmmind": {
+"name": "Calm Mind",
+"type": "Psychic",
+"category": "Status"
+},
+"cosmicpower": {
+"name": "Cosmic Power",
+"type": "Psychic",
+"category": "Status"
+},
+"healblock": {
+"name": "Heal Block",
+"type": "Psychic",
+"category": "Status"
+},
+"healpulse": {
+"name": "Heal Pulse",
+"type": "Psychic",
+"category": "Status"
+},
+"hypnosis": {
+"name": "Hypnosis",
+"type": "Psychic",
+"category": "Status"
+},
+"lightscreen": {
+"name": "Light Screen",
+"type": "Psychic",
+"category": "Status"
+},
+"magiccoat": {
+"name": "Magic Coat",
+"type": "Psychic",
+"category": "Status"
+},
+"magicroom": {
+"name": "Magic Room",
+"type": "Psychic",
+"category": "Status"
+},
+"meditate": {
+"name": "Meditate",
+"type": "Psychic",
+"category": "Status"
+},
+"psychoshift": {
+"name": "Psycho Shift",
+"type": "Psychic",
+"category": "Status"
+},
+"reflect": {
+"name": "Reflect",
+"type": "Psychic",
+"category": "Status"
+},
+"rest": {
+"name": "Rest",
+"type": "Psychic",
+"category": "Status"
+},
+"teleport": {
+"name": "Teleport",
+"type": "Psychic",
+"category": "Status"
+},
+"trickroom": {
+"name": "Trick Room",
+"type": "Psychic",
+"category": "Status"
+},
+"wonderroom": {
+"name": "Wonder Room",
+"type": "Psychic",
+"category": "Status"
+},
+"rockpolish": {
+"name": "Rock Polish",
+"type": "Rock",
+"category": "Status"
+},
+"sandstorm": {
+"name": "Sandstorm",
+"type": "Rock",
+"category": "Status"
+},
+"stealthrock": {
+"name": "Stealth Rock",
+"type": "Rock",
+"category": "Status"
+},
+"wideguard": {
+"name": "Wide Guard",
+"type": "Rock",
+"category": "Status"
+},
+"autotomize": {
+"name": "Autotomize",
+"type": "Steel",
+"category": "Status"
+},
+"irondefense": {
+"name": "Iron Defense",
+"type": "Steel",
+"category": "Status"
+},
+"kingsshield": {
+"name": "King's Shield",
+"type": "Steel",
+"category": "Status"
+},
+"metalsound": {
+"name": "Metal Sound",
+"type": "Steel",
+"category": "Status"
+},
+"shiftgear": {
+"name": "Shift Gear",
+"type": "Steel",
+"category": "Status"
+},
+"aquaring": {
+"name": "Aqua Ring",
+"type": "Water",
+"category": "Status"
+},
+"raindance": {
+"name": "Rain Dance",
+"type": "Water",
+"category": "Status"
+}
+}

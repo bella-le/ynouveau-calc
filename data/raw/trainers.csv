@@ -1,0 +1,1323 @@
+,$,Pokemon,Lv,IVs,Ability,Nature,Held Item,Move 1,Move 2,Move 3,Move 4
+Reminder: No EVs,,,,,,,,,,,
+,,,,,,,,,,,
+Showdown Calculator,,,,,,,,,,,
+,,,,,,,,,,,
+Legend,,,,,,,,,,,
+Boss (Level Cap),,,,,,,,,,,
+Mandatory,,,,,,,,,,,
+Choice Mandatory,,,,,,,,,,,
+Optional,,,,,,,,,,,
+Doubles Partner,,,,,,,,,,,
+,,,,,,,,,,,
+Aquacorde Town,,,,,,,,,,,
+Shauna,$500,,,,,,,,,,
+If Starter is Chespin,,Froakie,5,10,Torrent,Hardy (Neutral),None,Bubble,Quick Attack,Growl,
+If Starter is Fennekin,,Chespin,5,10,Overgrow,Hardy (Neutral),None,Vine Whip,Tackle,Growl,
+If Starter is Froakie,,Fennekin,5,10,Blaze,Hardy (Neutral),None,Ember,Tackle,Tail Whip,
+,,,,,,,,,,,
+Route 2,,,,,,,,,,,
+Youngster Austin,$150,,,,,,,,,,
+,,Zigzagoon,10,31,Gluttony,Hasty (+Spe / -Def),Oran Berry,Covet,Weary Gaze,Growl,Tail Whip
+,,Bunnelby,11,31,Cheek Pouch,Naughty (+Atk / -SpD),Oran Berry,Bulldoze,Quick Attack,Leer,
+,,,,,,,,,,,
+Santalune Forest,,,,,,,,,,,
+Youngster Joey,$150,,,,,,,,,,
+,,Scatterbug,11,31,Shield Dust,Timid (+Spe / -Atk),None,Struggle Bug,Electroweb,Stun Spore,String Shot
+,,Fletchling,11,31,Flame Body,Adamant (+Atk / -SpA),None,Flame Charge,Pluck,Quick Attack,Growl
+,,Panpour,12,31,Torrent,Naive (+Spe / -SpD),None,Bubble Beam,Bite,Tackle,Play Nice
+Lass Anna,$150,,,,,,,,,,
+,,Pichu,11,31,Static,Jolly (+Spe / -SpA),None,Spark,Quick Attack,Sweet Kiss,Play Nice
+,,Shroomish,11,31,Effect Spore,Brave (+Atk / -Spe),None,Trailblaze,Tackle,Leech Seed,Stun Spore
+,,Pansear,12,31,Blaze,Rash (+SpA / -SpD),None,Incinerate,Bite,Tackle,Yawn
+Lass Lise,$200,,,,,,,,,,
+Reward: Berry Juice,,Weedle,11,31,Shield Dust,Lonely (+Atk / -Def),None,Pounce,Poison Sting,Pursuit,String Shot
+,,Phantump,11,31,Fearsome,Brave (+Atk / -Spe),None,Razor Leaf,Shadow Sneak,Hone Claws,Ingrain
+,,Pansage,12,31,Overgrow,Hasty (+Spe / -Def),None,Magical Leaf,Bite,Tackle,Play Nice
+,,,,,,,,,,,
+Route 3,,,,,,,,,,,
+Preschooler Oliver,$150,,,,,,,,,,
+,,Caterpie,12,31,Shield Dust,Modest (+SpA / -Atk),None,Silver Wind,Confusion,Absorb,Harden
+,,Azurill,12,31,Sap Sipper,Brave (+Atk / -Spe),None,Aqua Step,Tussle,Rollout,Sing
+,,Aipom,13,31,Speed Boost,Naughty (+Atk / -SpD),None,Double Hit,Pounce,Astonish,Fake Out
+Preschooler Ella,$150,,,,,,,,,,
+,,Petilil,12,31,Inner Focus,Timid (+Spe / -Atk),None,Mega Drain,Fairy Wind,Stun Spore,Growth
+,,Meowth,12,31,Technician,Lonely (+Atk / -Def),None,Pay Day,Bite,Fake Out,Screech
+,,Shinx,13,31,Intimidate,Adamant (+Atk / -SpA),None,Spark,Bite,Tackle,Noble Roar
+Schoolboy Brighton,$200,,,,,,,,,,
+Reward: Sitrus Berry,,Bidoof,12,31,Vex,Naive (+Spe / -SpD),None,Aqua Jet,Fury Swipes,Rollout,Defense Curl
+,,Barboach,12,31,Gluttony,Impish (+Def / -SpA),Oran Berry,Aqua Step,Bulldoze,Rock Tomb,Yawn
+,,Slakoth,13,31,Truant,Naughty (+Atk / -SpD),Oran Berry,Fury Swipes,Covet,Yawn,Focus Energy
+,,,,,,,,,,,
+Route 22,,,,,,,,,,,
+Rising Star Louise,$200,,,,,,,,,,
+,,Horsea,13,31,Swift Swim,Mild (+SpA / -Def),None,Chilling Water,Aurora Beam,Clear Smog,Rain Dance
+,,Tynamo,13,31,Swift Swim,Lonely (+Atk / -Def),None,Spark,Acid,Wrap,Magnet Rise
+,,Smoochum,14,31,Dry Skin,Hasty (+Spe / -Def),None,Glaciate,Confusion,Ominous Wind,Lovely Kiss
+Lass Elin,$200,,,,,,,,,,
+,,Shuppet,13,31,Cursed Body,Naive (+Spe / -SpD),None,Shadow Sneak,Quick Attack,Night Shade,Confuse Ray
+,,Trapinch,13,31,Arena Trap,Brave (+Atk / -Spe),None,Bug Bite,Bulldoze,Supersonic,Howl
+,,Carvanha,14,31,Fearsome,Lonely (+Atk / -Def),None,Aqua Jet,Bite,Pursuit,Leer
+Rising Star Loic,$200,,,,,,,,,,
+Reward: Serious Mint,,Seedot,13,31,Overgrow,Naive (+Spe / -SpD),None,Razor Leaf,Feint Attack,Icy Wind,Leech Seed
+,,Bonsly,13,31,Sturdy,Adamant (+Atk / -SpA),None,Smack Down,Feint Attack,Low Kick,Flail
+,,Riolu,14,31,Defiant,Jolly (+Spe / -SpA),None,Force Palm,Metal Claw,Quick Attack,Work Up
+Lass Elsa,$200,,,,,,,,,,
+Reward: Stardust,,Murkrow,13,31,Super Luck,Hasty (+Spe / -Def),None,Pluck,Pursuit,Night Shade,Mean Look
+,,Flabebe,13,31,Magic Guard,Modest (+SpA / -Atk),None,Disarming Voice,Absorb,Clear Smog,Aromatherapy
+,,Deerling,14,31,Sap Sipper,Jolly (+Spe / -SpA),None,Trailblaze,Tackle,Double Kick,Baby-Doll Eyes
+,,,,,,,,,,,
+Santalune City,,,,,,,,,,,
+Roller Skater Rinka,$500,,,,,,,,,,
+Double Battle,,Sentret,14,31,Vigilance,Jolly (+Spe / -SpA),None,Fury Swipes,Psysmack,Pursuit,Defense Curl
+,,Blitzle,14,31,Motor Drive,Adamant (+Atk / -SpA),None,Spark,Flame Charge,Quick Attack,Work Up
+,,Zorua,14,31,Illusion,Timid (+Spe / -Atk),None,Snarl,Confusion,Ember,Agility
+,,Ponyta,14,31,Flame Body,Jolly (+Spe / -SpA),None,Flame Wheel,Tussle,Quick Attack,Tail Whip
+,,,,,,,,,,,
+Santalune Gym,,,,,,,,,,,
+Youngster David,$350,,,,,,,,,,
+,,Skorupi,15,31,Battle Armor,Impish (+Def / -SpA),Toxic Plate,Bug Bite,Poison Sting,Pursuit,Hone Claws
+,,Paras,15,31,Essence Drain,Adamant (+Atk / -SpA),Berry Juice,Bug Bite,Astonish,Razor Leaf,Leech Seed
+,,Spewpa,15,31,Shield Dust,Modest (+SpA / -Atk),Sitrus Berry,Struggle Bug,Electroweb,Poison Powder,String Shot
+,,Ledyba,15,31,Swarm,Jolly (+Spe / -SpA),Sky Plate,Bug Bite,Aerial Ace,Quick Attack,Supersonic
+Lass Charlotte,$350,,,,,,,,,,
+,,Sewaddle,15,31,Swarm,Jolly (+Spe / -SpA),Terrain Extender,Fury Cutter,Razor Leaf,Hone Claws,Grassy Terrain
+,,Nincada,15,31,Compound Eyes,Jolly (+Spe / -SpA),Earth Plate,Bug Bite,Bulldoze,Fury Swipes,Harden
+,,Silcoon,15,31,Shed Skin,Modest (+SpA / -Atk),Quick Claw,Struggle Bug,Disarming Voice,Smog,Stun Spore
+,,Kakuna,15,31,Shed Skin,Adamant (+Atk / -SpA),Muscle Band,Pounce,Poison Sting,Pursuit,Focus Energy
+Leader Viola,"$1,000",,,,,,,,,,
+Level Cap: 16,,Dwebble,15,31,Sturdy,Impish (+Def / -SpA),Rocky Helmet,Bug Bite,Smack Down,Bulldoze,Feint Attack
+Reward: TM76 Struggle Bug,,Surskit,15,31,Water Bubble,Timid (+Spe / -Atk),Berry Juice,Silver Wind,Chilling Water,Mud Shot,Stun Spore
+Reward: Bottle Cap,,Spinarak,15,31,Analytic,Brave (+Atk / -Spe),Muscle Band,Bug Bite,Poison Fang,Shadow Sneak,Venom Drench
+,,Joltik,15,31,Unnerve,Modest (+SpA / -Atk),Occa Berry (Anti-Fire),Struggle Bug,Electroweb,Mega Drain,Infestation
+,,Larvesta,15,31,Flame Body,Timid (+Spe / -Atk),Charti Berry (Anti-Rock),Silver Wind,Incinerate,Air Cutter,Calm Mind
+,,Yanma,16,31,Tinted Lens,Timid (+Spe / -Atk),Focus Sash,Struggle Bug,Air Cutter,Dragon Breath,Supersonic
+,,,,,,,,,,,
+Route 4,,,,,,,,,,,
+Roller Skater Roland,$400,,,,,,,,,,
+First Choice - Left,,Voltorb,16,31,Lightning Rod,Rash (+SpA / -SpD),None,Shock Wave,Vacuum Burst,Weary Gaze,Eerie Impulse
+,,Cubchoo,16,31,Sheer Force,Naughty (+Atk / -SpD),None,Ice Shard,Force Palm,Aqua Jet,Yawn
+,,Pidgey,17,31,Quick Feet,Timid (+Spe / -Atk),None,Air Cutter,Swift,Twister,Quick Attack
+Roller Skater Calida,$400,,,,,,,,,,
+First Choice - Right,,Togepi,16,31,Super Luck,Quiet (+SpA / -Spe),None,Disarming Voice,Magical Leaf,Metronome,Charm
+,,Stunky,16,31,Venom Ejection,Timid (+Spe / -Atk),None,Acid,Weary Gaze,Ember,Fake Tears
+,,Hoothoot,17,31,Vigilance,Rash (+SpA / -SpD),None,Psybeam,Air Cutter,Weary Gaze,Hypnosis
+Preschooler Mia,$400,,,,,,,,,,
+Second Choice - Left,,Swablu,16,31,Natural Cure,Gentle (+SpD / -Def),None,Fairy Wind,Pluck,Astonish,Sing
+,,Munna,16,31,Enervate,Quiet (+SpA / -Spe),None,Psybeam,Disarming Voice,Hypnosis,Defense Curl
+,,Budew,17,31,Poison Point,Modest (+SpA / -Atk),None,Mega Drain,Acid,Fairy Wind,Ingrain
+Preschooler Adrian,$400,,,,,,,,,,
+Second Choice - Right,,Drifloon,16,31,Channel,Timid (+Spe / -Atk),None,Ominous Wind,Air Cutter,Constrict,Hypnosis
+,,Cherubi,16,31,Chlorophyll,Jolly (+Spe / -SpA),None,Razor Leaf,Flame Wheel,Leech Seed,Growth
+,,Magikarp,17,31,Swift Swim,Lonely (+Atk / -Def),None,Aqua Jet,Bite,Flail,Aqua Ring
+Gardener Wheaton,$400,,,,,,,,,,
+Third Choice - Left,,Anorith,16,31,Battle Armor,Jolly (+Spe / -SpA),None,Bug Bite,Accelerock,Aqua Jet,Rapid Spin
+,,Pidove,16,31,Defiant,Naughty (+Atk / -SpD),None,Aerial Ace,Quick Attack,Shadow Sneak,Leer
+,,Snivy,17,31,Overgrow,Modest (+SpA / -Atk),None,Mega Drain,Dragon Breath,Wrap,Leech Seed
+Poke Fan Gabe,$400,,,,,,,,,,
+Third Choice - Middle,,Rattata,16,31,Hustle,Adamant (+Atk / -SpA),None,Quick Attack,Bite,Super Fang,Focus Energy
+,,Wooper,16,31,Unaware,Impish (+Def / -SpA),None,Aqua Step,Bulldoze,Tackle,Yawn
+,,Cyndaquil,17,31,Blaze,Mild (+SpA / -Def),None,Incinerate,Mud Shot,Quick Attack,Growl
+Poke Fan Agnes,$400,,,,,,,,,,
+Third Choice - Right,,Burmy,16,31,Shed Skin,Hasty (+Spe / -Def),None,Bug Bite,Electroweb,Psysmack,Infestation
+,,Natu,16,31,Vigilance,Modest (+SpA / -Atk),None,Confusion,Air Cutter,Night Shade,Confuse Ray
+,,Purrloin,17,31,Magician,Jolly (+Spe / -SpA),None,Feint Attack,Fury Swipes,Pursuit,Hone Claws
+,,,,,,,,,,,
+Lumiose City,,,,,,,,,,,
+Professor Sycamore,"$1,000",,,,,,,,,,
+,,Treecko,17,31,Overgrow,Adamant (+Atk / -SpA),None,Razor Leaf,Fury Cutter,Quick Attack,Leech Seed
+,,Torchic,17,31,Blaze,Jolly (+Spe / -SpA),None,Flame Wheel,Aerial Ace,Quick Attack,Work Up
+,,Mudkip,17,31,Torrent,Adamant (+Atk / -SpA),None,Aqua Jet,Bulldoze,Rock Smash,Supersonic
+,,,,,,,,,,,
+Route 5,,,,,,,,,,,
+Twins Faith & Joy,$600,,,,,,,,,,
+Double Battle,,Magby,18,31,Evaporation,Modest (+SpA / -Atk),None,Ember,Bubble Beam,Smog,Fire Spin
+,,Elekid,18,31,Galvanize,Adamant (+Atk / -SpA),None,Spark,Force Palm,Quick Attack,Screech
+,,Cleffa,18,31,Magic Guard,Calm (+SpD / -Atk),None,Disarming Voice,Magical Leaf,Sweet Kiss,Life Dew
+,,Igglybuff,18,31,Amplifier,Quiet (+SpA / -Spe),None,Disarming Voice,Echoed Voice,Sing,Charm
+Tierno,"$1,250",,,,,,,,,,
+Level Cap: 19,,Mareep,18,31,Static,Quiet (+SpA / -Spe),Air Balloon,Shock Wave,Dragon Breath,Swift,Confuse Ray
+,,Noibat,18,31,Berserk,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Air Cutter,Dragon Breath,Snarl,Supersonic
+,,Sandile,18,31,Moxie,Jolly (+Spe / -SpA),Muscle Band,Bulldoze,Bite,Rock Tomb,Sand Tomb
+,,Skiddo,18,31,Grass Pelt,Careful (+SpD / -SpA),Berry Juice,Razor Leaf,Rock Tomb,Bulldoze,Leech Seed
+,,Tepig,18,31,Hustle,Adamant (+Atk / -SpA),Expert Belt,Flame Charge,Mach Punch,Smack Down,Yawn
+,,Corphish,19,31,Tough Claws,Brave (+Atk / -Spe),Thinking Cap,Aqua Jet,Knock Off,Smack Down,Fury Cutter
+Rising Star Hamish,$450,,,,,,,,,,
+,,Abra,19,31,Trace,Timid (+Spe / -Atk),None,Psybeam,Vacuum Burst,Shock Wave,Weary Gaze
+,,Mienfoo,19,31,Steel Toe,Naive (+Spe / -SpD),None,Double Kick,Aerial Ace,Thief,Fake Out
+,,Misdreavus,20,31,Levitate,Rash (+SpA / -SpD),None,Ominous Wind,Disarming Voice,Magical Leaf,Confuse Ray
+Roller Skater Winnie,$400,,,,,,,,,,
+Reward: Rare Candy,,Gothita,19,31,Enervate,Modest (+SpA / -Atk),None,Psybeam,Snarl,Flame Burst,Flatter
+,,Chinchou,19,31,Volt Absorb,Hasty (+Spe / -Def),None,Bubble Beam,Thunder Shock,Mirror Shot,Eerie Impulse
+,,Doduo,20,31,Hustle,Naughty (+Atk / -SpD),None,Bulldoze,Pluck,Pounce,Feather Dance
+Backpacker Heike,$450,,,,,,,,,,
+,,Darumaka,20,31,Hustle,Jolly (+Spe / -SpA),None,Flame Wheel,Psysmack,Rock Tomb,Yawn
+,,Elgyem,20,31,Analytic,Quiet (+SpA / -Spe),None,Psybeam,Shock Wave,Ancient Power,Disable
+,,Sneasel,21,31,Technician,Adamant (+Atk / -SpA),None,Feint Attack,Ice Shard,Metal Claw,Quick Attack
+Youngster Keita,$450,,,,,,,,,,
+,,Mankey,20,31,Inner Focus,Hasty (+Spe / -Def),None,Force Palm,Shadow Sneak,Covet,Smack Down
+,,Koffing,20,31,Levitate,Quiet (+SpA / -Spe),None,Acid,Incinerate,Ominous Wind,Poison Gas
+,,Gloom,21,31,Effect Spore,Bold (+Def / -Atk),None,Mega Drain,Acid Spray,Struggle Bug,Ingrain
+,,,,,,,,,,,
+Route 6 - Pathway,,,,,,,,,,,
+Tourist Hiroko,$500,,,,,,,,,,
+,,Exeggcute,21,31,Harvest,Quiet (+SpA / -Spe),Sitrus Berry,Mega Drain,Confusion,Ancient Power,Sleep Powder
+,,Ducklett,21,31,Serene Grace,Naughty (+Atk / -SpD),None,Bubble Beam,Aerial Ace,Trailblaze,Feather Dance
+,,Kirlia,22,31,Trace,Timid (+Spe / -Atk),None,Psybeam,Disarming Voice,Magical Leaf,Confuse Ray
+Tourist Eriko,$500,,,,,,,,,,
+,,Patrat,21,31,Trace,Lonely (+Atk / -Def),None,Super Fang,Bite,Low Kick,Confuse Ray
+,,Swirlix,21,31,Sweet Veil,Naughty (+Atk / -SpD),None,Covet,Trailblaze,Pounce,Cotton Spore
+,,Gulpin,22,31,Gooey,Calm (+SpD / -Atk),None,Acid Spray,Mud Shot,HP: Fairy,Yawn
+,,,,,,,,,,,
+Route 6 - West,,,,,,,,,,,
+"Poke Fan Family
+Jan & Erin",$400,,,,,,,,,,
+Double Battle,,Seel,22,31,Fur Coat,Rash (+SpA / -SpD),None,Bubble Beam,Aurora Beam,Fairy Wind,Aqua Ring
+,,Phanpy,22,31,Sturdy,Adamant (+Atk / -SpA),None,Bulldoze,Ice Shard,Tussle,Rapid Spin
+,,Lickitung,23,31,Thick Fat,Brave (+Atk / -Spe),None,Chip Away,Poison Tail,Rollout,Defense Curl
+,,Growlithe,23,31,Intimidate,Jolly (+Spe / -SpA),None,Flame Wheel,Double Kick,Bite,Noble Roar
+Backpacker Roderick,$400,,,,,,,,,,
+Reward: Lax Mint,,Pineco,22,31,Sturdy,Brave (+Atk / -Spe),None,Steamroller,Magnet Bomb,Rollout,Self-Destruct
+,,Spearow,22,31,Intimidate,Adamant (+Atk / -SpA),None,Thief,Pluck,Pursuit,Agility
+,,Palpitoad,23,31,Water Absorb,Modest (+SpA / -Atk),None,Bubble Beam,Mud Shot,Acid,Aqua Ring
+,,,,,,,,,,,
+Route 6 - East,,,,,,,,,,,
+Backpacker Jerome,$400,,,,,,,,,,
+Double Battle,,Croagunk,22,31,Venom Ejection,Modest (+SpA / -Atk),None,Acid,Vacuum Wave,Mud-Slap,Fake Out
+,,Shelmet,22,31,Shell Armor,Quiet (+SpA / -Spe),None,Struggle Bug,Weary Gaze,Mega Drain,Acid Spray
+,,Snover,23,31,Thick Fat,Adamant (+Atk / -SpA),None,Razor Leaf,Ice Punch,Bulldoze,Grass Whistle
+,,Doublade,23,31,No Guard,Brave (+Atk / -Spe),None,Smart Strike,Shadow Sneak,Aerial Ace,Fury Cutter
+Tourist Mari,$400,,,,,,,,,,
+Reward: TM98 Bullet Punch,,Mime Jr.,22,31,Prankster,Timid (+Spe / -Atk),Flame Orb,Psybeam,Fairy Wind,Copycat,Trick
+,,Eevee,22,31,Fur Coat,Adamant (+Atk / -SpA),Sky Plate,Chroma Crash,Covet,Pounce,Quick Attack
+,,Poliwhirl,23,31,Water Absorb,Naive (+Spe / -SpD),None,Aqua Jet,Force Palm,Psysmack,Aqua Ring
+,,,,,,,,,,,
+Palace Gym,,,,,,,,,,,
+Pokemon Ranger Chaise,$550,,,,,,,,,,
+,,Cottonee,24,31,Prankster,Bold (+Def / -Atk),Heat Rock,Mega Drain,Disarming Voice,Air Cutter,Sunny Day
+,,Sunkern,24,31,Solar Power,Modest (+SpA / -Atk),Quick Claw,Mega Drain,Incinerate,Mud Shot,Leech Seed
+,,Nuzleaf,24,31,Chlorophyll,Adamant (+Atk / -SpA),Focus Band,Razor Leaf,Feint Attack,Ice Shard,Fake Out
+,,Grotle,24,31,Grass Pelt,Adamant (+Atk / -SpA),Yache Berry (Anti-Ice),Razor Leaf,Bulldoze,Rock Tomb,Bite
+Pokemon Ranger Twiggy,$550,,,,,,,,,,
+,,Foongus,24,31,Regenerator,Sassy (+SpD / -Spe),Eviolite,Mega Drain,Acid,Hex,Toxic
+,,Pumpkaboo (Super),24,31,Channel,Bold (+Def / -Atk),Flame Orb,Mega Drain,Shadow Sneak,Incinerate,Confuse Ray
+,,Tangela,24,31,Regenerator,Modest (+SpA / -Atk),Red Card,Mega Drain,Ancient Power,Knock Off,Substitute
+,,Bayleef,24,31,Overgrow,Modest (+SpA / -Atk),Berry Juice,Magical Leaf,Disarming Voice,Ancient Power,Light Screen
+Leader Ramos,"$1,500",,,,,,,,,,
+Level Cap: 25,,Ferroseed,24,31,Iron Barbs,Brave (+Atk / -Spe),Occa Berry (Anti-Fire),Razor Leaf,Magnet Bomb,Knock Off,Spikes
+Reward: TM86 Grass Knot,,Ekans,24,31,Unnerve,Adamant (+Atk / -SpA),Muscle Band,Poison Fang,Bite,Rock Tomb,Screech
+Reward: Bottle Cap,,Lileep,24,31,Storm Drain,Bold (+Def / -Atk),Big Root,Mega Drain,Ancient Power,Acid,Leech Seed
+,,Lombre,24,31,Inner Focus,Modest (+SpA / -Atk),Expert Belt,Mega Drain,Chilling Water,Aurora Beam,Fake Out
+,,Skiploom,24,31,Effect Spore,Timid (+Spe / -Atk),Yache Berry (Anti-Ice),Mega Drain,Air Cutter,Ominous Wind,Strength Sap
+,,Ivysaur,25,31,Effect Spore,Timid (+Spe / -Atk),King's Rock,Mega Drain,Acid,Mud Shot,Leech Seed
+,,,,,,,,,,,
+Route 7,,,,,,,,,,,
+Artist Georgia,$300,,,,,,,,,,
+,,Ditto,25,31,Imposter,Hasty (+Spe / -Def),None,Transform,,,
+,,Porygon,25,31,Color Change,Quiet (+SpA / -Spe),None,Charge Beam,Signal Beam,Psybeam,Electric Terrain
+,,Loudred,25,31,Amplifier,Modest (+SpA / -Atk),None,Round,Snarl,Disarming Voice,Shock Wave
+Artist Pierre,$300,,,,,,,,,,
+,,Munchlax,25,31,Gluttony,Brave (+Atk / -Spe),Sitrus Berry,Chip Away,Rock Smash,Smack Down,Yawn
+,,Skitty,25,31,Mastery,Modest (+SpA / -Atk),None,Relic Song,Disarming Voice,Snarl,Charm
+,,Smeargle,25,31,Adaptability,Adamant (+Atk / -SpA),None,Headbutt,Pluck,Bone Club,Protect
+Serena/Calem,,,,,,,,,,,
+,,Espurr,25,31,Inner Focus,Modest (+SpA / -Atk),None,Psybeam,Disarming Voice,Fake Out,Light Screen
+,,Bunnelby,25,31,Cheek Pouch,Jolly (+Spe / -SpA),Sitrus Berry,Bulldoze,Double Kick,Rock Tomb,Pounce
+If Starter is Chespin,,Braixen,26,31,Mystic Shroud,Timid (+Spe / -Atk),None,Flame Burst,Psybeam,Scorching Sands,Fire Spin
+If Starter is Fennekin,,Frogadier,26,31,Torrent,Modest (+SpA / -Atk),None,Water Pulse,Gloom,Air Cutter,Quick Attack
+If Starter is Froakie,,Quilladin,26,31,Mold Breaker,Adamant (+Atk / -SpA),None,Trailblaze,Vital Throw,Rock Tomb,Grassy Terrain
+Trevor & Tierno,"$1,000",,,,,,,,,,
+Double Battle,,Floette,25,31,Magic Guard,Modest (+SpA / -Atk),None,Disarming Voice,Mega Drain,Air Cutter,Clear Smog
+,,Pikachu,25,31,Lightning Rod,Naughty (+Atk / -SpD),None,Spark,Trailblaze,Aqua Jet,Thunder Wave
+,,Wartortle,26,31,Torrent,Quiet (+SpA / -Spe),None,Water Pulse,Mirror Shot,Vacuum Wave,Life Dew
+,,Krokorok,25,31,Intimidate,Jolly (+Spe / -SpA),None,Bulldoze,Bite,Rock Tomb,Swagger
+,,Flaaffy,25,31,Static,Quiet (+SpA / -Spe),None,Shock Wave,Signal Beam,Mirror Shot,Thunder Wave
+,,Pignite,26,31,Blaze,Adamant (+Atk / -SpA),None,Flame Wheel,Vital Throw,Assurance,Mach Punch
+,,,,,,,,,,,
+Connecting Cave,,,,,,,,,,,
+Pokemon Breeder Mercy,$800,,,,,,,,,,
+Double Battle,,Pawniard,26,31,Defiant,Naughty (+Atk / -SpD),None,Feint Attack,Metal Claw,Low Sweep,Fury Cutter
+,,Spritzee,26,31,Misty Surge,Quiet (+SpA / -Spe),None,Disarming Voice,Clear Smog,Psybeam,Charm
+,,Finneon,26,31,Storm Drain,Modest (+SpA / -Atk),None,Bubble Beam,Shock Wave,Disarming Voice,Soak
+,,Weepinbell,26,31,Mold Breaker,Brave (+Atk / -Spe),None,Razor Leaf,Poison Tail,Knock Off,Strength Sap
+,,,,,,,,,,,
+Route 8 - Upper,,,,,,,,,,,
+Rising Star Paulette,$600,,,,,,,,,,
+,,Woobat,26,31,Amplifier,Mild (+SpA / -Def),None,Psybeam,Air Cutter,Snarl,Disarming Voice
+,,Buizel,26,31,Water Bubble,Adamant (+Atk / -SpA),None,Headbutt,Aqua Step,Ice Fang,Bite
+,,Fraxure,27,31,Fearsome,Naive (+Spe / -SpD),None,Breaking Swipe,Rock Tomb,Low Kick,Counter
+Rising Star Rhys,$600,,,,,,,,,,
+,,Inkay,26,31,Color Change,Jolly (+Spe / -SpA),None,Knock Off,Psysmack,Pluck,Psychic Terrain
+,,Archen,26,31,Hustle,Lonely (+Atk / -Def),None,Rock Tomb,Pluck,Bite,Pounce
+,,Drilbur,27,31,Sand Force,Jolly (+Spe / -SpA),None,Bulldoze,Metal Claw,Rock Slide,Sandstorm
+Black Belt Cadoc,$500,,,,,,,,,,
+,,Bagon,26,31,Intimidate,Hasty (+Spe / -Def),None,Breaking Swipe,Flame Wheel,Bite,Scary Face
+,,Taillow,26,31,Scrappy,Naughty (+Atk / -SpD),None,Chip Away,Pluck,Shadow Sneak,Trailblaze
+,,Machoke,27,31,Lockdown,Lonely (+Atk / -Def),None,Low Sweep,Rock Tomb,Tussle,Mach Punch
+,,,,,,,,,,,
+Glittering Cave,,,,,,,,,,,
+Team Flare Flunkie,$250,,,,,,,,,,
+,,Yamask,27,31,Cursed Body,Quiet (+SpA / -Spe),None,Ominous Wind,Mirror Shot,Ancient Power,Scary Face
+,,Poochyena,27,31,Strong Jaw,Jolly (+Spe / -SpA),None,Bite,Poison Fang,Spirit Break,Roar
+,,Goldeen,27,31,Lightning Rod,Jolly (+Spe / -SpA),None,Aqua Jet,Pluck,Covet,Flip Turn
+,,Scraggy,27,31,Intimidate,Adamant (+Atk / -SpA),None,Feint Attack,Low Sweep,Trailblaze,Curse
+Team Flare Grunt,$750,,,,,,,,,,
+,,Teddiursa,27,31,Unnerve,Naughty (+Atk / -SpD),None,Fury Swipes,Covet,Bulldoze,Charm
+,,Vullaby,27,31,Backlash,Careful (+SpD / -SpA),None,Knock Off,Pluck,Bone Club,Roost
+,,Electrike,27,31,Intimidate,Modest (+SpA / -Atk),None,Shock Wave,Gloom,Flame Burst,Work Up
+,,Dragonair,27,31,Multiscale,Jolly (+Spe / -SpA),None,Breaking Swipe,Flame Charge,Aqua Jet,Thunder Wave
+Team Flare Frankie,"$1,000",,,,,,,,,,
+Level Cap: 28,,Baltoy,27,31,Enervate,Bold (+Def / -Atk),Thinking Cap,Psybeam,Mud Shot,Ancient Power,Sandstorm
+,,Helioptile,27,31,Sand Veil,Modest (+SpA / -Atk),Chople Berry (Anti-Fighting),Charge Beam,Mud Shot,Flip Turn,Glare
+,,Onix,27,31,Sturdy,Adamant (+Atk / -SpA),Weakness Policy,Rock Slide,Bulldoze,Rock Smash,Rock Polish
+,,Houndour,27,31,Unnerve,Modest (+SpA / -Atk),Expert Belt,Flame Burst,Gloom,Sludge,Twilight Terrain
+,,Golbat,27,31,Merciless,Adamant (+Atk / -SpA),Focus Band,Poison Fang,Acrobatics,Pounce,Confuse Ray
+,,Zweilous,28,31,Berserk,Timid (+Spe / -Atk),Sitrus Berry,Snarl,Dragon Breath,Rock Tomb,Fake Tears
+,,,,,,,,,,,
+Route 8 - Lower,,,,,,,,,,,
+Fisherman Shad,$500,,,,,,,,,,
+First Choice - Left,,Shellder,28,31,Sturdy,Adamant (+Atk / -SpA),None,Razor Shell,Ice Fang,Ice Shard,Toxic Spikes
+,,Drowzee,28,31,Bad Dreams,Modest (+SpA / -Atk),None,Psybeam,Gloom,Venoshock,Hypnosis
+,,Staryu,29,31,Illuminate,Timid (+Spe / -Atk),None,Brine,Psybeam,Signal Beam,Aurora Beam
+Fisherman Wharton,$500,,,,,,,,,,
+First Choice - Right,,Gligar,28,31,Poison Heal,Jolly (+Spe / -SpA),None,Bulldoze,Aerial Ace,Poison Fang,Knock Off
+,,Mantyke,28,31,Water Absorb,Bold (+Def / -Atk),None,Chilling Water,Air Cutter,Signal Beam,Aqua Ring
+,,Tentacool,29,31,Poison Point,Modest (+SpA / -Atk),None,Water Pulse,Acid,Hex,Toxic
+Swimmer Genevieve,$750,,,,,,,,,,
+Second Choice - Left,,Skrelp,28,31,Venom Ejection,Quiet (+SpA / -Spe),None,Bubble Beam,Sludge,Dragon Breath,Toxic Spikes
+,,Glameow,28,31,Inner Focus,Adamant (+Atk / -SpA),None,Double Hit,Shadow Claw,Tussle,Fake Out
+,,Wingull,29,31,Rain Dish,Mild (+SpA / -Def),None,Water Pulse,Air Cutter,Knock Off,Roost
+Swimmer Marissa,$750,,,,,,,,,,
+Second Choice - Right,,Binacle,28,31,Rough Skin,Brave (+Atk / -Spe),None,Razor Shell,Rock Tomb,Low Kick,Stealth Rock
+,,Sandshrew,28,31,Sand Veil,Lonely (+Atk / -Def),None,Bulldoze,Smart Strike,Fury Cutter,Sandstorm
+,,Seadra,29,31,Multiscale,Naive (+Spe / -SpD),None,Brine,Dragon Breath,Aurora Beam,Whirlpool
+,,,,,,,,,,,
+Cyllage Gym,,,,,,,,,,,
+Rising Star Didier,$800,,,,,,,,,,
+,,Bonsly,30,31,Sturdy,Brave (+Atk / -Spe),Muscle Band,Rock Slide,Trop Kick,Feint Attack,Curse
+,,Kabuto,30,31,Battle Armor,Adamant (+Atk / -SpA),Rindo Berry (Anti-Grass),Rock Slide,Razor Shell,Pounce,Accelerock
+,,Bronzor,30,31,Levitate,Sassy (+SpD / -Spe),Rocky Helmet,Magnet Bomb,Psybeam,Ancient Power,Exhaust
+,,Rhydon,30,31,Solid Rock,Adamant (+Atk / -SpA),Sitrus Berry,Rock Blast,Bulldoze,Thunder Fang,Ice Fang
+Rising Star Manon,$500,,,,,,,,,,
+Double Battle,,Lunatone,30,31,Mystic Shroud,Timid (+Spe / -Atk),Wise Glasses,Ancient Power,Ominous Wind,Barrage,Hypnosis
+,,Solrock,30,31,Mystic Shroud,Jolly (+Spe / -SpA),Muscle Band,Rock Slide,Psysmack,Flame Wheel,Accelerock
+Hiker Bernard,$800,,,,,,,,,,
+,,Nosepass,30,31,Solid Rock,Sassy (+SpD / -Spe),Eviolite,Ancient Power,Shock Wave,Scorching Sands,Thunder Wave
+,,Cubone,30,31,Backlash,Brave (+Atk / -Spe),Passho Berry (Anti-Water),Bone Rush,Rock Smash,Rock Slide,Thunder Punch
+,,Omanyte,30,31,Anger Shell,Modest (+SpA / -Atk),Salac Berry,Ancient Power,Water Pulse,Mud Shot,Toxic Spikes
+,,Graveler,30,31,Sturdy,Adamant (+Atk / -SpA),Quick Claw,Rock Slide,Bulldoze,Steamroller,Self-Destruct
+Leader Grant,"$2,000",,,,,,,,,,
+Double Battle,,Boldore,30,31,Sand Stream,Sassy (+SpD / -Spe),Eviolite,Ancient Power,Charge Beam,Vacuum Burst,Stealth Rock
+Level Cap: 31,,Tyrunt,30,31,Wyvernize,Jolly (+Spe / -SpA),Chople Berry (Anti-Fighting),Rock Slide,Headbutt,Fire Fang,Accelerock
+Reward: TM80 Rock Slide,,Cranidos,30,31,Sheer Force,Adamant (+Atk / -SpA),Quick Claw,Rock Slide,Rock Smash,Thunder Punch,Pursuit
+Reward: Bottle Cap,,Lairon,30,31,Sturdy,Brave (+Atk / -Spe),Aguav Berry,Magnet Bomb,Breaking Swipe,Rock Slide,Crunch
+,,Slugma,30,31,Evaporation,Quiet (+SpA / -Spe),Focus Band,Flame Burst,Ancient Power,Mud Shot,Clear Smog
+,,Pupitar,31,31,Battle Armor,Adamant (+Atk / -SpA),Passho Berry (Anti-Water),Rock Slide,Bulldoze,Bite,Ice Fang
+,,,,,,,,,,,
+Route 10,,,,,,,,,,,
+Psychic Robert,$600,,,,,,,,,,
+,,Vulpix,31,31,Mystic Shroud,Mild (+SpA / -Def),None,Flame Burst,Hex,Vacuum Burst,Will-O-Wisp
+,,Herdier,31,31,Intimidate,Jolly (+Spe / -SpA),None,Retaliate,Covet,Thunder Fang,Curse
+,,Duosion,32,31,Magic Guard,Quiet (+SpA / -Spe),None,Psybeam,Sludge,Brine,Recover
+Team Flare Flunkie,$300,,,,,,,,,,
+,,Snubbull,31,31,Fearsome,Naughty (+Atk / -SpD),None,Covet,Vital Throw,Ice Fang,Bulk Up
+,,Frillish,31,31,Essence Drain,Modest (+SpA / -Atk),None,Water Pulse,Hex,Aurora Beam,Strength Sap
+,,Minccino,31,31,Skill Link,Adamant (+Atk / -SpA),None,Fury Swipes,Bullet Seed,Knock Off,Encore
+,,Scraggy,32,31,Moxie,Brave (+Atk / -Spe),None,Feint Attack,Circle Throw,Smart Strike,Power-Up Punch
+Tourist Fumiko,$800,,,,,,,,,,
+Reward: Naughty Mint,,Rufflet,31,31,Defiant,Adamant (+Atk / -SpA),None,Rock Smash,Aerial Ace,Breaking Swipe,Roost
+,,Lampent,31,31,Shadow Tag,Timid (+Spe / -Atk),None,Flame Burst,Hex,Clear Smog,Will-O-Wisp
+,,Piloswine,32,31,Thick Fat,Brave (+Atk / -Spe),None,Ice Fang,Bulldoze,Psysmack,Amnesia
+Team Flare Grunt,$750,,,,,,,,,,
+,,Carvanha,31,31,Intimidate,Hasty (+Spe / -Def),None,Aqua Jet,Bite,Ice Fang,Rock Tomb
+,,Snorunt,31,31,Inner Focus,Adamant (+Atk / -SpA),None,Ice Shard,Headbutt,Smart Strike,Substitute
+,,Staravia,31,31,Intimidate,Jolly (+Spe / -SpA),None,Double Kick,Aerial Ace,Take Down,Pounce
+,,Magneton,32,31,Sturdy,Modest (+SpA / -Atk),None,Shock Wave,Mirror Shot,Aurora Beam,Magnet Rise
+Psychic Sayid,$600,,,,,,,,,,
+Reward: Rash Mint,,Shellos,31,31,Storm Drain,Quiet (+SpA / -Spe),None,Bubble Beam,Mud Shot,Aurora Beam,Spikes
+,,Metang,31,31,Clear Body,Adamant (+Atk / -SpA),None,Psysmack,Smart Strike,Take Down,Curse
+,,Nidorina,32,31,Filter,Naughty (+Atk / -SpD),None,Poison Fang,Bulldoze,Double Kick,Rock Slide
+,,,,,,,,,,,
+Route 11,,,,,,,,,,,
+Psychic Emanuel,$600,,,,,,,,,,
+,,Psyduck,32,31,Unaware,Timid (+Spe / -Atk),None,Chilling Water,Psybeam,Icy Wind,Exhaust
+,,Eelektrik,32,31,Levitate,Brave (+Atk / -Spe),None,Spark,Aqua Jet,Knock Off,Coil
+,,Haunter,33,31,Levitate,Mild (+SpA / -Def),None,Hex,Sludge,Night Shade,Confuse Ray
+"Brains & Brawn
+Frank & Sly",$800,,,,,,,,,,
+Double Battle,,Tyrogue,32,31,Guts,Naughty (+Atk / -SpD),None,Rock Smash,Aqua Step,Mach Punch,Rapid Spin
+,,Kadabra,32,31,Vex,Timid (+Spe / -Atk),None,Psybeam,Hex,Vacuum Burst,Exhaust
+,,Farfetch'd,33,31,Super Luck,Hasty (+Spe / -Def),None,Dual Wingbeat,Low Sweep,Knock Off,Agility
+,,Sigilyph,33,31,Mystic Shroud,Modest (+SpA / -Atk),None,Psybeam,Air Cutter,Glaciate,Reflect
+,,,,,,,,,,,
+Reflection Cave - 1F,,,,,,,,,,,
+Backpacker Lane,$500,,,,,,,,,,
+,,Stunky,32,31,Aftermath,Modest (+SpA / -Atk),None,Acid,Gloom,Flame Burst,Toxic
+,,Golett,32,31,Vigilance,Brave (+Atk / -Spe),None,Shadow Sneak,Bulldoze,Rock Slide,Power-Up Punch
+,,Sealeo,33,31,Filter,Relaxed (+Def / -Spe),None,Ice Shard,Chilling Water,Body Slam,Life Dew
+Battle Girl Hedvig,$500,,,,,,,,,,
+Reward: Thinking Cap,,Karrablast,32,31,Swarm,Jolly (+Spe / -SpA),None,Twineedle,Smart Strike,Knock Off,Encore
+,,Bergmite,32,31,Sturdy,Adamant (+Atk / -SpA),None,Ice Fang,Rock Tomb,Ice Shard,Curse
+,,Throh,33,31,Mold Breaker,Sassy (+SpD / -Spe),None,Vital Throw,Bulldoze,Body Slam,Bulk Up
+Hiker Dunstan,$500,,,,,,,,,,
+,,Slowpoke,32,31,Inner Focus,Quiet (+SpA / -Spe),None,Psybeam,Chilling Water,Sludge,Psychic Terrain
+,,Litleo,32,31,Moxie,Naughty (+Atk / -SpD),None,Take Down,Fire Fang,Pounce,Will-O-Wisp
+,,Hippopotas,33,31,Thick Fat,Brave (+Atk / -Spe),None,Bulldoze,Rock Tomb,Thunder Fang,Curse
+,,,,,,,,,,,
+Reflection Cave - B1F,,,,,,,,,,,
+Tourist Monami,$800,,,,,,,,,,
+Reward: Covert Cloak,,Feebas,32,31,Swift Swim,Modest (+SpA / -Atk),None,Water Pulse,Disarming Voice,Dragon Breath,Rain Dance
+,,Chansey,32,31,Natural Cure,Gentle (+SpD / -Def),None,Swift,Seismic Toss,Thunder Wave,Sing
+,,Togetic,33,31,Super Luck,Bold (+Def / -Atk),None,Disarming Voice,Air Cutter,Ancient Power,Charm
+Shauna,"$1,000",,,,,,,,,,
+Level Cap: 34,,Spoink,33,31,Magic Bounce,Modest (+SpA / -Atk),Colbur Berry (Anti-Dark),Psybeam,Gloom,Charge Beam,Reflect
+,,Pidgeotto,33,31,Quick Feet,Timid (+Spe / -Atk),Flame Orb,Air Slash,Vacuum Burst,Ominous Wind,Roost
+,,Eevee,33,31,Fur Coat,Jolly (+Spe / -SpA),Pixie Plate,Take Down,Chroma Crash,Bite,Pounce
+,,Sliggoo,33,31,Gooey,Bold (+Def / -Atk),Rocky Helmet,Dragon Breath,Chilling Water,Sludge,Toxic
+,,Growlithe,33,31,Intimidate,Jolly (+Spe / -SpA),King's Rock,Fire Fang,Thunder Fang,Double Kick,Morning Sun
+If Starter is Chespin,,Frogadier,34,31,Channel,Modest (+SpA / -Atk),Flame Orb,Water Shuriken,Gloom,Aurora Beam,Twilight Terrain
+If Starter is Fennekin,,Quilladin,34,31,Mold Breaker,Impish (+Def / -SpA),Coba Berry (Anti-Flying),Seed Bomb,Vital Throw,Rock Tomb,Leech Seed
+If Starter is Froakie,,Braixen,34,31,Mystic Shroud,Timid (+Spe / -Atk),Wise Glasses,Mystical Fire,Psybeam,Scorching Sands,Will-O-Wisp
+Tourist Haruto,$800,,,,,,,,,,
+,,Deerling,34,31,Serene Grace,Adamant (+Atk / -SpA),None,Body Slam,Trop Kick,Aerial Ace,Grass Whistle
+,,Remoraid,34,31,Mega Launcher,Mild (+SpA / -Def),None,Water Pulse,Poison Tail,Icicle Spear,Bullet Seed
+,,Nidorino,35,31,Sheer Force,Adamant (+Atk / -SpA),None,Poison Fang,Drill Run,Low Sweep,Breaking Swipe
+"Honeymooners
+Yuu & Ami","$1,200",,,,,,,,,,
+Double Battle,,Combee,34,31,Hustle,Hasty (+Spe / -Def),None,Silver Wind,Air Cutter,Extrasensory,Confuse Ray
+,,Tirtouga,34,31,Sturdy,Brave (+Atk / -Spe),None,Razor Shell,Rock Slide,Low Kick,Accelerock
+,,Persian,35,31,Unnerve,Naughty (+Atk / -SpD),None,Body Slam,Power Gem,Aqua Cutter,Fake Out
+,,Beautifly,35,31,Swarm,Timid (+Spe / -Atk),None,Signal Beam,Draining Kiss,Air Cutter,Mega Drain
+,,,,,,,,,,,
+Reflection Cave - B2F,,,,,,,,,,,
+Ace Trainer Emil,$500,,,,,,,,,,
+Double Battle,,Chimecho,36,31,Levitate,Timid (+Spe / -Atk),Occa Berry (Anti-Fire),Extrasensory,Mirror Shot,Snarl,Reflect
+Reward: Nugget,,Muk,36,31,Corrosion,Brave (+Atk / -Spe),Air Balloon,Poison Jab,Bulldoze,Shadow Sneak,Curse
+,,Gabite,36,31,Sand Veil,Jolly (+Spe / -SpA),Eviolite,Breaking Swipe,Bulldoze,Fire Fang,Sandstorm
+,,Clawitzer,36,31,Mega Launcher,Modest (+SpA / -Atk),Sitrus Berry,Water Pulse,Mud Shot,Signal Beam,Ancient Power
+,,Carbink,36,31,Sturdy,Quiet (+SpA / -Spe),Quick Claw,Ancient Power,Draining Kiss,Scorching Sands,Calm Mind
+,,,,,,,,,,,
+Reflection Cave - 1F - Return,,,,,,,,,,,
+Ace Trainer Monique,$800,,,,,,,,,,
+,,Skarmory,36,31,Sturdy,Careful (+SpD / -SpA),Red Card,Iron Head,Dual Wingbeat,Assurance,Spikes
+,,Prinplup,36,31,Competitive,Calm (+SpD / -Atk),Wacan Berry (Anti-Electric),Water Pulse,Flash Cannon,Aurora Beam,Aqua Ring
+,,Delcatty,36,31,Serene Grace,Modest (+SpA / -Atk),Chople Berry (Anti-Fighting),Relic Song,Extrasensory,Snore,Rest
+,,Kricketune,36,31,Amplifier,Timid (+Spe / -Atk),Insect Plate,Bug Buzz,Snarl,Mega Drain,Sing
+,,Hariyama,36,31,Stamina,Brave (+Atk / -Spe),Sitrus Berry,Reversal,Knock Off,Bullet Punch,Fake Out
+,,,,,,,,,,,
+Tower of Mastery,,,,,,,,,,,
+Serena/Calem,"$1,000",,,,,,,,,,
+,,Meowstic (M),37,31,Prankster,Bold (+Def / -Atk),Light Clay,Psyshock,Disarming Voice,Charm,Light Screen
+,,Glaceon,37,31,Snow Warning,Timid (+Spe / -Atk),Icicle Plate,Freeze-Dry,Chilling Water,Mud Shot,Charm
+,,Whirlipede,37,31,Merciless,Impish (+Def / -SpA),Sitrus Berry,Twineedle,Poison Tail,Knock Off,Toxic Spikes
+,,Vigoroth,37,31,Vital Spirit,Adamant (+Atk / -SpA),Chople Berry (Anti-Fighting),Slash,Knock Off,Aerial Ace,Bulk Up
+,,Dugtrio,37,31,Arena Trap,Adamant (+Atk / -SpA),Rindo Berry (Anti-Grass),Land's Wrath,Slash,Rock Slide,Knock Off
+If Starter is Chespin,,Braixen,38,31,Mystic Shroud,Timid (+Spe / -Atk),Wise Glasses,Mystical Fire,Psybeam,Scorching Sands,Will-O-Wisp
+If Starter is Fennekin,,Frogadier,38,31,Channel,Modest (+SpA / -Atk),Flame Orb,Water Shuriken,Gloom,Aurora Beam,Twilight Terrain
+If Starter is Froakie,,Quilladin,38,31,Mold Breaker,Impish (+Def / -SpA),Coba Berry (Anti-Flying),Seed Bomb,Vital Throw,Rock Tomb,Leech Seed
+,,,,,,,,,,,
+Shalour Gym,,,,,,,,,,,
+Roller Skater Dash,$750,,,,,,,,,,
+Lower Left,,Monferno,36,31,Blaze,Timid (+Spe / -Atk),Focus Band,Flamethrower,Vacuum Wave,Grass Knot,Slack Off
+,,Dusclops,36,31,Iron Fist,Sassy (+SpD / -Spe),Eviolite,Shadow Punch,Mach Punch,Thunder Punch,Confuse Ray
+,,Hawlucha,36,31,Mold Breaker,Naughty (+Atk / -SpD),Wacan Berry (Anti-Electric),Flying Press,Drain Punch,Feint Attack,Roost
+,,Sawk,37,31,Scrappy,Jolly (+Spe / -SpA),Roseli Berry (Anti-Fairy),Brick Break,Mega Punch,Ice Punch,Bulk Up
+Roller Skater Rolanda,$750,,,,,,,,,,
+Upper Left,,Dewott,36,31,Torrent,Adamant (+Atk / -SpA),Assault Vest,Razor Shell,Low Sweep,Knock Off,Flip Turn
+,,Lopunny,36,31,Scrappy,Jolly (+Spe / -SpA),Sitrus Berry,Dizzy Punch,Power-Up Punch,Acrobatics,Teeter Dance
+,,Breloom,36,31,Poison Heal,Adamant (+Atk / -SpA),Toxic Orb,Bullet Seed,Drain Punch,Rock Slide,Strength Sap
+,,Pangoro,37,31,Mold Breaker,Brave (+Atk / -Spe),Roseli Berry (Anti-Fairy),Crunch,Low Sweep,Bullet Punch,Parting Shot
+Roller Skater Kate,$750,,,,,,,,,,
+Upper Right,,Gurdurr,36,31,Guts,Brave (+Atk / -Spe),Flame Orb,Drain Punch,Rock Slide,Mach Punch,Bulk Up
+,,Pignite,36,31,Hustle,Adamant (+Atk / -SpA),Eviolite,Heat Crash,Vital Throw,Rock Slide,Yawn
+,,Toxicroak,36,31,Venom Ejection,Modest (+SpA / -Atk),King's Rock,Sludge,Vacuum Wave,Gloom,Fake Out
+,,Granbull,37,31,Fearsome,Jolly (+Spe / -SpA),Payapa Berry (Anti-Psychic),Spirit Break,Vital Throw,Ice Fang,Power-Up Punch
+Leader Korrina,"$2,500",,,,,,,,,,
+Level Cap: 38,,Medicham,37,31,Scrappy,Jolly (+Spe / -SpA),Coba Berry (Anti-Flying),Psycho Cut,Force Palm,Trop Kick,Bulk Up
+Reward: TM31 Brick Break,,Electabuzz,37,31,Galvanize,Jolly (+Spe / -SpA),Light Clay,Chip Away,Drain Punch,Thunder Wave,Light Screen
+Reward: Bottle Cap,,Beartic,37,31,Sheer Force,Jolly (+Spe / -SpA),Muscle Band,Icicle Crash,Force Palm,Aqua Jet,Yawn
+,,Hitmontop,37,31,Intimidate,Impish (+Def / -SpA),Lum Berry,Rock Smash,Zen Headbutt,Ice Punch,Fake Out
+,,Bisharp,37,31,Inner Focus,Adamant (+Atk / -SpA),Chople Berry (Anti-Fighting),Night Slash,Smart Strike,Cut,Screech
+,,Lucario,38,31,Competitive,Mild (+SpA / -Def),Shuca Berry (Anti-Ground),Aura Sphere,Flash Cannon,Thunder Punch,Vacuum Wave
+,,,,,,,,,,,
+Route 12,,,,,,,,,,,
+Backpacker Joren,$600,,,,,,,,,,
+,,Charmeleon,38,31,Flash Fire,Modest (+SpA / -Atk),None,Flamethrower,Scorching Sands,Dragon Breath,Morning Sun
+,,Cacturne,38,31,Water Absorb,Jolly (+Spe / -SpA),None,Needle Arm,Sucker Punch,Drain Punch,Trailblaze
+,,Kecleon,38,31,Protean,Adamant (+Atk / -SpA),None,Dizzy Punch,Zen Headbutt,Shadow Sneak,Recover
+Pokemon Breeder Foster,$900,,,,,,,,,,
+Double Battle,,Torkoal,39,31,White Smoke,Quiet (+SpA / -Spe),None,Lava Plume,Earth Power,Ancient Power,Clear Smog
+,,Venomoth,39,31,Tinted Lens,Timid (+Spe / -Atk),None,Bug Buzz,Sludge,Air Slash,Sleep Powder
+,,Bibarel,39,31,Vex,Adamant (+Atk / -SpA),None,Hyper Fang,Aqua Tail,Ice Fang,Curse
+,,Tauros,39,31,Sheer Force,Jolly (+Spe / -SpA),None,Body Slam,Zen Headbutt,Trop Kick,Swagger
+,,,,,,,,,,,
+Azure Bay,,,,,,,,,,,
+Swimmer Kieran,$600,,,,,,,,,,
+,,Luvdisc,39,31,Marvel Scale,Modest (+SpA / -Atk),None,Water Pulse,Draining Kiss,Air Slash,Charm
+,,Chatot,39,31,Amplifier,Timid (+Spe / -Atk),None,Chatter,Air Slash,Synchronoise,Roost
+,,Qwilfish,40,31,Intimidate,Jolly (+Spe / -SpA),None,Waterfall,Poison Jab,Aqua Jet,Toxic
+Swimmer Romy,$600,,,,,,,,,,
+,,Gorebyss,39,31,Swift Swim,Modest (+SpA / -Atk),None,Surf,Extrasensory,Aurora Beam,Rain Dance
+,,Yanmega,39,31,Speed Boost,Timid (+Spe / -Atk),None,Bug Buzz,Air Slash,Vacuum Burst,U-turn
+,,Kingler,40,31,Anger Shell,Adamant (+Atk / -SpA),None,Aqua Cutter,Meteor Mash,Knock Off,Aqua Ring
+Backpacker Ewan,$600,,,,,,,,,,
+Reward: TM81 X-Scissor,,Heracross,39,31,Swarm,Jolly (+Spe / -SpA),None,X-Scissor,Storm Throw,Breaking Swipe,Quick Attack
+,,Ambipom,39,31,Skill Link,Adamant (+Atk / -SpA),None,Fury Swipes,Pin Missile,Zing Zap,Bulk Up
+,,Exeggutor,40,31,Harvest,Quiet (+SpA / -Spe),Sitrus Berry,Giga Drain,Extrasensory,Ancient Power,Stun Spore
+,,,,,,,,,,,
+Route 13,,,,,,,,,,,
+Team Flare Frankie,"$1,500",,,,,,,,,,
+,,Golbat,40,31,Inner Focus,Adamant (+Atk / -SpA),Sitrus Berry,Cross Poison,Acrobatics,X-Scissor,Hypnosis
+,,Heliolisk,40,31,Solar Power,Modest (+SpA / -Atk),Heat Rock,Parabolic Charge,Tri Attack,Scorching Sands,Sunny Day
+,,Claydol,40,31,Enervate,Bold (+Def / -Atk),Rocky Helmet,Mud Bomb,Stored Power,Charge Beam,Cosmic Power
+,,Zweilous,40,31,Fearsome,Timid (+Spe / -Atk),Roseli Berry (Anti-Fairy),Dark Pulse,Dragon Pulse,Flash Cannon,Roar
+,,Steelix,40,31,Sheer Force,Brave (+Atk / -Spe),Thinking Cap,Iron Tail,Bulldoze,Rock Slide,Crunch
+,,Houndoom,41,31,Berserk,Timid (+Spe / -Atk),Shuca Berry (Anti-Ground),Flamethrower,Dark Pulse,Sludge,Scorching Sands
+,,,,,,,,,,,
+Kalos Power Plant,,,,,,,,,,,
+Team Flare Grunt 1,"$1,000",,,,,,,,,,
+,,Aerodactyl,41,31,Unnerve,Lonely (+Atk / -Def),Wacan Berry (Anti-Electric),Rock Slide,Dual Wingbeat,Thunder Fang,Agility
+,,Dustox,41,31,Shield Dust,Bold (+Def / -Atk),Black Sludge,Acid Spray,Electroweb,Toxic,Moonlight
+,,Zangoose,41,31,Guts,Adamant (+Atk / -SpA),Flame Orb,Slash,Storm Throw,Night Slash,Bulk Up
+,,Spinda,41,31,Rattled,Timid (+Spe / -Atk),Focus Band,Uproar,Extrasensory,Sucker Punch,Calm Mind
+,,Donphan,41,31,Sturdy,Adamant (+Atk / -SpA),Passho Berry (Anti-Water),Drill Run,Fire Fang,Knock Off,Ice Shard
+Team Flare Grunt 2,"$1,000",,,,,,,,,,
+,,Noctowl,41,31,Vigilance,Timid (+Spe / -Atk),King's Rock,Esper Wing,Air Slash,Gloom,Reflect
+,,Hippowdon,41,31,Thick Fat,Brave (+Atk / -Spe),Thinking Cap,Thousand Waves,Body Slam,Thunder Fang,Curse
+,,Weezing,41,31,Levitate,Modest (+SpA / -Atk),Passho Berry (Anti-Water),Sludge Bomb,Flamethrower,Self-Destruct,Toxic
+,,Relicanth,41,31,Sturdy,Adamant (+Atk / -SpA),Expert Belt,Dive,Rock Slide,Zen Headbutt,Aqua Jet
+,,Parasect,41,31,Essence Drain,Brave (+Atk / -Spe),Leftovers,Leech Life,Shadow Claw,Knock Off,Spore
+Team Flare Grunt 3,"$1,000",,,,,,,,,,
+,,Emolga,41,31,Motor Drive,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Parabolic Charge,Air Slash,Flip Turn,Nuzzle
+,,Furret,41,31,Fur Coat,Adamant (+Atk / -SpA),Silk Scarf,Hyper Fang,Rock Climb,U-turn,Coil
+,,Klang,41,31,Levitate,Jolly (+Spe / -SpA),Occa Berry (Anti-Fire),Iron Head,Zing Zap,Rock Tomb,Screech
+,,Druddigon,41,31,Mold Breaker,Adamant (+Atk / -SpA),Muscle Band,Dragon Claw,Crunch,Iron Head,Strength
+,,Lapras,41,31,Shell Armor,Modest (+SpA / -Atk),Leftovers,Surf,Freeze-Dry,Whirlpool,Perish Song
+Team Flare Grunt 4,"$1,000",,,,,,,,,,
+,,Bastiodon,41,31,Battle Armor,Adamant (+Atk / -SpA),Air Balloon,Rock Slide,Iron Head,Icicle Crash,Stealth Rock
+,,Mantine,41,31,Water Absorb,Bold (+Def / -Atk),Wacan Berry (Anti-Electric),Scald,Air Slash,Mud Bomb,Agility
+,,Simisear,41,31,Technician,Hasty (+Spe / -Def),Life Orb,Incinerate,Bite,Aerial Ace,Yawn
+,,Stunfisk,41,31,Storm Drain,Modest (+SpA / -Atk),Quick Claw,Mud Bomb,Discharge,Bubble Beam,Electric Terrain
+,,Malamar,41,31,Color Change,Jolly (+Spe / -SpA),Focus Band,Night Slash,Psycho Cut,Brick Break,Knock Off
+Team Flare Felix,"$2,000",,,,,,,,,,
+,,Linoone,41,31,Gluttony,Adamant (+Atk / -SpA),Aguav Berry,Slash,Play Rough,Cut,U-turn
+,,Rotom (Mow),41,31,Levitate,Modest (+SpA / -Atk),Leftovers,Discharge,Leaf Storm,Hex,Thunder Wave
+,,Huntail,41,31,Rough Skin,Adamant (+Atk / -SpA),Dread Plate,Dive,Crunch,Ice Fang,Recover
+,,Scizor,41,31,Technician,Adamant (+Atk / -SpA),Occa Berry (Anti-Fire),Bug Bite,Iron Head,Dual Wingbeat,Mach Punch
+,,Quilava,41,31,Flash Fire,Modest (+SpA / -Atk),Passho Berry (Anti-Water),Lava Plume,Mud Bomb,Snarl,Will-O-Wisp
+,,Gengar,42,31,Fearsome,Modest (+SpA / -Atk),Air Balloon,Shadow Ball,Sludge,Dazzling Gleam,Confuse Ray
+Team Flare Aliana,"$2,500",,,,,,,,,,
+Double Battle,,Camerupt,41,31,Magma Splash,Quiet (+SpA / -Spe),Focus Sash,Lava Plume,Earth Power,Power Gem,Stealth Rock
+Level Cap: 42,,Vibrava,41,31,Tinted Lens,Timid (+Spe / -Atk),Shell Bell,Bug Buzz,Dragon Pulse,Mud Bomb,Defog
+,,Tropius,41,31,Harvest,Bold (+Def / -Atk),Yache Berry (Anti-Ice),Giga Drain,Air Slash,Power Gem,Leech Seed
+,,Croconaw,41,31,Intimidate,Careful (+SpD / -SpA),Eviolite,Waterfall,Breaking Swipe,Ice Fang,Knock Off
+,,Garbodor,41,31,Corrosion,Adamant (+Atk / -SpA),Air Balloon,Cross Poison,Iron Head,Rock Slide,Toxic Spikes
+,,Banette,42,31,Cursed Body,Adamant (+Atk / -SpA),Colbur Berry (Anti-Dark),Shadow Claw,Slash,Night Shade,Will-O-Wisp
+,,,,,,,,,,,
+Lumiose Gym,,,,,,,,,,,
+"Schoolboys
+Arno, Sherlock, & Finnian","$1,000",,,,,,,,,,
+,,Pachirisu,44,31,Fur Coat,Modest (+SpA / -Atk),Air Balloon,Parabolic Charge,Super Fang,Volt Switch,Thunder Wave
+,,Lanturn,44,31,Volt Absorb,Calm (+SpD / -Atk),Shell Bell,Surf,Discharge,Aurora Beam,Aqua Ring
+,,Volbeat,44,31,Swarm,Timid (+Spe / -Atk),King's Rock,Bug Buzz,Discharge,Psyshock,Moonlight
+,,Eelektross,44,31,Levitate,Brave (+Atk / -Spe),Assault Vest,Zing Zap,Surf,Knock Off,Aqua Jet
+"Rising Stars
+Estel, Nelly, & Helene","$1,000",,,,,,,,,,
+,,Galvantula,44,31,Unnerve,Modest (+SpA / -Atk),Focus Sash,Bug Buzz,Discharge,Giga Drain,Sticky Web
+,,Clefable,44,31,Magic Guard,Bold (+Def / -Atk),Babiri Berry (Anti-Steel),Dazzling Gleam,Psyshock,Charge Beam,Exhaust
+,,Zebstrika,44,31,Sap Sipper,Adamant (+Atk / -SpA),Expert Belt,Wild Charge,Blaze Kick,Trop Kick,Electric Terrain
+,,Dedenne,44,31,Cheek Pouch,Calm (+SpD / -Atk),Sitrus Berry,Parabolic Charge,Moonblast,Energy Ball,Nuzzle
+"Ace Trainers
+Mathis, Maxim, & Rico","$1,000",,,,,,,,,,
+,,Plusle,44,31,Cheerleader,Modest (+SpA / -Atk),Wise Glasses,Thunderbolt,Dazzling Gleam,Shadow Ball,Nuzzle
+,,Snorlax,44,31,Gluttony,Brave (+Atk / -Spe),Aguav Berry,Body Slam,Zen Headbutt,Ice Punch,Curse
+,,Electrode,44,31,Competitive,Modest (+SpA / -Atk),Shuca Berry (Anti-Ground),Discharge,Foul Play,Aurora Beam,Electric Terrain
+,,Magnezone,44,31,Sturdy,Quiet (+SpA / -Spe),Thinking Cap,Discharge,Flash Cannon,Aura Sphere,Thunder Wave
+"Poke Fans
+Abigail, Lydie, & Tara","$1,000",,,,,,,,,,
+,,Luxio,44,31,Intimidate,Jolly (+Spe / -SpA),Focus Sash,Zing Zap,Crunch,Ice Fang,Electric Terrain
+,,Drifblim,44,31,Channel,Modest (+SpA / -Atk),Flame Orb,Shadow Ball,Air Slash,Vacuum Burst,Strength Sap
+,,Lumineon,44,31,Storm Drain,Timid (+Spe / -Atk),Splash Plate,Surf,Discharge,Air Slash,Flip Turn
+,,Ampharos,44,31,Illuminate,Quiet (+SpA / -Spe),Quick Claw,Thunderbolt,Power Gem,Signal Beam,Eerie Impulse
+Leader Clemont,"$3,000",,,,,,,,,,
+Level Cap: 45,,Beheeyem,44,31,Synchronize,Bold (+Def / -Atk),Shuca Berry (Anti-Ground),Extrasensory,Thunderbolt,Dark Pulse,Reflect
+Reward: TM93 Wild Charge,,Gigalith,44,31,Sturdy,Quiet (+SpA / -Spe),Red Card,Power Gem,Mud Bomb,Charge Beam,Stealth Rock
+Reward: Bottle Cap,,Porygon-Z,44,31,Mastery,Timid (+Spe / -Atk),Shell Bell,Tri Attack,Discharge,Psyshock,Recover
+Reward: Ability Machine,,Raichu,45,31,Surge Surfer,Adamant (+Atk / -SpA),Life Orb,Zing Zap,Aqua Tail,Brick Break,Electric Terrain
+,,Rotom (Wash),45,31,Levitate,Calm (+SpD / -Atk),Rindo Berry (Anti-Grass),Discharge,Hydro Pump,Hex,Thunder Wave
+,,Manectric,45,31,"Electric Surge /
+Mastery",Modest (+SpA / -Atk),Megite Y,Discharge,Flamethrower,Gloom,Volt Switch
+,,,,,,,,,,,
+Route 14,,,,,,,,,,,
+Serena/Calem,"$1,500",,,,,,,,,,
+,,Meowstic (F),47,31,Psychic Surge,Modest (+SpA / -Atk),Focus Sash,Psyshock,Shadow Ball,Bug Buzz,Reflect
+,,Jolteon,47,31,Technician,Modest (+SpA / -Atk),Shuca Berry (Anti-Ground),Shock Wave,Mega Drain,Vacuum Burst,Snarl
+,,Scolipede,47,31,Speed Boost,Adamant (+Atk / -SpA),Charti Berry (Anti-Rock),X-Scissor,Poison Jab,Knock Off,Venom Drench
+,,Barbaracle,48,31,Rough Skin,Careful (+SpD / -SpA),Assault Vest,Aqua Cutter,Rock Climb,Cross Chop,Icicle Crash
+,,Lopunny,48,31,Scrappy,Adamant (+Atk / -SpA),Flame Orb,Dizzy Punch,Jump Kick,Play Rough,Switcheroo
+If Starter is Chespin,,Delphox,48,31,Mystic Shroud,Timid (+Spe / -Atk),Power Herb,Heat Wave,Psychic,Solar Beam,Will-O-Wisp
+If Starter is Fennekin,,Greninja,48,31,Protean,Modest (+SpA / -Atk),Lum Berry,Surf,Dark Pulse,Extrasensory,U-turn
+If Starter is Froakie,,Chesnaught,48,31,Iron Barbs,Adamant (+Atk / -SpA),Coba Berry (Anti-Flying),Seed Bomb,Submission,Strength,Bulk Up
+Pokemon Ranger Melina,$800,,,,,,,,,,
+Reward: Black Sludge,,Marshtomp,46,31,Torrent,Brave (+Atk / -Spe),None,Waterfall,Thousand Waves,Ice Punch,Curse
+,,Arbok,46,31,Unnerve,Jolly (+Spe / -SpA),None,Poison Jab,Crunch,Ice Fang,Glare
+,,Carnivine,47,31,Arena Trap,Brave (+Atk / -Spe),None,Leaf Blade,Iron Head,Crunch,Grass Whistle
+,,Accelgor,47,31,Mastery,Modest (+SpA / -Atk),None,Bug Buzz,Dark Pulse,Giga Drain,Acid Spray
+Pokemon Ranger Alannah,$800,,,,,,,,,,
+Reward: TM06 Toxic,,Diggersby,46,31,Cheek Pouch,Jolly (+Spe / -SpA),Sitrus Berry,Body Slam,Earthquake,Blaze Kick,Super Fang
+,,Bouffalant,46,31,Reckless,Adamant (+Atk / -SpA),None,Take Down,Zen Headbutt,Reversal,Cotton Guard
+,,Scyther,47,31,Sharpness,Adamant (+Atk / -SpA),None,X-Scissor,Dual Wingbeat,Night Slash,U-turn
+,,Vileplume,47,31,Effect Spore,Quiet (+SpA / -Spe),None,Giga Drain,Sludge Bomb,Power Gem,Strength Sap
+Pokemon Ranger Nash,$800,,,,,,,,,,
+Reward: TM73 Thunder Wave,,Masquerain,46,31,Intimidate,Modest (+SpA / -Atk),None,Bug Buzz,Muddy Water,Air Slash,Sticky Web
+,,Stoutland,46,31,Scrappy,Jolly (+Spe / -SpA),None,Take Down,Play Rough,Thunder Fang,Charm
+,,Poliwrath,47,31,Water Absorb,Jolly (+Spe / -SpA),None,Waterfall,Submission,Knock Off,Endeavor
+,,Drapion,47,31,Super Luck,Jolly (+Spe / -SpA),None,Cross Poison,Crunch,Aqua Cutter,Acupressure
+Hex Maniac Anina,$600,,,,,,,,,,
+Reward: TM83 Exhaust,,Sliggoo,46,31,Hydration,Rash (+SpA / -SpD),None,Dragon Pulse,Muddy Water,Mud Bomb,Rain Dance
+,,Muk,46,31,Poison Touch,Impish (+Def / -SpA),None,Poison Jab,Sucker Punch,Ice Punch,Pain Split
+,,Fearow,47,31,Unnerve,Jolly (+Spe / -SpA),None,Knock Off,Dual Wingbeat,Smart Strike,Roost
+,,Trevenant,47,31,Harvest,Adamant (+Atk / -SpA),Sitrus Berry,Soul Cleave,Horn Leech,Rock Slide,Confuse Ray
+Pokemon Ranger Reed,$800,,,,,,,,,,
+Reward: TM61 Will-O-Wisp,,Quagsire,46,31,Water Absorb,Brave (+Atk / -Spe),None,Aqua Tail,Land's Wrath,Ice Punch,Recover
+,,Seviper,46,31,Shed Skin,Modest (+SpA / -Atk),None,Sludge Bomb,Dark Pulse,Giga Drain,Glare
+,,Braviary,47,31,Defiant,Adamant (+Atk / -SpA),None,Sky Uppercut,Dual Wingbeat,Breaking Swipe,Roost
+,,Escavalier,47,31,Sharpness,Brave (+Atk / -Spe),None,X-Scissor,Iron Head,Drill Run,Knock Off
+Fairy Tale Girl Imogen,$600,,,,,,,,,,
+Reward: Leftovers,,Shedinja,46,31,Wonder Guard,Hasty (+Spe / -Def),None,Leech Life,Shadow Claw,Dig,Screech
+,,Simipour,46,31,Torrent,Rash (+SpA / -SpD),None,Scald,Freeze-Dry,Thief,Low Kick
+,,Wigglytuff,47,31,Fur Coat,Calm (+SpD / -Atk),None,Hyper Voice,Moonblast,Psychic,Pain Split
+,,Ursaring,47,31,Unnerve,Adamant (+Atk / -SpA),None,Thrash,Land's Wrath,Fire Punch,Bulk Up
+,,,,,,,,,,,
+Laverre Gym,,,,,,,,,,,
+Furisode Girl Kali,"$1,250",,,,,,,,,,
+Choice - Bathroom (East),,Aromatisse,48,31,Misty Surge,Relaxed (+Def / -Spe),Focus Band,Draining Kiss,Sludge Bomb,Giga Drain,Charm
+,,Whimsicott,48,31,Infiltrator,Modest (+SpA / -Atk),Big Root,Giga Drain,Dazzling Gleam,Air Slash,Leech Seed
+,,Froslass,48,31,Spirit Siphon,Modest (+SpA / -Atk),Occa Berry (Anti-Fire),Freeze-Dry,Shadow Ball,Aura Sphere,Confuse Ray
+,,Azumarill,48,31,Sap Sipper,Jolly (+Spe / -SpA),Assault Vest,Waterfall,Play Rough,Bounce,Ice Punch
+,,Slurpuff,48,31,Fur Coat,Adamant (+Atk / -SpA),Sitrus Berry,Play Rough,Drain Punch,Zing Zap,Sticky Web
+Furisode Girl Linnea,"$1,250",,,,,,,,,,
+Choice - Study (Southeast),,Illumise,48,31,Tinted Lens,Timid (+Spe / -Atk),Focus Sash,Bug Buzz,Moonblast,Giga Drain,Moonlight
+,,Mawile,48,31,Fearsome,Adamant (+Atk / -SpA),Occa Berry (Anti-Fire),Iron Head,Play Rough,Ice Fang,Autotomize
+,,Roserade,48,31,Serene Grace,Timid (+Spe / -Atk),Wise Glasses,Giga Drain,Sludge Bomb,Shadow Ball,Strength Sap
+,,Florges,48,31,Magic Guard,Modest (+SpA / -Atk),Leftovers,Moonblast,Giga Drain,Psychic,Wish
+,,Mr. Mime,48,31,Filter,Modest (+SpA / -Atk),Kasib Berry (Anti-Ghost),Psychic,Moonblast,Mystical Fire,Exhaust
+Furisode Girl Blossom,"$1,250",,,,,,,,,,
+,,Dunsparce,48,31,Shed Skin,Brave (+Atk / -Spe),Sitrus Berry,Drill Run,Play Rough,Wild Charge,Coil
+,,Audino,48,31,Regenerator,Quiet (+SpA / -Spe),Life Orb,Hyper Voice,Moonblast,Flamethrower,Recover
+,,Meganium,48,31,Overgrow,Bold (+Def / -Atk),Kebia Berry (Anti-Poison),Petal Blizzard,Moonblast,Ancient Power,Grass Whistle
+,,Togekiss,48,31,Serene Grace,Timid (+Spe / -Atk),Sky Plate,Dazzling Gleam,Air Slash,Extrasensory,Thunder Wave
+,,Cinccino,48,31,Skill Link,Adamant (+Atk / -SpA),Chople Berry (Anti-Fighting),Tail Slap,Bullet Seed,Pin Missile,Knock Off
+Furisode Girl Katherine,"$1,250",,,,,,,,,,
+,,Politoed,48,31,Storm Drain,Modest (+SpA / -Atk),Wacan Berry (Anti-Electric),Surf,Moonblast,Ice Beam,Aqua Ring
+,,Granbull,48,31,Quick Feet,Adamant (+Atk / -SpA),Toxic Orb,Play Rough,Drain Punch,Crunch,Bulk Up
+,,Ninetales,48,31,Flash Fire,Modest (+SpA / -Atk),Wise Glasses,Flamethrower,Hex,Scorching Sands,Will-O-Wisp
+,,Vanilluxe,48,31,Snow Warning,Timid (+Spe / -Atk),Babiri Berry (Anti-Steel),Freeze-Dry,Dazzling Gleam,Flash Cannon,Light Screen
+,,Carbink,48,31,Sturdy,Calm (+SpD / -Atk),Eviolite,Diamond Storm,Dazzling Gleam,Scorching Sands,Calm Mind
+Leader Valerie,"$3,500",,,,,,,,,,
+Double Battle,,Rapidash,48,31,Serene Grace,Adamant (+Atk / -SpA),Assault Vest,Blaze Kick,Play Rough,Wild Charge,Bounce
+Level Cap: 49,,Sableye,48,31,Cursed Body,Sassy (+SpD / -Spe),Thinking Cap,Shadow Claw,Knock Off,Smart Strike,Confuse Ray
+Reward: TM99 Dazzling Gleam,,Jynx,48,31,Vex,Timid (+Spe / -Atk),Light Clay,Ice Beam,Synchronoise,Aura Sphere,Reflect
+Reward: Bottle Cap,,Milotic,49,31,Competitive,Bold (+Def / -Atk),Leftovers,Scald,Dazzling Gleam,Bug Buzz,Recover
+Reward: Megite X,,Mismagius,49,31,Levitate,Modest (+SpA / -Atk),Shell Bell,Shadow Ball,Draining Kiss,Mystical Fire,Calm Mind
+Reward: Megite Y,,Altaria,49,31,"Levitate /
+Pixilate",Adamant (+Atk / -SpA),Megite Y,Body Slam,Dual Wingbeat,Steel Wing,Roost
+,,,,,,,,,,,
+Poke Ball Factory,,,,,,,,,,,
+Team Flare Grunt 1,"$1,250",,,,,,,,,,
+"In front of the staircase, guarding the way up.",,Beedrill,49,31,Swarm,Adamant (+Atk / -SpA),Focus Sash,Leech Life,Poison Jab,Drill Run,U-turn
+,,Grumpig,49,31,Inner Focus,Timid (+Spe / -Atk),Chesto Berry,Psyshock,Dark Pulse,Sleep Talk,Rest
+,,Chatot,49,31,Amplifier,Mild (+SpA / -Def),Wise Glasses,Uproar,Air Slash,Bug Buzz,Feather Dance
+,,Nidoking,49,31,Poison Touch,Hasty (+Spe / -Def),Leftovers,Sludge Bomb,Drill Run,Aqua Cutter,Substitute
+,,Primeape,50,31,Defiant,Naughty (+Atk / -SpD),Coba Berry (Anti-Flying),Cross Chop,Shadow Punch,Blaze Kick,Bulk Up
+Team Flare Grunt 2,"$1,250",,,,,,,,,,
+Watching the walkway after you go up the first set of stairs.,,Golem,49,31,Sturdy,Brave (+Atk / -Spe),Stone Plate,Stone Edge,Land's Wrath,Submission,Stealth Rock
+,,Liepard,49,31,Magician,Lonely (+Atk / -Def),Sitrus Berry,Knock Off,Play Rough,Extreme Speed,Fake Out
+,,Vivillon,49,31,Shield Dust,Timid (+Spe / -Atk),Choice Specs,Bug Buzz,Air Slash,Energy Ball,Draining Kiss
+,,Raticate,49,31,Strong Jaw,Adamant (+Atk / -SpA),Expert Belt,Hyper Fang,Psychic Fangs,Fire Fang,Sucker Punch
+,,Noivern,50,31,Wyvernize,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Hyper Voice,Air Slash,U-turn,Roost
+Team Flare Grunt 3,"$1,250",,,,,,,,,,
+Guarding the doorway on the upper floor.,,Miltank,49,31,Sap Sipper,Jolly (+Spe / -SpA),Chople Berry (Anti-Fighting),Body Slam,Play Rough,Hammer Arm,Milk Drink
+,,Tangrowth,49,31,Regenerator,Relaxed (+Def / -Spe),Terrain Extender,Giga Drain,Body Press,Knock Off,Grassy Terrain
+,,Sandslash,49,31,Rough Skin,Jolly (+Spe / -SpA),Assault Vest,Earthquake,Cut,X-Scissor,Rapid Spin
+,,Bronzong,49,31,Heatproof,Relaxed (+Def / -Spe),Air Balloon,Iron Head,Extrasensory,Dark Pulse,Exhaust
+,,Magmortar,50,31,Magma Splash,Naive (+Spe / -SpD),Leftovers,Lava Plume,Scald,Scorching Sands,Burning Bulwark
+Team Flare Fiona,"$2,000",,,,,,,,,,
+,,Wailord,50,31,Drizzle,Quiet (+SpA / -Spe),Damp Rock,Surf,Power Gem,Heavy Slam,Rain Dance
+,,Toxicroak,50,31,Dry Skin,Modest (+SpA / -Atk),Shuca Berry (Anti-Ground),Sludge Bomb,Aura Sphere,Shadow Ball,Toxic
+,,Swellow,50,31,Guts,Adamant (+Atk / -SpA),Flame Orb,Extreme Speed,Dual Wingbeat,Steel Wing,Agility
+,,Armaldo,51,31,Swift Swim,Adamant (+Atk / -SpA),Assault Vest,X-Scissor,Rock Climb,Aqua Cutter,Knock Off
+,,Beartic,51,31,Swift Swim,Adamant (+Atk / -SpA),Life Orb,Icicle Crash,Drain Punch,Waterfall,Aqua Jet
+,,Swampert,51,31,"Torrent /
+Swift Swim",Adamant (+Atk / -SpA),Megite Y,Waterfall,Thousand Waves,Ice Punch,Aqua Ring
+Serena/Calem,,,,,,,,,,,
+,,Meowstic (M),50,31,Prankster,Bold (+Def / -Atk),Leftovers,Psyshock,Shadow Ball,Charm,Light Screen
+,,Absol,51,31,"Magic Bounce /
+Misty Surge",Adamant (+Atk / -SpA),Megite Y,Night Slash,Play Rough,Bitter Blade,Knock Off
+If Starter is Chespin,,Delphox,51,31,Blaze,Timid (+Spe / -Atk),Wise Glasses,Heat Wave,Psychic,Scorching Sands,Fire Spin
+If Starter is Fennekin,,Greninja,51,31,Torrent,Mild (+SpA / -Def),Wise Glasses,Water Shuriken,Dark Pulse,Ice Beam,Shadow Sneak
+If Starter is Froakie,,Chesnaught,51,31,Overgrow,Adamant (+Atk / -SpA),Muscle Band,Seed Bomb,Submission,Thunder Punch,Rock Tomb
+"Team Flare
+Celosia & Bryony","$3,000",,,,,,,,,,
+Double Battle,,Musharna,50,31,Enervate,Quiet (+SpA / -Spe),Thinking Cap,Synchronoise,Dazzling Gleam,Shadow Ball,Yawn
+Level Cap: 51,,Unfezant,51,31,Tough Claws,Jolly (+Spe / -SpA),Sky Plate,Shadow Claw,Drill Peck,Steel Wing,Feather Dance
+Reward: Master Ball,,Gabite,51,31,Rough Skin,Jolly (+Spe / -SpA),Choice Band,Dragon Claw,Land's Wrath,Rock Climb,Fire Fang
+Reward: Big Nugget,,Whiscash,50,31,Gluttony,Adamant (+Atk / -SpA),Aguav Berry,Aqua Tail,Land's Wrath,Bounce,Life Dew
+,,Spiritomb,51,31,Vex,Relaxed (+Def / -Spe),Assault Vest,Dark Pulse,Dream Eater,Knock Off,Fake Out
+,,Pupitar,51,31,Battle Armor,Adamant (+Atk / -SpA),Clear Amulet,Rock Slide,Land's Wrath,Crunch,Heavy Slam
+,,,,,,,,,,,
+Route 15,,,,,,,,,,,
+Hex Maniac Luna,$900,,,,,,,,,,
+Choice - Down,,Umbreon,52,31,Twilight Surge,Impish (+Def / -SpA),None,Foul Play,Body Press,Toxic,Moonlight
+,,Pinsir,52,31,Reckless,Jolly (+Spe / -SpA),None,Megahorn,Submission,Rock Slide,Fake Out
+,,Sawsbuck,53,31,Reckless,Adamant (+Atk / -SpA),None,Horn Leech,Rock Climb,Jump Kick,Synthesis
+,,Slowbro,53,31,Unaware,Quiet (+SpA / -Spe),None,Muddy Water,Extrasensory,Body Press,Slack Off
+Pokemon Ranger Dean,$900,,,,,,,,,,
+Choice - Right,,Watchog,52,31,Trace,Naughty (+Atk / -SpD),None,Hyper Fang,Bolt Kick,Play Rough,Thunder Wave
+,,Victreebel,52,31,Gluttony,Adamant (+Atk / -SpA),Aguav Berry,Leaf Blade,Poison Jab,Strength,Strength Sap
+,,Pelipper,53,31,Drizzle,Timid (+Spe / -Atk),None,Scald,Air Slash,Mud Bomb,Roost
+,,Hitmonchan,53,31,Iron Fist,Jolly (+Spe / -SpA),None,Sky Uppercut,Thunder Punch,Dizzy Punch,Bulk Up
+Pokemon Ranger Pedro,$900,,,,,,,,,,
+,,Forretress,53,31,Sturdy,Brave (+Atk / -Spe),None,Pin Missile,Iron Head,Drill Run,Explosion
+,,Smeargle,53,31,Adaptability,Naive (+Spe / -SpD),None,Moonblast,Earthquake,Stone Edge,Aura Sphere
+,,Tentacruel,53,31,Clear Body,Modest (+SpA / -Atk),None,Surf,Sludge Bomb,Ice Beam,Baneful Bunker
+,,Farfetch'd,53,31,Inner Focus,Adamant (+Atk / -SpA),None,Cross Chop,Dual Wingbeat,Aqua Cutter,Swords Dance
+"Mysterious Sisters
+Rune & Rime","$1,250",,,,,,,,,,
+Double Battle,,Omastar,53,31,Shell Armor,Modest (+SpA / -Atk),None,Muddy Water,Power Gem,Mud Bomb,Spiky Shield
+,,Vespiquen,53,31,Intimidate,Adamant (+Atk / -SpA),None,Attack Order,Zen Headbutt,Dual Wingbeat,Destiny Bond
+,,Zoroark,53,31,Twilight Surge,Modest (+SpA / -Atk),None,Night Daze,Aura Sphere,Ice Beam,Knock Off
+,,Gourgeist (Super),53,31,Blaze,Quiet (+SpA / -Spe),None,Giga Drain,Shadow Ball,Flamethrower,Pain Split
+,,,,,,,,,,,
+Lost Hotel - Route 15 Side,,,,,,,,,,,
+Punk Couple Zoya & Asa,"$1,250",,,,,,,,,,
+Double Battle,,Lickilicky,54,31,Thick Fat,Adamant (+Atk / -SpA),None,Body Slam,Poison Jab,Body Press,Wish
+Reward: TM63 Air Slash,,Gastrodon,54,31,Gooey,Quiet (+SpA / -Spe),None,Muddy Water,Earth Power,Sludge Wave,Mirror Coat
+,,Pangoro,54,31,Mold Breaker,Brave (+Atk / -Spe),None,Storm Throw,Crunch,Stone Edge,Obstruct
+,,Garbodor,54,31,Venom Ejection,Jolly (+Spe / -SpA),None,Cross Poison,Meteor Mash,Body Press,Thunder Punch
+,,,,,,,,,,,
+Lost Hotel - Route 16 Side,,,,,,,,,,,
+Punk Guy Slater,"$1,000",,,,,,,,,,
+Reward: TM30 Shadow Ball,,Excadrill,54,31,Mold Breaker,Jolly (+Spe / -SpA),None,Earthquake,Iron Head,Stone Edge,Stealth Rock
+,,Kabutops,54,31,Sharpness,Adamant (+Atk / -SpA),None,Stone Edge,Aqua Cutter,Cross Poison,First Impression
+,,Weezing,54,31,Levitate,Modest (+SpA / -Atk),None,Sludge Bomb,Flamethrower,Scorching Sands,Thunder Wave
+,,Dragalge,54,31,Corrosion,Quiet (+SpA / -Spe),None,Sludge Bomb,Dragon Pulse,Hydro Pump,Toxic
+Punk Guy Jacques,"$1,000",,,,,,,,,,
+,,Butterfree,54,31,Tinted Lens,Timid (+Spe / -Atk),None,Bug Buzz,Esper Wing,Energy Ball,Tailwind
+,,Simisage,54,31,Overgrow,Adamant (+Atk / -SpA),None,Seed Bomb,Crunch,Dig,First Impression
+,,Heatmor,54,31,Flash Fire,Modest (+SpA / -Atk),None,Flamethrower,Flash Cannon,Mud Bomb,Burning Bulwark
+,,Conkeldurr,54,31,Iron Fist,Brave (+Atk / -Spe),None,Hammer Arm,Earthquake,Ice Punch,Bulk Up
+Punk Girl Cecile,"$1,000",,,,,,,,,,
+Reward: TM84 Poison Jab,,Purugly,54,31,Defiant,Adamant (+Atk / -SpA),None,Extreme Speed,Play Rough,Iron Tail,Sucker Punch
+Reward: Impish Mint,,Hypno,54,31,Spirit Siphon,Modest (+SpA / -Atk),None,Psychic,Foul Play,Bug Buzz,Exhaust
+Reward: Careful Mint,,Sunflora,54,31,Solar Power,Quiet (+SpA / -Spe),None,Petal Blizzard,Flamethrower,Earth Power,Sunny Day
+,,Ledian,54,31,Aerilate,Jolly (+Spe / -SpA),None,Leech Life,Mega Punch,Drain Punch,Power-Up Punch
+,,,,,,,,,,,
+Route 16,,,,,,,,,,,
+Hex Maniac Osanna,"$1,000",,,,,,,,,,
+Reward: Bold Mint,,Girafarig,55,31,Vigilance,Modest (+SpA / -Atk),None,Tri Attack,Luster Purge,Thunderbolt,Agility
+,,Floatzel,55,31,Scrappy,Naughty (+Atk / -SpD),None,Slash,Aqua Cutter,Ice Fang,Aqua Ring
+,,Solrock,55,31,Levitate,Adamant (+Atk / -SpA),None,Rock Climb,Zen Headbutt,Earthquake,Rock Polish
+,,Chandelure,55,31,Spirit Siphon,Timid (+Spe / -Atk),None,Shadow Ball,Flamethrower,Energy Ball,Confuse Ray
+Pokemon Ranger Bjorn,"$1,000",,,,,,,,,,
+Reward: TM97 Dark Pulse,,Ariados,55,31,Analytic,Brave (+Atk / -Spe),None,Leech Life,Cross Poison,Psychic Fangs,Sticky Web
+,,Sudowoodo,55,31,Sturdy,Adamant (+Atk / -SpA),None,Stone Edge,Body Press,Trop Kick,First Impression
+,,Jellicent,55,31,Cursed Body,Modest (+SpA / -Atk),None,Shadow Ball,Hydro Pump,Giga Drain,Strength Sap
+,,Haxorus,55,31,Sheer Force,Jolly (+Spe / -SpA),None,Dual Chop,Crunch,Iron Tail,Dragon Dance
+Fisherman Seward,"$1,000",,,,,,,,,,
+Reward: TM12 Aqua Tail,,Stunfisk,55,31,Storm Drain,Modest (+SpA / -Atk),None,Mud Bomb,Thunderbolt,Muddy Water,Yawn
+,,Leavanny,55,31,Swarm,Jolly (+Spe / -SpA),None,X-Scissor,Leaf Blade,Aqua Cutter,U-turn
+,,Seaking,55,31,Lightning Rod,Adamant (+Atk / -SpA),None,Waterfall,Megahorn,Drill Run,Agility
+,,Kingler,55,31,Anger Shell,Adamant (+Atk / -SpA),None,Aqua Cutter,Meteor Mash,Body Slam,King's Shield
+Fisherman Wade,"$1,000",,,,,,,,,,
+Reward: Calm Mint,,Archeops,55,31,Hustle,Jolly (+Spe / -SpA),None,Rock Climb,Bounce,U-turn,Tailwind
+,,Durant,55,31,Swarm,Adamant (+Atk / -SpA),None,X-Scissor,Iron Head,Earthquake,First Impression
+,,Dragonair,55,31,Multiscale,Adamant (+Atk / -SpA),None,Dragon Rush,Aqua Tail,Extreme Speed,Thunder Wave
+,,Dewgong,55,31,Fur Coat,Bold (+Def / -Atk),Chesto Berry,Hydro Pump,Freeze-Dry,Moonblast,Rest
+,,,,,,,,,,,
+Frost Cavern - Outside,,,,,,,,,,,
+Hiker Ross,"$1,000",,,,,,,,,,
+,,Hawlucha,54,31,Mold Breaker,Adamant (+Atk / -SpA),None,Sky Uppercut,Bounce,Thunder Punch,Bulk Up
+,,Bibarel,54,31,Unaware,Jolly (+Spe / -SpA),None,Aqua Tail,Ice Fang,Rock Climb,Aqua Jet
+,,Kricketune,55,31,Amplifier,Modest (+SpA / -Atk),None,Bug Buzz,Synchronoise,Snarl,Silk Trap
+,,Rhyperior,55,31,Battle Armor,Adamant (+Atk / -SpA),None,Drill Run,Stone Edge,Hammer Arm,Thunder Fang
+,,,,,,,,,,,
+Frost Cavern - 1F,,,,,,,,,,,
+Hiker Alain,"$1,000",,,,,,,,,,
+,,Maractus,54,31,Storm Drain,Modest (+SpA / -Atk),None,Giga Drain,Earth Power,Muddy Water,Cotton Guard
+,,Walrein,54,31,Filter,Quiet (+SpA / -Spe),None,Surf,Ice Beam,Snore,Rest
+,,Ninjask,55,31,Tinted Lens,Adamant (+Atk / -SpA),None,X-Scissor,Night Slash,Leaf Blade,U-turn
+,,Probopass,55,31,Levitate,Bold (+Def / -Atk),None,Power Gem,Flash Cannon,Earth Power,Pain Split
+,,,,,,,,,,,
+Frost Cavern - 2F,,,,,,,,,,,
+Black Belt Alonzo,"$1,000",,,,,,,,,,
+Choice - Up,,Jumpluff,55,31,Effect Spore,Modest (+SpA / -Atk),None,Energy Ball,Air Slash,U-turn,Tailwind
+,,Mienshao,55,31,Steel Toe,Lonely (+Atk / -Def),None,Jump Kick,Blaze Kick,Mega Kick,Fake Out
+,,Kangaskhan,56,31,Scrappy,Jolly (+Spe / -SpA),None,Dizzy Punch,Play Rough,Aqua Tail,Reversal
+,,Seismitoad,56,31,Water Absorb,Mild (+SpA / -Def),None,Muddy Water,Mud Bomb,Drain Punch,Aqua Ring
+Battle Girl Kinsey,"$1,000",,,,,,,,,,
+Choice - Left,,Stantler,55,31,Intimidate,Hasty (+Spe / -Def),None,Extrasensory,Bolt Kick,Jump Kick,Bounce
+,,Darmanitan,55,31,Sheer Force,Adamant (+Atk / -SpA),None,Blaze Kick,Hammer Arm,Zen Headbutt,Will-O-Wisp
+,,Aurorus,56,31,Refrigerate,Quiet (+SpA / -Spe),None,Hyper Voice,Power Gem,Earth Power,Thunderbolt
+,,Machamp,56,31,Lockdown,Jolly (+Spe / -SpA),None,Cross Chop,Cross Poison,Thunder Punch,Obstruct
+"Brains & Brawn
+Eoin & Wolf","$1,250",,,,,,,,,,
+Double Battle,,Castform (Sunny),55,31,Levitate,Timid (+Spe / -Atk),None,Flamethrower,Energy Ball,Shadow Ball,Charm
+Reward: TM45 Icicle Crash,,Klinklang,55,31,Levitate,Jolly (+Spe / -SpA),None,Gear Grind,Zing Zap,Body Press,Shift Gear
+,,Starmie,56,31,Illuminate,Mild (+SpA / -Def),None,Surf,Psychic,Thunderbolt,Moonblast
+,,Hariyama,56,31,Sheer Force,Adamant (+Atk / -SpA),None,Revenge,Iron Head,Ice Punch,Knock Off
+,,,,,,,,,,,
+Frost Cavern - 1F - Return,,,,,,,,,,,
+Ace Trainer Neil,"$1,800",,,,,,,,,,
+Double Battle,,Marowak,56,31,Rock Head,Adamant (+Atk / -SpA),Quick Claw,Bonemerang,Submission,Rock Climb,Stealth Rock
+,,Golduck,56,31,Cloud Nine,Timid (+Spe / -Atk),Wacan Berry (Anti-Electric),Scald,Synchronoise,Freeze-Dry,Calm Mind
+,,Venomoth,56,31,Tinted Lens,Modest (+SpA / -Atk),Clear Amulet,Bug Buzz,Sludge Bomb,Energy Ball,Quiver Dance
+,,Aegislash,56,31,Stance Change,Adamant (+Atk / -SpA),Focus Sash,Soul Cleave,Iron Head,Sacred Sword,King's Shield
+,,Pidgeot,56,31,Quick Feet,Modest (+SpA / -Atk),Toxic Orb,Aeroblast,Heat Wave,Energy Ball,Volt Switch
+,,Infernape,56,31,Iron Fist,Adamant (+Atk / -SpA),Passho Berry (Anti-Water),Fire Punch,High Jump Kick,Thunder Punch,First Impression
+,,,,,,,,,,,
+Frost Cavern - 3F,,,,,,,,,,,
+Team Flare Grunt,"$1,500",,,,,,,,,,
+,,Exploud,56,31,Amplifier,Modest (+SpA / -Atk),Chesto Berry,Hyper Voice,Bug Buzz,Synchronoise,Rest
+,,Crustle,56,31,Shell Armor,Sassy (+SpD / -Spe),Focus Band,X-Scissor,Rock Climb,Body Press,Knock Off
+,,Electivire,56,31,Galvanize,Jolly (+Spe / -SpA),Life Orb,Return,Hammer Arm,Night Slash,Mach Punch
+,,Kingdra,57,31,Multiscale,Timid (+Spe / -Atk),Sitrus Berry,Scald,Dragon Pulse,Ice Beam,Life Dew
+,,Weavile,57,31,Technician,Adamant (+Atk / -SpA),Focus Sash,Thief,Icicle Crash,Aerial Ace,Fake Out
+Team Flare Mable,"$3,000",,,,,,,,,,
+Level Cap: 57,,Hitmonlee,56,31,Steel Toe,Jolly (+Spe / -SpA),Coba Berry (Anti-Flying),Jump Kick,Blaze Kick,Aqua Step,Swords Dance
+,,Skuntank,56,31,Stench,Modest (+SpA / -Atk),Air Balloon,Sludge Bomb,Night Daze,Flamethrower,Baneful Bunker
+,,Serperior,56,31,Intimidate,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Energy Ball,Dragon Pulse,Aura Sphere,Glare
+,,Slaking,57,31,Slow Start,Adamant (+Atk / -SpA),Leftovers,Slash,Play Rough,Knock Off,Yawn
+,,Aggron,57,31,Heatproof,Brave (+Atk / -Spe),Assault Vest,Heavy Slam,Body Press,Crunch,Surf
+,,Glalie,57,31,"Inner Focus /
+Refrigerate",Adamant (+Atk / -SpA),Megite Y,Body Slam,Stone Edge,Earthquake,Zen Headbutt
+,,,,,,,,,,,
+Anistar City,,,,,,,,,,,
+Serena/Calem,"$2,500",,,,,,,,,,
+Double Battle,,Gliscor,58,31,Poison Heal,Careful (+SpD / -SpA),Toxic Orb,Earthquake,Dual Wingbeat,Knock Off,U-turn
+,,Sylveon,58,31,Spirit Siphon,Modest (+SpA / -Atk),Leftovers,Moonblast,Mystical Fire,Psyshock,Reflect
+,,Dusknoir,58,31,Levitate,Brave (+Atk / -Spe),Thinking Cap,Shadow Punch,Hammer Arm,Thunder Punch,Will-O-Wisp
+,,Latios,59,31,Levitate,Timid (+Spe / -Atk),Life Orb,Dragon Pulse,Luster Purge,Aura Sphere,Tailwind
+,,Absol,59,31,"Magic Bounce /
+Misty Surge",Jolly (+Spe / -SpA),Megite Y,Night Slash,Play Rough,Bitter Blade,Knock Off
+If Starter is Chespin,,Delphox,59,31,Blaze,Modest (+SpA / -Atk),Expert Belt,Heat Wave,Psychic,Grass Knot,Fire Spin
+If Starter is Fennekin,,Greninja,59,31,Torrent,Modest (+SpA / -Atk),Splash Plate,Water Shuriken,Dark Pulse,Ice Beam,Extrasensory
+If Starter is Froakie,,Chesnaught,59,31,Mold Breaker,Impish (+Def / -SpA),Coba Berry (Anti-Flying),Seed Bomb,Body Press,Thunder Punch,Spiky Shield
+,,,,,,,,,,,
+Anistar Gym,,,,,,,,,,,
+Psychic Paschal,"$1,600",,,,,,,,,,
+,,Slowking,58,31,Psychic Surge,Quiet (+SpA / -Spe),Terrain Extender,Scald,Psychic,Shadow Ball,Light Screen
+,,Gothitelle,58,31,Shadow Tag,Timid (+Spe / -Atk),Choice Specs,Psychic,Dark Pulse,Flamethrower,Flash Cannon
+,,Cofagrigus,58,31,Cursed Body,Sassy (+SpD / -Spe),Leftovers,Shadow Ball,Flash Cannon,Meteor,Destiny Bond
+,,Spinda,58,31,Contrary,Rash (+SpA / -SpD),Life Orb,Hyper Voice,Psycho Boost,Overheat,Sucker Punch
+,,Medicham,58,31,Triangulation,Jolly (+Spe / -SpA),Coba Berry (Anti-Flying),High Jump Kick,Psycho Cut,Night Slash,Swords Dance
+Psychic Arthur,"$1,600",,,,,,,,,,
+,,Rotom,58,31,Levitate,Modest (+SpA / -Atk),Colbur Berry (Anti-Dark),Thunderbolt,Hex,Air Slash,Thunder Wave
+ ,,Golurk,58,31,Vigilance,Adamant (+Atk / -SpA),Lum Berry,Shadow Punch,Land's Wrath,Hammer Arm,Bulk Up
+,,Gardevoir,58,31,Trace,Timid (+Spe / -Atk),Clear Amulet,Stored Power,Moonblast,Aura Sphere,Calm Mind
+,,Exeggutor,58,31,Grassy Surge,Quiet (+SpA / -Spe),Room Service,Egg Bomb,Psyshock,Power Gem,Trick Room
+,,Reuniclus,58,31,Regenerator,Quiet (+SpA / -Spe),Leftovers,Sludge Wave,Psychic,Energy Ball,Toxic
+Hex Maniac Arachna,"$1,600",,,,,,,,,,
+,,Mr. Mime,58,31,Prankster,Modest (+SpA / -Atk),Kasib Berry (Anti-Ghost),Psychic,Moonblast,Exhaust,Reflect
+,,Huntail,58,31,Rough Skin,Adamant (+Atk / -SpA),White Herb,Aqua Tail,Crunch,Zen Headbutt,Shell Smash
+,,Espeon,58,31,Psychic Surge,Modest (+SpA / -Atk),Focus Sash,Psychic,Shadow Ball,Power Gem,Future Sight
+,,Darmanitan (Zen),58,31,Filter,Modest (+SpA / -Atk),Passho Berry (Anti-Water),Flamethrower,Psyshock,Earth Power,Calm Mind
+,,Cresselia,58,31,Levitate,Bold (+Def / -Atk),Leftovers,Dream Eater,Moonblast,Shadow Ball,Thunder Wave
+Leader Olympia,"$4,000",,,,,,,,,,
+Double Battle,,Xatu,58,31,Vigilance,Timid (+Spe / -Atk),Rocky Helmet,Esper Wing,Air Slash,Foul Play,Tailwind
+Level Cap: 59,,Lunatone,58,31,Mystic Shroud,Timid (+Spe / -Atk),Wide Lens,Meteor,Shadow Ball,Ice Beam,Explosion
+Reward: TM29 Psychic,,Clefable,58,31,Unaware,Bold (+Def / -Atk),Leftovers,Moonblast,Psychic,Meteor,Life Dew
+Reward: Bottle Cap,,Gallade,59,31,Inner Focus,Jolly (+Spe / -SpA),Choice Band,Psycho Cut,Sacred Sword,Aqua Cutter,Shadow Sneak
+,,Metagross,59,31,Clear Body,Adamant (+Atk / -SpA),Colbur Berry (Anti-Dark),Meteor Mash,Zen Headbutt,Rock Slide,Ice Punch
+,,Alakazam,59,31,"Vex /
+Psychic Surge",Modest (+SpA / -Atk),Megite Y,Psychic,Shadow Ball,Aura Sphere,Disassemble
+,,,,,,,,,,,
+Lysandre Cafe,,,,,,,,,,,
+Team Flare Grisham,"$2,250",,,,,,,,,,
+,,Octillery,60,31,Color Change,Modest (+SpA / -Atk),Sitrus Berry,Octazooka,Sludge Bomb,Ice Beam,Toxic
+,,Malamar,60,31,Contrary,Jolly (+Spe / -SpA),Tanga Berry (Anti-Bug),Night Slash,Psycho Cut,Superpower,Knock Off
+,,Cryogonal,60,31,Levitate,Modest (+SpA / -Atk),Wide Lens,Blizzard,Disassemble,Power Gem,Nasty Plot
+,,Salamence,60,31,Rough Skin,Jolly (+Spe / -SpA),Yache Berry (Anti-Ice),Dragon Rush,Dual Wingbeat,Iron Head,Dragon Dance
+,,Charizard,61,31,"Flash Fire /
+Tough Claws",Adamant (+Atk / -SpA),Megite X,Fire Lash,Dragon Rush,Earthquake,Morning Sun
+Team Flare Griselle,"$2,250",,,,,,,,,,
+,,Klefki,60,31,Magician,Timid (+Spe / -Atk),Sitrus Berry,Disassemble,Moonblast,Spikes,Light Screen
+,,Camerupt,60,31,Solid Rock,Quiet (+SpA / -Spe),Passho Berry (Anti-Water),Heat Wave,Earth Power,Steam Eruption,Magma Storm
+,,Basculin,60,31,Rock Head,Adamant (+Atk / -SpA),Focus Band,Wave Crash,Soul Cleave,Submission,Flip Turn
+,,Wormadam (Plant),60,31,Natural Cure,Bold (+Def / -Atk),Occa Berry (Anti-Fire),Bug Buzz,Energy Ball,Power Gem,Silk Trap
+,,Aerodactyl,61,31,"Unnerve /
+Tough Claws",Adamant (+Atk / -SpA),Megite Y,Head Smash,Dual Wingbeat,Earthquake,Dragon Dance
+,,,,,,,,,,,
+Lysandre Labs - B1,,,,,,,,,,,
+Team Flare Lysandre,"$4,000",,,,,,,,,,
+,,Amoonguss,61,31,Regenerator,Quiet (+SpA / -Spe),Red Card,Giga Drain,Sludge Wave,Hex,Spore
+,,Honchkrow,61,31,Moxie,Adamant (+Atk / -SpA),Focus Sash,Night Slash,Brave Bird,Steel Wing,Tailwind
+,,Pyroar,61,31,Competitive,Modest (+SpA / -Atk),King's Rock,Hyper Voice,Heat Wave,Aura Sphere,Will-O-Wisp
+,,Regirock,62,31,Solid Rock,Careful (+SpD / -SpA),Leftovers,Stone Edge,Earthquake,Hammer Arm,Recover
+,,Dragonite,62,31,Multiscale,Jolly (+Spe / -SpA),Assault Vest,Dragon Rush,Dual Wingbeat,Brick Break,Extreme Speed
+,,Gyarados,62,31,"Intimidate /
+Mold Breaker",Jolly (+Spe / -SpA),Megite Y,Wave Crash,Dragon Rush,Iron Head,Dragon Dance
+Team Flare Aliana,"$2,500",,,,,,,,,,
+,,Garbodor,61,31,Corrosion,Adamant (+Atk / -SpA),Black Sludge,Gunk Shot,Meteor Mash,Body Press,Explosion
+,,Ursaring,61,31,Quick Feet,Adamant (+Atk / -SpA),Toxic Orb,Slash,Earthquake,Hammer Arm,Belly Drum
+,,Feraligatr,61,31,Torrent,Jolly (+Spe / -SpA),Life Orb,Wave Crash,Dragon Rush,Superpower,Dragon Dance
+,,Flygon,62,31,Tinted Lens,Timid (+Spe / -Atk),Roseli Berry (Anti-Fairy),Bug Buzz,Dragon Pulse,Earth Power,Quiver Dance
+,,Raikou,62,31,Volt Absorb,Modest (+SpA / -Atk),Air Balloon,Thunder,Aura Sphere,Dark Pulse,Calm Mind
+,,Banette,62,31,"Prankster /
+Spirit Siphon",Jolly (+Spe / -SpA),Megite Y,Double-Edge,Soul Cleave,Play Rough,Will-O-Wisp
+Team Flare Grunt 1,"$1,250",,,,,,,,,,
+,,Sigilyph,61,31,Mystic Shroud,Calm (+SpD / -Atk),Light Clay,Esper Wing,Hurricane,Heat Wave,Reflect
+,,Avalugg,61,31,Sturdy,Brave (+Atk / -Spe),Thinking Cap,Ice Hammer,Heavy Slam,Stone Edge,Curse
+,,Clawitzer,62,31,Mega Launcher,Modest (+SpA / -Atk),Choice Scarf,Hydro Pump,Sludge Bomb,Aura Sphere,Dark Pulse
+,,Seviper,62,31,Multiscale,Naive (+Spe / -SpD),Shuca Berry (Anti-Ground),Dark Pulse,Poison Jab,Psychic Fangs,Ice Fang
+,,Tauros,62,31,Intimidate,Adamant (+Atk / -SpA),Shell Bell,Head Charge,Close Combat,Bolt Kick,Trailblaze
+Team Flare Flunkie,$500,,,,,,,,,,
+Reward: Timid Mint,,Ferrothorn,62,31,Iron Barbs,Sassy (+SpD / -Spe),Occa Berry (Anti-Fire),Seed Bomb,Gyro Ball,Knock Off,Leech Seed
+Reward: Jolly Mint,,Swanna,62,31,Drizzle,Modest (+SpA / -Atk),Wide Lens,Hydro Pump,Hurricane,Freeze-Dry,Tailwind
+,,Mightyena,62,31,Strong Jaw,Jolly (+Spe / -SpA),Expert Belt,Crunch,Psychic Fangs,Fire Fang,Poison Fang
+,,Tyrantrum,62,31,Wyvernize,Jolly (+Spe / -SpA),Draco Plate,Double-Edge,Rock Climb,Fire Fang,Dragon Dance
+,,Scrafty,62,31,Intimidate,Adamant (+Atk / -SpA),Roseli Berry (Anti-Fairy),Crunch,High Jump Kick,Iron Head,Power-Up Punch
+"Team Flare
+Celosia & Bryony","$4,500",,,,,,,,,,
+Reward: Life Orb,,Castform (Sandy),62,31,Sand Stream,Timid (+Spe / -Atk),Flame Orb,Meteor,Hurricane,Energy Ball,Trick
+,,Mandibuzz,62,31,Sand Veil,Impish (+Def / -SpA),Bright Powder,Foul Play,Toxic,Obstruct,Tailwind
+,,Hoopa,63,31,Magician,Modest (+SpA / -Atk),Sitrus Berry,Hyperspace Hole,Shadow Ball,Bug Buzz,Thunder Wave
+,,Garchomp,63,31,"Sand Veil /
+Sand Rush",Adamant (+Atk / -SpA),Megite Y,Dragon Rush,Land's Wrath,Stone Edge,Fire Fang
+,,Whiscash,62,31,Inner Focus,Adamant (+Atk / -SpA),Rindo Berry (Anti-Grass),Wave Crash,Land's Wrath,Bounce,Zen Headbutt
+,,Swalot,62,31,Gluttony,Bold (+Def / -Atk),Aguav Berry,Sludge Bomb,Scorching Sands,Pain Split,Toxic
+,,Chimecho,63,31,Amplifier,Timid (+Spe / -Atk),Leftovers,Synchronoise,Flash Cannon,Bug Buzz,Wish
+,,Tyranitar,63,31,"Sand Stream /
+Sand Force",Adamant (+Atk / -SpA),Megite Y,Stone Edge,Crunch,Earthquake,Dragon Dance
+Team Flare Grunt 2,"$1,250",,,,,,,,,,
+,,Slurpuff,61,31,Pixilate,Jolly (+Spe / -SpA),Focus Sash,Return,Power Whip,Flamethrower,Sticky Web
+,,Carracosta,61,31,Strong Jaw,Adamant (+Atk / -SpA),Choice Band,Waterfall,Stone Edge,Crunch,Ice Fang
+,,Swoobat,62,31,Unaware,Modest (+SpA / -Atk),Wacan Berry (Anti-Electric),Heart Stamp,Air Slash,Energy Ball,Nasty Plot
+,,Druddigon,62,31,Sheer Force,Adamant (+Atk / -SpA),Life Orb,Dragon Rush,Rock Climb,Fire Lash,Glare
+,,Bisharp,62,31,Defiant,Adamant (+Atk / -SpA),Quick Claw,Night Slash,Iron Head,Fate's Flourish,Sucker Punch
+Team Flare Mable,"$2,500",,,,,,,,,,
+,,Alomomola,62,31,Regenerator,Modest (+SpA / -Atk),Leftovers,Hydro Pump,Heart Stamp,Ice Beam,Pain Split
+,,Tropius,62,31,Aerilate,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Petal Blizzard,Hyper Voice,Earth Power,Tailwind
+,,Hitmonlee,62,31,Steel Toe,Jolly (+Spe / -SpA),Focus Band,Jump Kick,Bolt Kick,Blaze Kick,Detect
+,,Minun,63,31,Volt Absorb,Modest (+SpA / -Atk),Focus Sash,Thunder,Moonblast,Agility,Baton Pass
+,,Regigigas,63,31,Thick Fat,Adamant (+Atk / -SpA),Assault Vest,Mega Punch,Hammer Arm,Heat Crash,Knock Off
+,,Glalie,63,31,"Levitate /
+Refrigerate",Adamant (+Atk / -SpA),Megite Y,Return,Stone Edge,Earthquake,Substitute
+,,,,,,,,,,,
+Lysandre Labs - B3,,,,,,,,,,,
+Team Flare Xerosic,"$3,500",,,,,,,,,,
+Double Battle,,Bastiodon,62,31,Sturdy,Careful (+SpD / -SpA),Quick Claw,Stone Edge,Heavy Slam,Earthquake,Stealth Rock
+Level Cap: 63,,Staraptor,62,31,Reckless,Adamant (+Atk / -SpA),Life Orb,Submission,Brave Bird,Steel Wing,Roost
+,,Beheeyem,62,31,Telepathy,Quiet (+SpA / -Spe),Thinking Cap,Psychic,Thunderbolt,Shadow Ball,Bug Buzz
+,,Nidoqueen,63,31,Tectonic,Modest (+SpA / -Atk),Payapa Berry (Anti-Psychic),Sludge Wave,Scorching Sands,Thunderbolt,Power Gem
+,,Genesect,63,31,Download,Hasty (+Spe / -Def),Douse Drive,U-turn,Disassemble,Techno Blast,First Impression
+,,Sharpedo,63,31,"Intimidate /
+Strong Jaw",Jolly (+Spe / -SpA),Megite Y,Waterfall,Crunch,Psychic Fangs,Ice Fang
+,,,,,,,,,,,
+Geosenge Town - Return,,,,,,,,,,,
+Team Flare Frankie,"$2,000",,,,,,,,,,
+,,Shuckle,64,31,Gluttony,Sassy (+SpD / -Spe),Aguav Berry,Infestation,Knock Off,Stealth Rock,Sticky Web
+,,Heliolisk,64,31,Solar Power,Modest (+SpA / -Atk),Chople Berry (Anti-Fighting),Tri Attack,Thunderbolt,Grass Knot,Sunny Day
+,,Steelix,64,31,Sturdy,Brave (+Atk / -Spe),Thinking Cap,Heavy Slam,Earthquake,Stone Edge,Thunder Fang
+,,Hydreigon,65,31,Berserk,Timid (+Spe / -Atk),Roseli Berry (Anti-Fairy),Doom,Dark Pulse,Flamethrower,Thunder Wave
+,,Crobat,65,31,Inner Focus,Adamant (+Atk / -SpA),Eject Button,Gunk Shot,Brave Bird,First Impression,Roost
+,,Houndoom,65,31,"Flash Fire /
+Dark Aura",Timid (+Spe / -Atk),Megite Y,Doom,Heat Wave,Energy Ball,Nasty Plot
+,,,,,,,,,,,
+Team Flare Secret HQ,,,,,,,,,,,
+Serena/Calem,,,,,,,,,,,
+,,Meowstic (F),64,31,Sheer Force,Modest (+SpA / -Atk),Life Orb,Psychic,Shadow Ball,Energy Ball,Exhaust
+,,Lopunny,65,31,"Limber /
+Steel Toe",Adamant (+Atk / -SpA),Megite Y,Mega Kick,High Jump Kick,Bolt Kick,Swords Dance
+If Starter is Chespin,,Delphox,65,31,Blaze,Modest (+SpA / -Atk),Passho Berry (Anti-Water),Heat Wave,Psychic,Meteor,Mystical Fire
+If Starter is Fennekin,,Greninja,65,31,Protean,Modest (+SpA / -Atk),Shell Bell,Hydro Pump,Dark Pulse,Ice Beam,Extrasensory
+If Starter is Froakie,,Chesnaught,65,31,Iron Barbs,Impish (+Def / -SpA),Leftovers,Wood Hammer,Body Press,Thunder Punch,Grassy Terrain
+"Team Flare
+Admin & Grunt 1","$1,600",,,,,,,,,,
+Double Battle,,Furfrou,64,31,Fur Coat,Adamant (+Atk / -SpA),Silk Scarf,Double-Edge,Play Rough,Zing Zap,Charm
+,,Luvdisc,64,31,Marvel Scale,Modest (+SpA / -Atk),Choice Specs,Hydro Pump,Moonblast,Heart Stamp,Ice Beam
+,,Gigalith,65,31,Sturdy,Quiet (+SpA / -Spe),Zoom Lens,Meteor,Earth Power,Zap Cannon,Stealth Rock
+,,Unfezant,65,31,Super Luck,Adamant (+Atk / -SpA),Power Herb,Soul Cleave,Sky Attack,Leaf Blade,U-turn
+,,Muk,65,31,Corrosion,Adamant (+Atk / -SpA),Toxic Plate,Poison Jab,Soul Cleave,Ice Punch,Baneful Bunker
+"Team Flare
+Admin & Grunt 2","$1,600",,,,,,,,,,
+Double Battle,,Trevenant,64,31,Harvest,Adamant (+Atk / -SpA),Sitrus Berry,Soul Cleave,Wood Hammer,Rock Slide,Shadow Sneak
+,,Noctowl,64,31,Tinted Lens,Timid (+Spe / -Atk),Wacan Berry (Anti-Electric),Esper Wing,Hurricane,Haunt,Roost
+,,Ninetales,65,31,Drought,Modest (+SpA / -Atk),Focus Sash,Fire Blast,Shadow Ball,Energy Ball,Will-O-Wisp
+,,Cherrim,65,31,Flower Gift,Jolly (+Spe / -SpA),Leftovers,Power Whip,Fire Lash,Wild Charge,Sunny Day
+,,Dragalge,65,31,Solar Power,Modest (+SpA / -Atk),Black Sludge,Sludge Wave,Dragon Pulse,Muddy Water,Life Dew
+Team Flare Fiona,"$2,250",,,,,,,,,,
+,,Vaporeon,65,31,Drizzle,Modest (+SpA / -Atk),Leftovers,Hydro Pump,Ice Beam,Energy Ball,Flip Turn
+,,Dodrio,65,31,Moxie,Jolly (+Spe / -SpA),Yache Berry (Anti-Ice),Earthquake,Brave Bird,High Jump Kick,Roost
+,,Ludicolo,65,31,Rain Dish,Timid (+Spe / -Atk),Shell Bell,Hydro Pump,Giga Drain,Mist Ball,Knock Off
+,,Eelektross,66,31,Swift Swim,Modest (+SpA / -Atk),Life Orb,Thunderbolt,Sludge Wave,Muddy Water,Rain Dance
+,,Armaldo,66,31,Swift Swim,Adamant (+Atk / -SpA),Passho Berry (Anti-Water),X-Scissor,Stone Edge,Aqua Cutter,Stealth Rock
+,,Swampert,66,31,"Stamina /
+Swift Swim",Adamant (+Atk / -SpA),Megite Y,Waterfall,Thousand Waves,Ice Hammer,Bulk Up
+Team Flare Felix,"$2,250",,,,,,,,,,
+,,Lilligant,65,31,Flower Veil,Timid (+Spe / -Atk),Focus Band,Energy Ball,Moonblast,Earth Power,Quiver Dance
+,,Gorebyss,65,31,Serene Grace,Modest (+SpA / -Atk),Wise Glasses,Scald,Psystrike,Ice Beam,Calm Mind
+,,Luxray,65,31,Strong Jaw,Jolly (+Spe / -SpA),Choice Band,Thunder Fang,Crunch,Psychic Fangs,Ice Fang
+,,Scizor,66,31,Technician,Adamant (+Atk / -SpA),Occa Berry (Anti-Fire),Bug Bite,Iron Head,Dual Wingbeat,Mach Punch
+,,Typhlosion,66,31,Flash Fire,Modest (+SpA / -Atk),Passho Berry (Anti-Water),Flamethrower,Earth Power,Aura Sphere,Will-O-Wisp
+,,Gengar,66,31,"Fearsome /
+Shadow Tag",Modest (+SpA / -Atk),Megite Y,Haunt,Sludge Bomb,Energy Ball,Confuse Ray
+Team Flare Lysandre,"$5,000",,,,,,,,,,
+Double Battle,,Arbok,65,31,Intimidate,Jolly (+Spe / -SpA),Air Balloon,Poison Jab,Sucker Punch,Aqua Tail,U-turn
+Level Cap: 66,,Cradily,65,31,Storm Drain,Impish (+Def / -SpA),Leftovers,Power Whip,Stone Edge,Land's Wrath,Leech Seed
+,,Talonflame,65,31,Gale Wings,Adamant (+Atk / -SpA),Heavy-Duty Boots,Flare Blitz,Brave Bird,Steel Wing,Tailwind
+,,Goodra,66,31,Sap Sipper,Modest (+SpA / -Atk),Rocky Helmet,Dragon Pulse,Muddy Water,Sludge Wave,Baneful Bunker
+,,Xerneas,66,31,Fairy Aura,Timid (+Spe / -Atk),Power Herb,Moonblast,Psyshock,Focus Blast,Geomancy
+,,Mewtwo,66,31,"Enervate /
+Insomnia",Timid (+Spe / -Atk),Megite Y,Psychic,Shadow Ball,Power Gem,Recover
+,,,,,,,,,,,
+Route 18,,,,,,,,,,,
+Youngster Jayden,$600,,,,,,,,,,
+Reward: TM15 Hyper Beam,,Mothim,66,31,Tinted Lens,Modest (+SpA / -Atk),None,Bug Buzz,Air Slash,Energy Ball,Tailwind
+,,Qwilfish,66,31,Poison Point,Jolly (+Spe / -SpA),None,Wave Crash,Gunk Shot,Sucker Punch,Agility
+,,Bouffalant,67,31,Reckless,Adamant (+Atk / -SpA),None,Head Charge,Zen Headbutt,Stone Edge,Swords Dance
+,,Dunsparce,67,31,Serene Grace,Brave (+Atk / -Spe),None,Play Rough,Earthquake,Gyro Ball,Glare
+Hiker Orestes,$800,,,,,,,,,,
+Reward: TM68 Giga Impact,,Corsola,66,31,Regenerator,Sassy (+SpD / -Spe),None,Hydro Pump,Meteor,Earth Power,Recover
+,,Manectric,66,31,Electric Surge,Modest (+SpA / -Atk),None,Thunderbolt,Heat Wave,Energy Ball,Thunder Wave
+,,Dugtrio,67,31,Arena Trap,Adamant (+Atk / -SpA),None,Earthquake,Stone Edge,Knock Off,Sucker Punch
+,,Sawk,67,31,Scrappy,Jolly (+Spe / -SpA),None,Close Combat,Mega Kick,Thunder Punch,Counter
+Lass Sara,$900,,,,,,,,,,
+,,Volbeat,66,31,Prankster,Rash (+SpA / -SpD),None,Scorching Swarm,Thunderbolt,Psyshock,Thunder Wave
+,,Ambipom,66,31,Speed Boost,Adamant (+Atk / -SpA),None,Mega Kick,Fate's Flourish,Zing Zap,Bulk Up
+,,Cacturne,67,31,Water Absorb,Jolly (+Spe / -SpA),None,Wood Hammer,Vicious Beating,Aqua Cutter,Spiky Shield
+,,Magcargo,67,31,Evaporation,Quiet (+SpA / -Spe),None,Blue Flare,Meteor,Earth Power,Burning Bulwark
+,,,,,,,,,,,
+Terminus Cave - B1F,,,,,,,,,,,
+Worker Narek,"$1,100",,,,,,,,,,
+,,Sableye,67,31,Prankster,Brave (+Atk / -Spe),None,Shadow Claw,Knock Off,Metal Burst,Will-O-Wisp
+,,Electrode,67,31,Aftermath,Modest (+SpA / -Atk),None,Thunderbolt,Foul Play,Aura Sphere,Explosion
+,,Yanmega,67,31,Speed Boost,Modest (+SpA / -Atk),None,Scorching Swarm,Air Slash,Boomburst,Quiver Dance
+,,Golem,67,31,Rock Head,Adamant (+Atk / -SpA),None,Head Smash,Earthquake,Submission,Heavy Slam
+Hiker Bergin,$800,,,,,,,,,,
+Reward: Rare Candy,,Kecleon,67,31,Color Change,Brave (+Atk / -Spe),None,Stone Edge,Aqua Tail,Sucker Punch,First Impression
+,,Butterfree,67,31,Compound Eyes,Timid (+Spe / -Atk),None,Scorching Swarm,Esper Wing,Hurricane,Quiver Dance
+,,Drapion,67,31,Battle Armor,Jolly (+Spe / -SpA),None,Cross Poison,Vicious Beating,Aqua Cutter,Acupressure
+,,Gogoat,67,31,Rock Head,Adamant (+Atk / -SpA),None,Leaf Blade,Head Smash,Earthquake,Grassy Terrain
+,,,,,,,,,,,
+Terminus Cave - B2F,,,,,,,,,,,
+Black Belt Gunnar,$800,,,,,,,,,,
+Reward: TM13 Ice Beam,,Relicanth,67,31,Rock Head,Adamant (+Atk / -SpA),None,Wave Crash,Head Smash,Body Press,Aqua Jet
+,,Bellossom,67,31,Flower Veil,Modest (+SpA / -Atk),None,Giga Drain,Moonblast,Earth Power,Fiery Dance
+,,Dustox,68,31,Shield Dust,Relaxed (+Def / -Spe),None,Leech Life,Sludge Bomb,Baneful Bunker,Moonlight
+,,Throh,68,31,Inner Focus,Brave (+Atk / -Spe),None,Superpower,Headlong Rush,Fire Punch,Bulk Up
+Worker Yusif,"$1,100",,,,,,,,,,
+Reward: TM35 Flamethrower,,Poliwrath,67,31,Water Absorb,Adamant (+Atk / -SpA),None,Wave Crash,Close Combat,Ice Hammer,Knock Off
+,,Illumise,67,31,Tinted Lens,Timid (+Spe / -Atk),None,Bug Buzz,Moonblast,Thunderbolt,Tail Glow
+,,Snorlax,68,31,Gluttony,Brave (+Atk / -Spe),Aguav Berry,Double-Edge,Hammer Arm,Blaze Kick,Yawn
+,,Skarmory,68,31,Rock Head,Careful (+SpD / -SpA),None,Iron Head,Brave Bird,Body Press,Roost
+Rangers Fern & Lee,"$1,250",,,,,,,,,,
+Double Battle,,Conkeldurr,67,31,Iron Fist,Adamant (+Atk / -SpA),None,Hammer Arm,Ice Hammer,Land's Wrath,Bulk Up
+Reward: TM24 Thunderbolt,,Tentacruel,67,31,Clear Body,Modest (+SpA / -Atk),None,Hydro Pump,Sludge Wave,Ice Beam,Baneful Bunker
+,,Carnivine,68,31,Lockdown,Brave (+Atk / -Spe),None,Power Whip,Iron Head,First Impression,Stun Spore
+,,Rapidash,68,31,Flash Fire,Adamant (+Atk / -SpA),None,Flare Blitz,Play Rough,Bolt Kick,Bounce
+,,,,,,,,,,,
+Couriway Town,,,,,,,,,,,
+Professor Sycamore,"$2,500",,,,,,,,,,
+Double Battle,,Venusaur,69,31,Effect Spore,Modest (+SpA / -Atk),Black Sludge,Leaf Storm,Sludge Bomb,Body Press,Strength Sap
+,,Feraligatr,69,31,Intimidate,Adamant (+Atk / -SpA),Lum Berry,Wave Crash,Outrage,Crunch,Knock Off
+,,Blaziken,69,31,Blaze,Jolly (+Spe / -SpA),Expert Belt,Flare Blitz,High Jump Kick,Bolt Kick,Detect
+,,Torterra,69,31,Grass Pelt,Adamant (+Atk / -SpA),Yache Berry (Anti-Ice),Wood Hammer,Headlong Rush,Superpower,Rock Slide
+,,Samurott,69,31,Torrent,Jolly (+Spe / -SpA),Assault Vest,Wave Crash,Superpower,Megahorn,Flip Turn
+,,Delphox,69,31,Mystic Shroud,Timid (+Spe / -Atk),Kasib Berry (Anti-Ghost),Heat Wave,Psychic,Focus Blast,Light Screen
+,,,,,,,,,,,
+Route 19,,,,,,,,,,,
+Hex Maniac Josette,"$1,000",,,,,,,,,,
+Choice - Stepping Stones,,Vileplume,68,31,Effect Spore,Modest (+SpA / -Atk),None,Petal Dance,Sludge Wave,Earth Power,Toxic
+,,Hitmonchan,68,31,Iron Fist,Jolly (+Spe / -SpA),None,Drain Punch,Headlong Rush,Ice Punch,Bulk Up
+,,Porygon-Z,68,31,Color Change,Timid (+Spe / -Atk),None,Thunder,Disassemble,Bug Buzz,Recover
+,,Spiritomb,68,31,Vex,Quiet (+SpA / -Spe),None,Haunt,Knock Off,Dream Eater,Shadow Sneak
+"Pokemon Ranger
+Clementine","$1,000",,,,,,,,,,
+Choice - East Path,,Tangrowth,68,31,Regenerator,Quiet (+SpA / -Spe),None,Leaf Storm,Body Press,Leech Seed,Silk Trap
+,,Cinccino,68,31,Skill Link,Adamant (+Atk / -SpA),None,Tail Slap,Rock Blast,Icicle Spear,Knock Off
+,,Braviary,68,31,Defiant,Adamant (+Atk / -SpA),None,Sky Uppercut,Brave Bird,Iron Head,Dragon Dance
+,,Beedrill,68,31,Swarm,Jolly (+Spe / -SpA),None,Megahorn,Poison Jab,Vicious Beating,U-turn
+Rangers Ivy & Orrick,"$1,250",,,,,,,,,,
+Double Battle,,Furret,68,31,Vigilance,Adamant (+Atk / -SpA),None,Double-Edge,Rock Climb,First Impression,U-turn
+,,Pachirisu,68,31,Fur Coat,Modest (+SpA / -Atk),None,Discharge,Moonblast,Super Fang,Thunder Wave
+,,Simisear,69,31,Blaze,Lonely (+Atk / -Def),None,Searing Shot,Superpower,Crunch,Burning Bulwark
+,,Masquerain,69,31,Water Bubble,Modest (+SpA / -Atk),None,Bug Buzz,Hydro Pump,Mud Bomb,Whirlpool
+Pokemon Ranger Shinobu,$900,,,,,,,,,,
+Reward: TM36 Sludge Bomb,,Zangoose,68,31,Defiant,Jolly (+Spe / -SpA),None,Double-Edge,Close Combat,Gunk Shot,First Impression
+,,Liepard,68,31,Magician,Adamant (+Atk / -SpA),None,Vicious Beating,Play Rough,Extreme Speed,Fake Out
+,,Mantine,69,31,Water Absorb,Modest (+SpA / -Atk),None,Hydro Pump,Hurricane,Ice Beam,Tailwind
+,,Rampardos,69,31,Sheer Force,Jolly (+Spe / -SpA),None,Rock Climb,Submission,Iron Head,Screech
+Fairy Tale Girl Lovelyn,$800,,,,,,,,,,
+,,Emolga,68,31,Surge Surfer,Adamant (+Atk / -SpA),None,Volt Tackle,Dual Wingbeat,Iron Tail,Electric Terrain
+,,Beautifly,68,31,Swarm,Timid (+Spe / -Atk),None,Scorching Swarm,Moonblast,Energy Ball,Silk Trap
+,,Primeape,69,31,Inner Focus,Adamant (+Atk / -SpA),None,Close Combat,Soul Cleave,Gunk Shot,Bulk Up
+,,Delcatty,69,31,Serene Grace,Modest (+SpA / -Atk),None,Boomburst,Moonblast,Luster Purge,Nasty Plot
+Shauna,"$1,750",,,,,,,,,,
+Level Cap: 70,,Grumpig,69,31,Magic Bounce,Calm (+SpD / -Atk),Sitrus Berry,Psystrike,Power Gem,Belch,Teeter Dance
+"Mouseover For
+Important Info",,Leafeon,69,31,Grassy Surge,Jolly (+Spe / -SpA),Life Orb,Power Whip,Earthquake,Rock Slide,Grass Whistle
+,,Goodra,69,31,Gooey,Relaxed (+Def / -Spe),Lum Berry,Outrage,Muddy Water,Sludge Wave,Counter
+,,Arcanine,70,31,Flash Fire,Hasty (+Spe / -Def),Assault Vest,Overheat,Superpower,Psychic Fangs,Extreme Speed
+,,Pidgeot,70,31,"Air Lock /
+No Guard",Modest (+SpA / -Atk),Megite Y,Hurricane,Thunder,Heat Wave,Tailwind
+If Starter is Chespin,,Greninja,70,31,Channel,Modest (+SpA / -Atk),Flame Orb,Hydro Pump,Doom,Sludge Wave,Water Shuriken
+If Starter is Fennekin,,Chesnaught,70,31,Overgrow,Adamant (+Atk / -SpA),Leftovers,Wood Hammer,Body Press,Stone Edge,Trailblaze
+If Starter is Froakie,,Delphox,70,31,Magic Guard,Timid (+Spe / -Atk),Toxic Orb,Heat Wave,Psyshock,Meteor,Switcheroo
+Tierno,"$1,750",,,,,,,,,,
+Level Cap: 70,,Hawlucha,69,31,Mold Breaker,Adamant (+Atk / -SpA),Muscle Band,Close Combat,Brave Bird,Stone Edge,Roost
+,,Krookodile,69,31,Intimidate,Jolly (+Spe / -SpA),Eject Button,Headlong Rush,Vicious Beating,Stone Edge,Parting Shot
+,,Emboar,69,31,Hustle,Adamant (+Atk / -SpA),Leftovers,Flare Blitz,Hammer Arm,Wild Charge,Mach Punch
+,,Noivern,70,31,Wyvernize,Modest (+SpA / -Atk),Power Herb,Boomburst,Razor Wind,Heat Wave,U-turn
+,,Crawdaunt,70,31,Tough Claws,Brave (+Atk / -Spe),Thinking Cap,Crabhammer,Vicious Beating,Ice Hammer,Knock Off
+,,Ampharos,70,31,"Static /
+Wyvernize",Modest (+SpA / -Atk),Megite Y,Thunder,Tri Attack,Power Gem,Thunder Wave
+Trevor,"$1,750",,,,,,,,,,
+Level Cap: 70,,Drifblim,69,31,Aftermath,Naive (+Spe / -SpD),Focus Band,Haunt,Acrobatics,Aura Sphere,Tailwind
+,,Florges,69,31,Magic Guard,Modest (+SpA / -Atk),White Herb,Light of Ruin,Petal Blizzard,Earth Power,Exhaust
+,,Breloom,69,31,Poison Heal,Adamant (+Atk / -SpA),Toxic Orb,Power Whip,Drain Punch,Toxic,Substitute
+,,Blastoise,70,31,Shell Armor,Calm (+SpD / -Atk),Wacan Berry (Anti-Electric),Hydro Pump,Steel Beam,Mist Ball,Rapid Spin
+,,Raichu,70,31,Lightning Rod,Adamant (+Atk / -SpA),Life Orb,Volt Tackle,Aqua Tail,Extreme Speed,Volt Switch
+,,Heracross,70,31,"Swarm /
+Skill Link",Adamant (+Atk / -SpA),Megite Y,Pin Missile,Arm Thrust,Rock Blast,U-turn
+,,,,,,,,,,,
+Route 20,,,,,,,,,,,
+Twins Nana & Nina,"$1,200",,,,,,,,,,
+Double Battle,,Bronzong,70,31,Heatproof,Sassy (+SpD / -Spe),None,Heavy Slam,Zen Headbutt,Rock Slide,Reflect
+,,Gourgeist (Super),70,31,Blaze,Quiet (+SpA / -Spe),None,Haunt,Giga Drain,Fire Blast,Pain Split
+,,Plusle,71,31,Cheerleader,Modest (+SpA / -Atk),None,Thunderbolt,Moonblast,Energy Ball,Life Dew
+,,Parasect,71,31,Effect Spore,Brave (+Atk / -Spe),None,Leech Life,Phantom Force,Leaf Blade,First Impression
+Poke Fan Roisin,$800,,,,,,,,,,
+,,Accelgor,70,31,Mastery,Modest (+SpA / -Atk),None,Bug Buzz,Night Daze,Focus Blast,Water Shuriken
+,,Persian,70,31,Unnerve,Adamant (+Atk / -SpA),None,Double-Edge,Play Rough,Zing Zap,Pounce
+,,Hypno,71,31,Bad Dreams,Timid (+Spe / -Atk),None,Dream Eater,Doom,Moonblast,Dark Void
+,,Meganium,71,31,Overgrow,Bold (+Def / -Atk),None,Leaf Storm,Moonblast,Body Press,Counter
+Hex Maniac Desdemona,$800,,,,,,,,,,
+Reward: Rare Candy,,Fearow,70,31,Intimidate,Adamant (+Atk / -SpA),None,Night Slash,Brave Bird,Drill Run,Roost
+,,Audino,70,31,Regenerator,Calm (+SpD / -Atk),None,Moonblast,Flamethrower,Future Sight,Wish
+,,Shedinja,71,31,Wonder Guard,Hasty (+Spe / -Def),None,X-Scissor,Soul Cleave,Mud Bomb,Swords Dance
+,,Nidoking,71,31,Sheer Force,Naive (+Spe / -SpD),None,Sludge Wave,Earthquake,Rock Slide,Thunder Punch
+,,,,,,,,,,,
+Snowbelle Gym,,,,,,,,,,,
+Weather: Hail,,,,,,,,,,,
+Ace Trainer Imelda,"$1,500",,,,,,,,,,
+,,Unown,71,31,Mystic Shroud,Modest (+SpA / -Atk),Red Card,Stored Power,Nature Power,Earth Power,Cosmic Power
+,,Cloyster,71,31,Skill Link,Adamant (+Atk / -SpA),White Herb,Spike Cannon,Icicle Spear,Rock Blast,Shell Smash
+,,Glaceon,71,31,Snow Warning,Timid (+Spe / -Atk),Babiri Berry (Anti-Steel),Blizzard,Meteor,Energy Ball,Barrier
+,,Weavile,71,31,Inner Focus,Adamant (+Atk / -SpA),Assault Vest,Icicle Crash,Vicious Beating,Psycho Cut,Fake Out
+,,Aurorus,71,31,Refrigerate,Quiet (+SpA / -Spe),Thinking Cap,Diamond Storm,Hyper Voice,Earth Power,Psychic
+Ace Trainer Viktor,"$1,500",,,,,,,,,,
+,,Walrein,71,31,Ice Body,Adamant (+Atk / -SpA),Leftovers,Wave Crash,Ice Hammer,Earthquake,Life Dew
+,,Miltank,71,31,Scrappy,Jolly (+Spe / -SpA),King's Rock,Mega Kick,Play Rough,Earthquake,Milk Drink
+,,Castform (Snowy),71,31,Snow Warning,Modest (+SpA / -Atk),Occa Berry (Anti-Fire),Blizzard,Hurricane,Energy Ball,Icy Wind
+,,Rotom (Frost),71,31,Levitate,Timid (+Spe / -Atk),Charti Berry (Anti-Rock),Thunderbolt,Blizzard,Haunt,Thunder Wave
+,,Froslass,71,31,Snow Cloak,Modest (+SpA / -Atk),Focus Sash,Blizzard,Haunt,Earth Power,Nasty Plot
+Ace Trainer Shannon,"$1,500",,,,,,,,,,
+,,Stoutland,71,31,Scrappy,Adamant (+Atk / -SpA),Choice Band,Return,Headlong Rush,Play Rough,Fire Fang
+,,Cryogonal,71,31,Levitate,Modest (+SpA / -Atk),Leftovers,Blizzard,Disassemble,Air Slash,Substitute
+,,Vanilluxe,71,31,Snow Warning,Timid (+Spe / -Atk),Babiri Berry (Anti-Steel),Blizzard,Moonblast,Hydro Pump,Nasty Plot
+,,Glalie,71,31,Levitate,Jolly (+Spe / -SpA),Focus Sash,Ice Hammer,Head Smash,Earthquake,Ice Shard
+,,Regice,71,31,Filter,Relaxed (+Def / -Spe),Zoom Lens,Blizzard,Focus Blast,Zap Cannon,Recover
+Ace Trainer Theo,"$1,500",,,,,,,,,,
+,,Lapras,71,31,Shell Armor,Adamant (+Atk / -SpA),Leftovers,Wave Crash,Icicle Crash,Drill Run,Dragon Dance
+,,Beartic,71,31,Slush Rush,Adamant (+Atk / -SpA),Life Orb,Icicle Crash,Close Combat,Crunch,Bulk Up
+,,Shiftry,71,31,Snow Warning,Lonely (+Atk / -Def),Focus Band,Leaf Storm,Vicious Beating,Zen Headbutt,Explosion
+,,Jynx,71,31,Serene Grace,Timid (+Spe / -Atk),Kasib Berry (Anti-Ghost),Blizzard,Heart Stamp,Focus Blast,Reflect
+,,Articuno,71,31,Snow Cloak,Timid (+Spe / -Atk),Heavy-Duty Boots,Blizzard,Hurricane,Hydro Pump,Tailwind
+Leader Wulfric,"$4,500",,,,,,,,,,
+Level Cap: 72,,Mamoswine,71,31,Thick Fat,Jolly (+Spe / -SpA),Focus Sash,Icicle Crash,Earthquake,Stone Edge,Stealth Rock
+Reward: TM14 Blizzard,,Hariyama,71,31,Guts,Adamant (+Atk / -SpA),Flame Orb,Close Combat,Heavy Slam,Knock Off,Fake Out
+Reward: Bottle Cap,,Empoleon,71,31,Competitive,Modest (+SpA / -Atk),Wacan Berry (Anti-Electric),Hydro Pump,Steel Beam,Aeroblast,Roost
+,,Delibird,72,31,Magic Guard,Timid (+Spe / -Atk),Wide Lens,Blizzard,Hurricane,Focus Blast,Rapid Spin
+,,Kyurem (White),72,31,Turboblaze,Modest (+SpA / -Atk),Life Orb,Dragon Pulse,Blizzard,Fusion Flare,Earth Power
+,,Abomasnow,72,31,"Snow Warning /
+Slush Rush",Adamant (+Atk / -SpA),Megite Y,Wood Hammer,Ice Hammer,Stone Edge,Grass Whistle
+,,,,,,,,,,,
+Route 21,,,,,,,,,,,
+Veteran Trisha,"$1,000",,,,,,,,,,
+Reward: Choice Band,,Raticate,73,31,Hustle,Adamant (+Atk / -SpA),Life Orb,Double-Edge,Psychic Fangs,Thunder Fang,Extreme Speed
+,,Dewgong,73,31,Fur Coat,Modest (+SpA / -Atk),Leftovers,Hydro Pump,Freeze-Dry,Moonblast,Aqua Ring
+,,Escavalier,74,31,Sharpness,Brave (+Atk / -Spe),Occa Berry (Anti-Fire),Megahorn,Iron Head,Drill Run,Fell Stinger
+,,Machamp,74,31,No Guard,Jolly (+Spe / -SpA),Muscle Band,Dynamic Punch,Stone Edge,Knock Off,Bulk Up
+Veteran Louis,"$1,000",,,,,,,,,,
+Reward: Choice Specs,,Hitmontop,73,31,Steel Toe,Adamant (+Atk / -SpA),Wide Lens,Triple Kick,Headlong Rush,Bolt Kick,Fake Out
+,,Wormadam (Sandy),73,31,Arena Trap,Sassy (+SpD / -Spe),Passho Berry (Anti-Water),Attack Order,Earthquake,Stone Edge,Silk Trap
+,,Maractus,74,31,Storm Drain,Modest (+SpA / -Atk),Lum Berry,Petal Dance,Earth Power,Muddy Water,Acupressure
+,,Magnezone,74,31,Sturdy,Quiet (+SpA / -Spe),Zoom Lens,Zap Cannon,Disassemble,Focus Blast,Energy Ball
+,,,,,,,,,,,
+Route 22 - Return,,,,,,,,,,,
+Veteran Hilde,"$1,000",,,,,,,,,,
+Reward: Choice Scarf,,Pangoro,73,31,Mold Breaker,Adamant (+Atk / -SpA),Focus Sash,Hammer Arm,Vicious Beating,Gunk Shot,Parting Shot
+,,Swellow,73,31,Scrappy,Adamant (+Atk / -SpA),Choice Band,Double-Edge,Brave Bird,Steel Wing,Flip Turn
+,,Dedenne,74,31,Cheek Pouch,Timid (+Spe / -Atk),Sitrus Berry,Thunder,Moonblast,Energy Ball,Nuzzle
+,,Pinsir,74,31,Reckless,Jolly (+Spe / -SpA),Life Orb,Megahorn,Submission,Wood Hammer,Fake Out
+,,,,,,,,,,,
+Victory Road - Entrance,,,,,,,,,,,
+Grand Duke Axyn,"$2,000",,,,,,,,,,
+,,Reuniclus,74,31,Regenerator,Quiet (+SpA / -Spe),Sitrus Berry,Psystrike,Sludge Wave,Toxic,Light Screen
+,,Donphan,74,31,Speed Boost,Jolly (+Spe / -SpA),Shell Bell,Earthquake,Superpower,Rock Climb,Knock Off
+,,Milotic,74,31,Marvel Scale,Bold (+Def / -Atk),Leftovers,Scald,Moonblast,Ice Beam,Recover
+,,Umbreon,75,31,Synchronize,Impish (+Def / -SpA),Clear Amulet,Foul Play,Body Press,Pounce,Refresh
+,,Delibird,75,31,Magic Guard,Modest (+SpA / -Atk),Life Orb,Freeze-Dry,Hurricane,Aura Sphere,Nasty Plot
+,,Sceptile,75,31,"Overgrow /
+Sharpness",Adamant (+Atk / -SpA),Megite Y,Leaf Blade,Outrage,X-Scissor,Dragon Dance
+,,,,,,,,,,,
+Victory Road - Inside 1,,,,,,,,,,,
+Hex Maniac Kai,"$1,200",,,,,,,,,,
+,,Gothitelle,74,31,Enervate,Modest (+SpA / -Atk),Light Clay,Psychic,Doom,Overheat,Reflect
+,,Vivillon,74,31,Compound Eyes,Modest (+SpA / -Atk),Focus Sash,Scorching Swarm,Hurricane,Energy Ball,Quiver Dance
+,,Roserade,74,31,Serene Grace,Timid (+Spe / -Atk),Life Orb,Energy Ball,Sludge Bomb,Psychic,Leech Seed
+,,Mismagius,75,31,Vex,Modest (+SpA / -Atk),Choice Specs,Haunt,Moonblast,Thunderbolt,Mystical Fire
+,,Volcanion,75,31,Flash Fire,Hasty (+Spe / -Def),Air Balloon,Fire Blast,Steam Eruption,Earthquake,Will-O-Wisp
+,,Gallade,75,31,"Inner Focus /
+Sharpness",Adamant (+Atk / -SpA),Megite Y,Fate's Flourish,Sacred Sword,Cross Poison,Swords Dance
+,,,,,,,,,,,
+Victory Road - Outside 2,,,,,,,,,,,
+Schoolgirl Maya,"$1,200",,,,,,,,,,
+,,Ninetales,74,31,Drought,Modest (+SpA / -Atk),White Herb,Fire Blast,Haunt,Energy Ball,Scorching Sands
+,,Azumarill,74,31,Sap Sipper,Adamant (+Atk / -SpA),Sitrus Berry,Wave Crash,Play Rough,Aqua Jet,Belly Drum
+,,Gengar,74,31,Levitate,Timid (+Spe / -Atk),Colbur Berry (Anti-Dark),Haunt,Sludge Bomb,Dream Eater,Toxic
+,,Tyranitar,75,31,Sand Stream,Careful (+SpD / -SpA),Chople Berry (Anti-Fighting),Stone Edge,Crunch,Wild Charge,Dragon Dance
+,,Shaymin (Sky),75,31,Serene Grace,Modest (+SpA / -Atk),Yache Berry (Anti-Ice),Seed Flare,Air Slash,Earth Power,Tailwind
+,,Mawile,75,31,"Intimidate /
+Strong Jaw",Adamant (+Atk / -SpA),Megite Y,Iron Head,Play Rough,Crunch,Ice Fang
+,,,,,,,,,,,
+Victory Road - Inside 2,,,,,,,,,,,
+Backpacker Ben,"$1,200",,,,,,,,,,
+,,Galvantula,74,31,Compound Eyes,Modest (+SpA / -Atk),Focus Sash,Bug Buzz,Zap Cannon,Energy Ball,Sticky Web
+,,Sharpedo,74,31,Fearsome,Adamant (+Atk / -SpA),Life Orb,Wave Crash,Vicious Beating,Poison Jab,Flip Turn
+,,Toxicroak,74,31,Venom Ejection,Adamant (+Atk / -SpA),Shuca Berry (Anti-Ground),Gunk Shot,Close Combat,Stone Edge,U-turn
+,,Talonflame,75,31,Flame Body,Adamant (+Atk / -SpA),Heavy-Duty Boots,Flare Blitz,Brave Bird,Steel Wing,Roost
+,,Celebi,75,31,Grassy Surge,Modest (+SpA / -Atk),Tanga Berry (Anti-Bug),Dream Eater,Giga Drain,Aura Sphere,Reflect
+,,Kangaskhan,75,31,"Inner Focus /
+Parental Bond",Jolly (+Spe / -SpA),Megite Y,Dizzy Punch,Play Rough,Crunch,Power-Up Punch
+Ace Trainer Bob,"$1,200",,,,,,,,,,
+,,Whimsicott,74,31,Prankster,Modest (+SpA / -Atk),Kebia Berry (Anti-Poison),Energy Ball,Moonblast,Leech Seed,Tailwind
+,,Skarmory,74,31,Rock Head,Adamant (+Atk / -SpA),Wacan Berry (Anti-Electric),Iron Head,Brave Bird,Body Press,Roost
+,,Dugtrio,74,31,Arena Trap,Adamant (+Atk / -SpA),Muscle Band,Earthquake,Stone Edge,Superpower,Knock Off
+,,Flygon,75,31,Tinted Lens,Timid (+Spe / -Atk),Leftovers,Bug Buzz,Draco Meteor,Power Gem,Quiver Dance
+,,Thundurus,75,31,Prankster,Mild (+SpA / -Def),Expert Belt,Thunderbolt,Hurricane,Superpower,Thunder Wave
+,,Lopunny,75,31,"Vigilance /
+Steel Toe",Adamant (+Atk / -SpA),Megite Y,Mega Kick,High Jump Kick,Bolt Kick,Teeter Dance
+,,,,,,,,,,,
+Victory Road - Outside 3,,,,,,,,,,,
+Serena/Calem,"$2,000",,,,,,,,,,
+,,Meowstic (M),74,31,Vex,Modest (+SpA / -Atk),Light Clay,Psystrike,Dazzling Gleam,Reflect,Light Screen
+,,Flareon,74,31,Guts,Jolly (+Spe / -SpA),Toxic Orb,Flare Blitz,Superpower,Trop Kick,Will-O-Wisp
+,,Zebstrika,74,31,Reckless,Adamant (+Atk / -SpA),Sitrus Berry,Volt Tackle,Flare Blitz,Trop Kick,Thunder Wave
+,,Landorus (Therian),75,31,Intimidate,Jolly (+Spe / -SpA),Yache Berry (Anti-Ice),Earthquake,Fly,Stone Edge,U-turn
+,,Audino,75,31,"Regenerator /
+Fairy Aura",Quiet (+SpA / -Spe),Megite Y,Moonblast,Flamethrower,Future Sight,Wish
+If Starter is Chespin,,Chesnaught,75,31,Overgrow,Adamant (+Atk / -SpA),Leftovers,Wood Hammer,Body Press,Stone Edge,Trailblaze
+If Starter is Fennekin,,Delphox,75,31,Magic Guard,Timid (+Spe / -Atk),Toxic Orb,Heat Wave,Psyshock,Meteor,Switcheroo
+If Starter is Froakie,,Greninja,75,31,Channel,Modest (+SpA / -Atk),Flame Orb,Hydro Pump,Doom,Sludge Wave,Water Shuriken
+,,,,,,,,,,,
+Victory Road - Inside 3,,,,,,,,,,,
+Team Flare Augie,"$1,200",,,,,,,,,,
+,,Mienshao,74,31,Regenerator,Jolly (+Spe / -SpA),Focus Band,High Jump Kick,Bolt Kick,U-turn,Fake Out
+,,Clefable,74,31,Magic Guard,Bold (+Def / -Atk),Leppa Berry,Metronome,Thunder Wave,Wish,Recycle
+,,Parasect,74,31,Essence Drain,Brave (+Atk / -Spe),Bright Powder,Leech Life,Shadow Claw,Knock Off,Spore
+,,Trevenant,75,31,Harvest,Impish (+Def / -SpA),Sitrus Berry,Shadow Force,Horn Leech,Drain Punch,Will-O-Wisp
+,,Darkrai,75,31,Bad Dreams,Modest (+SpA / -Atk),Life Orb,Doom,Dream Eater,Sludge Bomb,Dark Void
+,,Aggron,75,31,"Heatproof /
+Filter",Sassy (+SpD / -Spe),Megite Y,Heavy Slam,Dragon Tail,Thunder Wave,Stealth Rock
+"Psychic Daimen &
+Daimen's Driver Robbie","$2,000",,,,,,,,,,
+Double Battle,,Ninjask,74,31,Tinted Lens,Adamant (+Atk / -SpA),King's Rock,X-Scissor,Vicious Beating,Smart Strike,U-turn
+,,Crobat,74,31,Infiltrator,Adamant (+Atk / -SpA),Black Sludge,Gunk Shot,Brave Bird,Crunch,First Impression
+,,Deoxys (Speed),75,31,Limber,Brave (+Atk / -Spe),Life Orb,Psycho Boost,Superpower,Fire Punch,Knock Off
+,,Latias,75,31,"Levitate /
+Levitate",Bold (+Def / -Atk),Megite Y,Mist Ball,Draco Meteor,Aura Sphere,Calm Mind
+,,Banette,74,31,Cursed Body,Jolly (+Spe / -SpA),Focus Sash,Soul Cleave,Double-Edge,Play Rough,Knock Off
+,,Magcargo,74,31,Evaporation,Quiet (+SpA / -Spe),White Herb,Blue Flare,Power Gem,Earth Power,Shell Smash
+,,Zapdos,75,31,Lightning Rod,Naive (+Spe / -SpD),Assault Vest,Thunderbolt,Air Slash,Steel Wing,Volt Switch
+,,Medicham,75,31,"Telepathy /
+Force of Will",Adamant (+Atk / -SpA),Megite Y,Drain Punch,Fate's Flourish,Thunder Punch,Bullet Punch
+,,,,,,,,,,,
+Victory Road - Outside 4,,,,,,,,,,,
+Artist Vincent,$600,,,,,,,,,,
+,,Arceus,75,31,Multitype,Relaxed (+Def / -Spe),Zap Plate,Judgment,Ice Beam,Meteor,Extreme Speed
+,,Arceus,75,31,Multitype,Rash (+SpA / -SpD),Spooky Plate,Judgment,Aura Sphere,Air Slash,Extreme Speed
+,,Arceus,75,31,Multitype,Hasty (+Spe / -Def),Sky Plate,Judgment,Earthquake,Flash Cannon,Extreme Speed
+Pokemon Breeder Muji,"$1,200",,,,,,,,,,
+,,Wigglytuff,74,31,Amplifier,Bold (+Def / -Atk),Focus Band,Boomburst,Moonblast,Flamethrower,Stealth Rock
+,,Amoonguss,74,31,Regenerator,Sassy (+SpD / -Spe),Black Sludge,Giga Drain,Sludge Wave,Mud Bomb,Spore
+,,Greninja,74,31,Protean,Modest (+SpA / -Atk),Choice Specs,Hydro Pump,Doom,Sludge Wave,Ice Beam
+,,Stunfisk,75,31,Storm Drain,Quiet (+SpA / -Spe),Thinking Cap,Headlong Rush,Thunder,Sludge Wave,Muddy Water
+,,Jirachi,75,31,Serene Grace,Adamant (+Atk / -SpA),Leftovers,Iron Head,Zen Headbutt,Play Rough,Exhaust
+,,Lucario,75,31,"Defiant /
+Iron Fist",Jolly (+Spe / -SpA),Megite Y,Close Combat,Meteor Mash,Ice Punch,Power-Up Punch
+,,,,,,,,,,,
+Victory Road - Inside 4,,,,,,,,,,,
+Chef Mog,"$1,200",,,,,,,,,,
+"Mouseover For
+Important Info",,Lanturn,74,31,Volt Absorb,Modest (+SpA / -Atk),Leftovers,Scald,Discharge,Ice Beam,Charge Beam
+,,Mamoswine,74,31,Thick Fat,Adamant (+Atk / -SpA),Passho Berry (Anti-Water),Ice Hammer,Headlong Rush,Zen Headbutt,Ice Shard
+,,Ferrothorn,74,31,Iron Barbs,Brave (+Atk / -Spe),Occa Berry (Anti-Fire),Power Whip,Gyro Ball,Body Press,Explosion
+,,Darmanitan,75,31,Guts,Jolly (+Spe / -SpA),Toxic Orb,Flare Blitz,Superpower,Earthquake,Yawn
+,,Mew,75,31,Synchronize,Modest (+SpA / -Atk),Life Orb,Psychic,Meteor,Flamethrower,Nasty Plot
+,,Beedrill,75,31,"Levitate /
+Sharpness",Adamant (+Atk / -SpA),Megite Y,Fell Stinger,Poison Jab,Drill Run,First Impression
+His Grand Majesty Axyn,"$2,500",,,,,,,,,,
+Double Battle,,Gogoat,74,31,Grass Pelt,Adamant (+Atk / -SpA),Chople Berry (Anti-Fighting),Horn Leech,Head Smash,Superpower,Grassy Terrain
+Level Cap: 75,,Starmie,74,31,Regenerator,Modest (+SpA / -Atk),Focus Sash,Hydro Pump,Psystrike,Moonblast,Reflect
+Reward: Rare Candy,,Electivire,74,31,Galvanize,Jolly (+Spe / -SpA),Life Orb,Double-Edge,Close Combat,Ice Punch,Thunder Wave
+,,Volcarona,75,31,Flame Body,Modest (+SpA / -Atk),Heavy-Duty Boots,Scorching Swarm,Heat Wave,Hurricane,Quiver Dance
+,,Yveltal,75,31,Dark Aura,Hasty (+Spe / -Def),Leftovers,Doom,Oblivion Wing,Focus Blast,Steel Wing
+,,Gardevoir,75,31,"Synchronize /
+Pixilate",Timid (+Spe / -Atk),Megite Y,Dream Eater,Hyper Voice,Shadow Ball,Exhaust
+,,,,,,,,,,,
+Elite Four,,,,,,,,,,,
+Elite Four Malva,"$5,000",,,,,,,,,,
+Weather: Sun,,Cherrim,78,31,Flower Gift,Jolly (+Spe / -SpA),Coba Berry (Anti-Flying),Power Whip,Flare Blitz,Zen Headbutt,Leech Seed
+Level Cap: 79,,Rotom (Heat),78,31,Levitate,Modest (+SpA / -Atk),Leftovers,Thunderbolt,Overheat,Energy Ball,Thunder Wave
+,,Weezing,78,31,Levitate,Calm (+SpD / -Atk),Black Sludge,Sludge Wave,Flamethrower,Disassemble,Toxic
+,,Magmortar,79,31,Evaporation,Modest (+SpA / -Atk),Rocky Helmet,Fire Blast,Steam Eruption,Scorching Sands,Fire Spin
+,,Ho-Oh,79,31,Regenerator,Adamant (+Atk / -SpA),Heavy-Duty Boots,Sacred Fire,Brave Bird,Cut,Recover
+,,Blaziken,79,31,"Blaze /
+Mastery",Jolly (+Spe / -SpA),Megite Y,Flare Blitz,Close Combat,Brave Bird,Bolt Kick
+Elite Four Siebold,"$5,000",,,,,,,,,,
+Weather: Rain,,Masquerain,78,31,Water Bubble,Modest (+SpA / -Atk),Focus Sash,Bug Buzz,Hydro Pump,Mud Bomb,Sticky Web
+Level Cap: 79,,Octillery,78,31,Skill Link,Brave (+Atk / -Spe),Thinking Cap,Spike Cannon,Gunk Shot,Icicle Spear,Mud Bomb
+,,Ludicolo,78,31,Rain Dish,Timid (+Spe / -Atk),Leftovers,Hydro Pump,Giga Drain,Mist Ball,Leech Seed
+,,Seismitoad,79,31,Poison Touch,Adamant (+Atk / -SpA),Rindo Berry (Anti-Grass),Aqua Tail,Earthquake,Ice Punch,Aqua Step
+,,Palkia,79,31,Vital Spirit,Timid (+Spe / -Atk),Life Orb,Hydro Pump,Spacial Rend,Sludge Bomb,Calm Mind
+,,Blastoise,79,31,"Shell Armor /
+Mega Launcher",Modest (+SpA / -Atk),Megite Y,Hydro Pump,Flash Cannon,Mud Bomb,Rapid Spin
+Elite Four Wikstrom,"$5,000",,,,,,,,,,
+Weather: Sand,,Cofagrigus,78,31,Cursed Body,Sassy (+SpD / -Spe),Shuca Berry (Anti-Ground),Haunt,Flash Cannon,Meteor,Will-O-Wisp
+Level Cap: 79,,Excadrill,78,31,Sand Force,Adamant (+Atk / -SpA),Life Orb,Earthquake,Iron Head,Stone Edge,Agility
+,,Heatmor,78,31,Flash Fire,Modest (+SpA / -Atk),Air Balloon,Fire Blast,Steel Beam,Giga Drain,Burning Bulwark
+,,Kingler,79,31,Shell Armor,Adamant (+Atk / -SpA),Wacan Berry (Anti-Electric),Crabhammer,Meteor Mash,Hammer Arm,Knock Off
+,,Dialga,79,31,Vital Spirit,Timid (+Spe / -Atk),Leftovers,Flash Cannon,Dragon Pulse,Ice Beam,Calm Mind
+,,Metagross,79,31,"Clear Body /
+Heatproof",Adamant (+Atk / -SpA),Megite Y,Meteor Mash,Zen Headbutt,Hammer Arm,Exhaust
+Elite Four Drasna,"$5,000",,,,,,,,,,
+Level Cap: 79,,Dragalge,78,31,Corrosion,Modest (+SpA / -Atk),Black Sludge,Sludge Wave,Dragon Pulse,Hydro Pump,Toxic Spikes
+,,Feraligatr,78,31,Sheer Force,Adamant (+Atk / -SpA),Life Orb,Waterfall,Dragon Rush,Ice Fang,Dragon Dance
+,,Altaria,78,31,Natural Cure,Bold (+Def / -Atk),Leftovers,Dragon Pulse,Moonblast,Flamethrower,Roost
+,,Garchomp,79,31,Rough Skin,Jolly (+Spe / -SpA),Yache Berry (Anti-Ice),Outrage,Earthquake,Rock Climb,Poison Jab
+,,Reshiram,79,31,Turboblaze,Timid (+Spe / -Atk),White Herb,Draco Meteor,Blue Flare,Aura Sphere,Will-O-Wisp
+,,Salamence,79,31,"Intimidate /
+Aerliate",Adamant (+Atk / -SpA),Megite Y,Dragon Rush,Double-Edge,Iron Head,Dragon Dance
+,,,,,,,,,,,
+Kalos League Champion,,,,,,,,,,,
+Champion Diantha,"$10,000",,,,,,,,,,
+Double Battle,,Cradily,80,31,Lockdown,Adamant (+Atk / -SpA),Rocky Helmet,Power Whip,Head Smash,Land's Wrath,Stealth Rock
+Level Cap: 80,,Keldeo,80,31,Sharpness,Modest (+SpA / -Atk),Assault Vest,Hydro Pump,Secret Sword,Air Slash,Flip Turn
+,,Zoroark,80,31,Illusion,Modest (+SpA / -Atk),Life Orb,Doom,Aura Sphere,Sludge Bomb,Extrasensory
+,,Chandelure,80,31,Shadow Tag,Timid (+Spe / -Atk),Expert Belt,Haunt,Flamethrower,Energy Ball,Confuse Ray
+,,Diancie,80,31,"Sturdy /
+Magic Bounce",Adamant (+Atk / -SpA),Megite Y,Stone Edge,Play Rough,Fire Lash,Light Screen
+,,Lugia,80,31,Multiscale,Calm (+SpD / -Atk),Leftovers,Esper Wing,Aeroblast,Hydro Pump,Reflect
+,,,,,,,,,,,
+Lumiose Parade,,,,,,,,,,,
+Pokemon Trainer AZ,$0,,,,,,,,,,
+"Mouseover For
+Info",,Torkoal,80,31,White Smoke,Quiet (+SpA / -Spe),Focus Sash,Fire Blast,Meteor,Earthquake,Stealth Rock
+Level Cap: 80,,Armaldo,80,31,Tough Claws,Adamant (+Atk / -SpA),Quick Claw,X-Scissor,Rock Climb,Cross Chop,Knock Off
+,,Suicune,80,31,Water Absorb,Calm (+SpD / -Atk),Leftovers,Scald,Ice Beam,Air Slash,Tailwind
+,,Cobalion,80,31,Sharpness,Lonely (+Atk / -Def),King's Rock,Iron Head,Sacred Sword,Cut,Volt Switch
+,,Zygarde,80,31,Mold Breaker,Jolly (+Spe / -SpA),Yache Berry (Anti-Ice),Outrage,Thousand Arrows,Superpower,Dragon Dance
+,,Rayquaza,80,31,"Air Lock /
+Aerilate",Adamant (+Atk / -SpA),Megite Y,Outrage,Extreme Speed,Earthquake,Smart Strike

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Y Nouveau Calc + AI</title>
+<style>
+  :root{--bg:#2b2b33;--panel:#3a3a44;--pan2:#26262e;--line:#4a4a57;--txt:#e9eaf0;
+        --muted:#a4a8b6;--accent:#8a7dff;--ai:#ff8a5c;--opp:#54c7a8;--good:#7bdc8e;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--txt);font:13px/1.4 system-ui,Segoe UI,sans-serif;}
+  h1{font-size:15px;margin:0;} header{padding:8px 14px;border-bottom:1px solid var(--line);
+     display:flex;gap:12px;align-items:baseline;} header .sub{color:var(--muted);font-size:11px;}
+  .results{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:8px 12px;}
+  .resCol{background:var(--pan2);border:1px solid var(--line);border-radius:6px;padding:6px 8px;}
+  .resCol .mv{display:flex;justify-content:space-between;gap:8px;padding:2px 0;border-bottom:1px solid #ffffff10;}
+  .resCol .mv:last-child{border:0;}
+  .resCol .nm{color:var(--muted);} .resCol .dm{font-variant-numeric:tabular-nums;}
+  .summary{margin:0 12px;padding:8px 10px;background:var(--pan2);border:1px solid var(--line);
+     border-radius:6px;font-weight:600;} .summary .pa{color:var(--muted);font-weight:400;font-size:11px;}
+  main{display:grid;grid-template-columns:1fr 230px 1fr;gap:10px;padding:10px 12px;}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;}
+  .card.ai{outline:2px solid var(--ai);} .title{font-weight:700;text-align:center;margin-bottom:6px;}
+  label{font-size:11px;color:var(--muted);} input,select{background:var(--pan2);color:var(--txt);
+     border:1px solid var(--line);border-radius:5px;padding:5px;font-size:12px;width:100%;}
+  input[type=checkbox]{width:auto;}
+  .grid{display:grid;gap:6px;} .g2{grid-template-columns:1fr 1fr;} .g3{grid-template-columns:1fr 1fr 1fr;}
+  .stats{width:100%;border-collapse:collapse;margin-top:4px;} .stats th{font-size:10px;color:var(--muted);font-weight:500;}
+  .stats td{padding:1px 2px;} .stats input{padding:2px 3px;text-align:center;}
+  .stats .fin{font-weight:700;text-align:center;min-width:34px;}
+  .mvrow{display:grid;grid-template-columns:1fr auto auto;gap:5px;align-items:center;margin-top:4px;}
+  .mvrow .crit{font-size:10px;color:var(--muted);display:flex;gap:3px;align-items:center;}
+  .mvres{font-size:11px;color:var(--good);font-variant-numeric:tabular-nums;min-height:14px;}
+  .seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:6px;}
+  .seg button{flex:1;background:var(--pan2);border:0;color:var(--muted);padding:6px;cursor:pointer;font-size:12px;}
+  .seg button.on{background:var(--accent);color:#15122e;font-weight:700;}
+  .tog{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0;}
+  .tog button{background:var(--pan2);border:1px solid var(--line);border-radius:5px;color:var(--muted);
+     padding:4px 8px;cursor:pointer;font-size:11px;} .tog button.on{background:var(--accent);color:#15122e;border-color:var(--accent);}
+  .sideflags{display:flex;justify-content:space-between;gap:8px;margin-top:4px;}
+  .sideflags .col{display:flex;flex-direction:column;gap:3px;flex:1;}
+  fieldset{border:1px solid var(--line);border-radius:6px;margin:6px 0;padding:6px;}
+  legend{font-size:11px;color:var(--muted);padding:0 4px;}
+  .aiwrap{margin:0 12px 14px;}
+  .badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:10px;font-weight:700;
+     background:var(--pan2);border:1px solid var(--line);}
+  .t1{color:#ff6b6b;border-color:#ff6b6b}.t4{color:#ffd166;border-color:#ffd166}
+  .t3{color:#b9a4ff;border-color:#b9a4ff}.tsw{color:#54c7a8;border-color:#54c7a8}
+  .action{font-size:18px;font-weight:800;margin:4px 0;}
+  ul.ranked{list-style:none;padding:0;margin:8px 0 0;} ul.ranked li{display:flex;gap:8px;align-items:center;
+     padding:5px 8px;border:1px solid var(--line);border-radius:6px;margin-bottom:4px;background:var(--pan2);}
+  ul.ranked li.act{outline:2px solid var(--accent);} .lbl{flex:1;} .notes{color:var(--muted);font-size:11px;}
+  .benchrow{display:grid;grid-template-columns:1.3fr 2fr auto;gap:5px;margin-bottom:4px;align-items:center;}
+  .benchrow input{font-size:11px;} button.mini{background:var(--pan2);border:1px solid var(--line);
+     color:var(--txt);border-radius:5px;padding:4px 8px;cursor:pointer;font-size:11px;}
+  .err{color:#ff6b6b;} .rework{color:#ffd166;font-size:10px;}
+  .col{display:flex;flex-direction:column;gap:10px;}
+  .psprite{width:56px;height:56px;float:right;image-rendering:pixelated;margin-top:-4px;}
+  .boxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:3px;margin-top:8px;}
+  .boxtile{background:var(--pan2);border:1px solid var(--line);border-radius:6px;cursor:pointer;
+     text-align:center;color:var(--txt);transition:border-color .1s;height:40px;display:flex;align-items:center;justify-content:center;}
+  .boxtile:hover{border-color:var(--accent);background:#3a3a44;}
+  .boxtile img{max-width:40px;max-height:40px;image-rendering:pixelated;}
+</style>
+</head>
+<body>
+<header><h1>Y Nouveau · Damage Calc + AI Predictor</h1>
+  <span class="sub">Showdown-style calc · the panel outlined orange is treated as the AI · see README for limits</span></header>
+
+<div class="results">
+  <div class="resCol" id="res_p1"></div>
+  <div class="resCol" id="res_p2"></div>
+</div>
+<div class="summary" id="summary">Enter both Pokémon to calculate.</div>
+
+<main>
+  <div class="col">
+    <section class="card" id="card_p1"><div class="title">Pokémon 1</div><div id="panel_p1"></div></section>
+    <section class="card" id="boxcard">
+      <div class="title">Your Box</div>
+      <div style="font-size:11px;color:var(--muted)">Import a team/box (under Field), then click a Pokémon to load it into Pokémon 1.</div>
+      <div id="boxgrid" class="boxgrid"><span style="color:var(--muted);font-size:11px">— empty —</span></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="title">Field</div>
+    <div class="seg" id="fmt"><button data-v="single" class="on">Single</button><button data-v="double">Double</button></div>
+    <div class="tog" id="weather">
+      <button data-w="sun">Sun</button><button data-w="rain">Rain</button>
+      <button data-w="hail">Hail</button><button data-w="sand">Sand</button></div>
+    <div class="tog" id="terrain">
+      <button data-t="electric">Electric</button><button data-t="grassy">Grassy</button>
+      <button data-t="misty">Misty</button><button data-t="psychic">Psychic</button>
+      <button data-t="twilight">Twilight</button></div>
+    <div class="tog" id="rooms">
+      <button data-r="trickroom">Trick Room</button><button data-r="magic_room">Magic Room</button>
+      <button data-r="wonder_room">Wonder Room</button><button data-r="gravity">Gravity</button></div>
+    <fieldset><legend>Side effects</legend>
+      <div class="sideflags">
+        <div class="col"><b style="font-size:11px">P1 side</b>
+          <label><input type="checkbox" id="p1_reflect"> Reflect</label>
+          <label><input type="checkbox" id="p1_lightscreen"> Light Screen</label>
+          <label><input type="checkbox" id="p1_tailwind"> Tailwind</label>
+          <label><input type="checkbox" id="p1_helping_hand"> Helping Hand</label>
+          <label><input type="checkbox" id="p1_charge"> Charge</label>
+          <label><input type="checkbox" id="p1_flower_gift"> Flower Gift</label>
+          <label><input type="checkbox" id="p1_foresight"> Foresight</label>
+          <label><input type="checkbox" id="p1_switching_out"> Switching Out</label>
+          <label><input type="checkbox" id="p1_cheerleader"> Cheerleader</label>
+          <label>Stealth Rock <input type="checkbox" id="p1_sr"></label>
+          <label>Spikes <input type="number" id="p1_spikes" value="0" min="0" max="3" style="width:46px"></label>
+        </div>
+        <div class="col"><b style="font-size:11px">P2 side</b>
+          <label><input type="checkbox" id="p2_reflect"> Reflect</label>
+          <label><input type="checkbox" id="p2_lightscreen"> Light Screen</label>
+          <label><input type="checkbox" id="p2_tailwind"> Tailwind</label>
+          <label><input type="checkbox" id="p2_helping_hand"> Helping Hand</label>
+          <label><input type="checkbox" id="p2_charge"> Charge</label>
+          <label><input type="checkbox" id="p2_flower_gift"> Flower Gift</label>
+          <label><input type="checkbox" id="p2_foresight"> Foresight</label>
+          <label><input type="checkbox" id="p2_switching_out"> Switching Out</label>
+          <label><input type="checkbox" id="p2_cheerleader"> Cheerleader</label>
+          <label>Stealth Rock <input type="checkbox" id="p2_sr"></label>
+          <label>Spikes <input type="number" id="p2_spikes" value="0" min="0" max="3" style="width:46px"></label>
+        </div>
+      </div>
+    </fieldset>
+    <div class="sub" style="color:var(--muted);font-size:10px">Y Nouveau values: weather/terrain boosts ×1.2 (Sun→Fire, Rain→Water, Electric/Grassy/Psychic→type, Misty→Fairy, Twilight→Dark); Hail→Ice +50% Def; stat stages rebased to /3; Fatigue halves Special; Twilight prevents stat changes. Also modeled: screens, Tailwind, Helping Hand, Charge, Cheerleader, Flower Gift, Magic/Wonder Room, Gravity, Foresight, Pursuit-on-switch.</div>
+    <fieldset style="margin-top:8px"><legend>Import / Export (Showdown)</legend>
+      <textarea id="importbox" rows="5" placeholder="Paste a team or box in Showdown format…"
+        style="width:100%;background:var(--pan2);color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:6px;font:11px/1.35 ui-monospace,monospace;resize:vertical"></textarea>
+      <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap">
+        <button class="mini" id="doImport">Import box</button>
+        <button class="mini" id="exportP1">Export P1</button>
+      </div>
+      <div id="importMsg" style="color:var(--muted);font-size:10px;margin-top:5px"></div>
+    </fieldset>
+  </section>
+
+  <section class="card" id="card_p2"><div class="title">Pokémon 2</div><div id="panel_p2"></div></section>
+</main>
+
+<div class="aiwrap">
+  <section class="card">
+    <div class="title">AI Decision</div>
+    <div class="grid g3" style="align-items:end">
+      <div><label>Which side is the AI?</label>
+        <div class="seg" id="aiside"><button data-v="p1">Pokémon 1</button>
+          <button data-v="p2" class="on">Pokémon 2</button><button data-v="none">None</button></div></div>
+      <div><label>Mode</label><select id="mode">
+        <option value="mts">Mid-turn (choose action)</option>
+        <option value="fs">Force switch (after faint)</option></select></div>
+      <div><label>Load AI team from trainer</label>
+        <div class="grid g2"><input list="trainers" id="trainer" placeholder="Trainer name">
+          <select id="active"></select></div></div>
+    </div>
+    <fieldset><legend>AI bench (for switch decisions)</legend>
+      <div id="bench"></div>
+      <button class="mini" id="addBench">+ add bench Pokémon</button>
+    </fieldset>
+    <div id="prediction"><span style="color:var(--muted)">Set a side as the AI and calculate to see its predicted move/switch.</span></div>
+  </section>
+</div>
+
+<datalist id="species"></datalist><datalist id="moves"></datalist>
+<datalist id="abilities"></datalist><datalist id="items"></datalist><datalist id="trainers"></datalist>
+
+<script>
+const $=id=>document.getElementById(id);
+const STATS=['hp','atk','def','spa','spd','spe'], SLAB={hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'};
+const NATURE={Hardy:[],Docile:[],Serious:[],Bashful:[],Quirky:[],Lonely:['atk','def'],Brave:['atk','spe'],
+ Adamant:['atk','spa'],Naughty:['atk','spd'],Bold:['def','atk'],Relaxed:['def','spe'],Impish:['def','spa'],
+ Lax:['def','spd'],Timid:['spe','atk'],Hasty:['spe','def'],Jolly:['spe','spa'],Naive:['spe','spd'],
+ Modest:['spa','atk'],Mild:['spa','def'],Quiet:['spa','spe'],Rash:['spa','spd'],Calm:['spd','atk'],
+ Gentle:['spd','def'],Sassy:['spd','spe'],Careful:['spd','spa']};
+let META=null;
+const FIELD={fmt:'single',weather:null,terrain:null,trickroom:false,magic_room:false,wonder_room:false,gravity:false};
+const SP={p1:{base:{},types:[]},p2:{base:{},types:[]}};
+
+function fillList(id,arr){$(id).innerHTML=arr.map(x=>`<option value="${(x||'').replace(/"/g,'&quot;')}">`).join('');}
+
+function panelHTML(p){
+  return `
+  <img class="psprite" id="${p}_sprite" alt="" style="display:none">
+  <label>Species</label><input list="species" id="${p}_species" placeholder="e.g. Greninja">
+  <div class="grid g3" style="margin-top:5px">
+    <div><label>Level</label><input id="${p}_level" type="number" value="50"></div>
+    <div><label>Type 1</label><input id="${p}_t0" placeholder="auto"></div>
+    <div><label>Type 2</label><input id="${p}_t1" placeholder="auto"></div>
+  </div>
+  <table class="stats"><tr><th></th><th>Base</th><th>IV</th><th>Stat</th></tr>
+  ${STATS.map(s=>`<tr><td style="color:var(--muted)">${SLAB[s]}</td>
+    <td><input id="${p}_b_${s}" type="number" value="0"></td>
+    <td><input id="${p}_i_${s}" type="number" value="31"></td>
+    <td class="fin" id="${p}_f_${s}">–</td></tr>`).join('')}</table>
+  <div class="grid g2" style="margin-top:6px">
+    <div><label>Nature</label><select id="${p}_nature">${Object.keys(NATURE).map(n=>`<option ${n=='Hardy'?'selected':''}>${n}</option>`).join('')}</select></div>
+    <div><label>Status</label><select id="${p}_status">
+      <option value="">Healthy</option><option value="brn">Burn</option><option value="par">Paralyzed</option>
+      <option value="psn">Poisoned</option><option value="tox">Badly Poisoned</option>
+      <option value="slp">Asleep</option><option value="fatigue">Fatigue</option></select></div>
+  </div>
+  <div class="grid g2" style="margin-top:5px">
+    <div><label>Ability</label><input list="abilities" id="${p}_ability"></div>
+    <div><label>Item</label><input list="items" id="${p}_item"></div>
+  </div>
+  <div class="grid g2" style="margin-top:5px;align-items:end">
+    <div><label>Current HP %</label><input id="${p}_hp" type="number" value="100"></div>
+    <div style="font-size:11px;color:var(--muted)" id="${p}_hpabs"></div>
+  </div>
+  <div style="margin-top:6px">${[0,1,2,3].map(i=>`
+    <div class="mvrow"><input list="moves" id="${p}_m${i}" placeholder="Move ${i+1}">
+      <span class="crit"><input type="checkbox" id="${p}_c${i}">crit</span></div>
+    <div class="mvres" id="${p}_r${i}"></div>`).join('')}</div>`;
+}
+
+function calcStat(s,base,iv,lvl,nat){
+  const common=Math.floor((2*base+iv)*lvl/100);
+  if(s=='hp') return base==0?0:common+lvl+10;
+  const [pl,mi]=NATURE[nat]||[]; const n=s==pl?1.1:s==mi?0.9:1;
+  return Math.floor((common+5)*n);
+}
+function refreshStats(p){
+  const lvl=+$(`${p}_level`).value||50, nat=$(`${p}_nature`).value;
+  let maxhp=0;
+  STATS.forEach(s=>{const b=+$(`${p}_b_${s}`).value||0,iv=+$(`${p}_i_${s}`).value||0;
+    const f=calcStat(s,b,iv,lvl,nat); $(`${p}_f_${s}`).textContent=f||'–'; if(s=='hp')maxhp=f;});
+  const pct=+$(`${p}_hp`).value||100; $(`${p}_hpabs`).textContent=maxhp?`= ${Math.max(1,Math.round(maxhp*pct/100))} / ${maxhp}`:'';
+}
+
+function normId(s){return (s||'').toLowerCase().replace(/[^a-z0-9]/g,'');}
+function dexNum(species){return META && META.dexnum ? META.dexnum[normId(species)] : null;}
+function spriteUrl(species){
+  const num=dexNum(species);
+  return num?`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${num}.png`:'';
+}
+function partyIcon(species){
+  const num=dexNum(species);
+  return num?`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-viii/icons/${num}.png`:'';
+}
+function setSprite(imgEl, species){
+  const url=spriteUrl(species);
+  if(url){imgEl.src=url; imgEl.style.display='block'; imgEl.onerror=()=>{imgEl.style.display='none';};}
+  else{imgEl.style.display='none';}
+}
+
+async function onSpecies(p){
+  const name=$(`${p}_species`).value.trim(); if(!name) return;
+  setSprite($(`${p}_sprite`), name);
+  const info=await (await fetch('/api/species?name='+encodeURIComponent(name))).json();
+  if(info.error) return;
+  STATS.forEach(s=>$(`${p}_b_${s}`).value=info.baseStats[s]);
+  $(`${p}_t0`).value=info.types[0]||''; $(`${p}_t1`).value=info.types[1]||'';
+  if(!$(`${p}_ability`).value && info.abilities[0]) $(`${p}_ability`).value=info.abilities[0];
+  refreshStats(p); recalc();
+}
+
+function renderBox(){
+  const grid=$('boxgrid');
+  if(!TEAM.length){grid.innerHTML='<span style="color:var(--muted);font-size:11px">— empty —</span>';return;}
+  grid.innerHTML='';
+  TEAM.forEach((s,i)=>{
+    const t=document.createElement('div'); t.className='boxtile'; t.title=s.name;
+    const url=partyIcon(s.species);
+    t.innerHTML=url?`<img src="${url}" alt="${s.species}" onerror="this.style.visibility='hidden'">`:`<span class="bn">${s.species}</span>`;
+    t.onclick=()=>applySet('p1', TEAM[i]);
+    grid.appendChild(t);
+  });
+}
+
+function monSpec(p){
+  const base={},ivs={};
+  STATS.forEach(s=>{base[s]=+$(`${p}_b_${s}`).value||0;ivs[s]=+$(`${p}_i_${s}`).value||0;});
+  const types=[$(`${p}_t0`).value.trim(),$(`${p}_t1`).value.trim()].filter(Boolean);
+  return {species:$(`${p}_species`).value.trim(),level:+$(`${p}_level`).value||50,
+    base_stats:base,ivs:ivs,evs:{},types:types,nature:$(`${p}_nature`).value,
+    ability:$(`${p}_ability`).value.trim()||null,item:$(`${p}_item`).value.trim()||null,
+    status:$(`${p}_status`).value||null,hp_pct:+$(`${p}_hp`).value||100,
+    moves:[0,1,2,3].map(i=>$(`${p}_m${i}`).value.trim()).filter(Boolean),
+    crits:[0,1,2,3].map(i=>$(`${p}_c${i}`).checked)};
+}
+function sideSpec(p){return {reflect:$(`${p}_reflect`).checked?1:0,lightscreen:$(`${p}_lightscreen`).checked?1:0,
+  tailwind:$(`${p}_tailwind`).checked?1:0,
+  helping_hand:$(`${p}_helping_hand`).checked,charge:$(`${p}_charge`).checked,
+  flower_gift:$(`${p}_flower_gift`).checked,foresight:$(`${p}_foresight`).checked,
+  switching_out:$(`${p}_switching_out`).checked,cheerleader:$(`${p}_cheerleader`).checked,
+  hazards:Object.assign($(`${p}_sr`).checked?{stealthrock:1}:{}, (+$(`${p}_spikes`).value)?{spikes:+$(`${p}_spikes`).value}:{})};}
+
+function benchSpecs(){return [...document.querySelectorAll('.benchrow')].map(r=>{
+  const sp=r.querySelector('.b_sp').value.trim(); if(!sp) return null;
+  return {species:sp,level:+r.querySelector('.b_lv').value||50,
+    moves:r.querySelector('.b_mv').value.split(',').map(s=>s.trim()).filter(Boolean)};
+}).filter(Boolean);}
+
+function tierClass(t){return t==1?'t1':t==4?'t4':t==3?'t3':(t==5||t==7)?'tsw':'';}
+
+let timer=null;
+function recalc(){clearTimeout(timer);timer=setTimeout(doCalc,250);}
+async function doCalc(){
+  const aiSide=document.querySelector('#aiside button.on').dataset.v;
+  const scn={p1:monSpec('p1'),p2:monSpec('p2'),
+    p1_side:sideSpec('p1'),p2_side:sideSpec('p2'),
+    field:{weather:FIELD.weather,terrain:FIELD.terrain,trick_room:FIELD.trickroom,
+           magic_room:FIELD.magic_room,wonder_room:FIELD.wonder_room,gravity:FIELD.gravity,doubles:FIELD.fmt=='double'},
+    ai:aiSide=='none'?null:aiSide, bench:benchSpecs(), mode:$('mode').value};
+  if(!scn.p1.species||!scn.p2.species){return;}
+  let data;
+  try{data=await (await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(scn)})).json();}
+  catch(e){$('summary').innerHTML=`<span class="err">${e}</span>`;return;}
+  if(data.error){$('summary').innerHTML=`<span class="err">Error: ${data.error}</span>`;return;}
+  renderMoves('p1',data.p1_moves,data.p2); renderMoves('p2',data.p2_moves,data.p1);
+  renderSummary(data); renderPrediction(data.prediction);
+}
+function renderMoves(p,moves,defender){
+  const col=$('res_'+p);
+  col.innerHTML=`<div style="color:var(--muted);font-size:11px;margin-bottom:3px">${p.toUpperCase()} → ${defender.species}</div>`+
+    moves.map((m,i)=>{
+      $(`${p}_r${i}`).innerHTML = m ? `${m.minPct}-${m.maxPct}% · ${m.desc}${m.reworked?' <span class="rework">⚠reworked</span>':''}` : '';
+      return m?`<div class="mv"><span class="nm">${m.name}</span><span class="dm">${m.minPct}-${m.maxPct}% (${m.desc})</span></div>`:'';
+    }).join('') || '<span style="color:var(--muted)">no moves</span>';
+}
+function renderSummary(d){
+  // show the AI side's chosen / best damaging move summary if available
+  $('summary').innerHTML = `Lv ${d.p1.level} ${d.p1.species} (${d.p1.cur_hp}/${d.p1.max_hp}) vs `
+    +`Lv ${d.p2.level} ${d.p2.species} (${d.p2.cur_hp}/${d.p2.max_hp})`;
+}
+function renderPrediction(pred){
+  const box=$('prediction');
+  if(!pred){box.innerHTML='<span style="color:var(--muted)">No AI side selected.</span>';return;}
+  const a=pred.action;
+  let html=`<div class="action">${a?a.label:'—'}</div>`;
+  if(a)html+=`<span class="badge ${tierClass(a.tier)}">${a.tier_name}</span>`
+    +(a.notes.length?` <span class="notes">${a.notes.join(' · ')}</span>`:'');
+  html+='<ul class="ranked">'+pred.ranked.map(c=>
+    `<li class="${c.is_action?'act':''}"><span class="badge ${tierClass(c.tier)}">${c.tier_name}</span>`
+    +`<span class="lbl">${c.label}</span>`
+    +(c.notes.length?`<span class="notes">${c.notes.join(' · ')}</span>`:'')+'</li>').join('')+'</ul>';
+  box.innerHTML=html;
+}
+
+function addBenchRow(sp='',mv='',lv=50){
+  const div=document.createElement('div'); div.className='benchrow';
+  div.innerHTML=`<input class="b_sp" list="species" placeholder="species" value="${sp}">
+    <input class="b_mv" placeholder="move1, move2, …" value="${mv}">
+    <button class="mini rm">✕</button>`;
+  div.querySelector('.rm').onclick=()=>{div.remove();recalc();};
+  div.querySelectorAll('input').forEach(i=>i.addEventListener('input',recalc));
+  // hidden level kept as data attr via a tiny input
+  const lvI=document.createElement('input'); lvI.type='hidden'; lvI.className='b_lv'; lvI.value=lv;
+  div.appendChild(lvI);
+  $('bench').appendChild(div);
+}
+
+// ---- Showdown import/export ----
+let TEAM=[];
+const EVIV_MAP={hp:'hp',atk:'atk',def:'def',spa:'spa',spd:'spd',spe:'spe',
+  HP:'hp',Atk:'atk',Def:'def',SpA:'spa',SpD:'spd',Spe:'spe'};
+function parseStatList(str){
+  const o={}; str.split('/').forEach(part=>{
+    const m=part.trim().match(/^(\d+)\s+(HP|Atk|Def|SpA|SpD|Spe)$/i);
+    if(m){const k=EVIV_MAP[m[2]]||EVIV_MAP[m[2].toLowerCase()]; if(k)o[k]=+m[1];}
+  }); return o;
+}
+function parseShowdown(text){
+  const blocks=text.replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean);
+  const sets=[];
+  for(const blk of blocks){
+    const lines=blk.split('\n').map(l=>l.trim()).filter(Boolean);
+    if(!lines.length) continue;
+    const set={species:'',item:null,ability:null,level:50,nature:'Hardy',evs:{},ivs:{},moves:[],name:''};
+    let head=lines[0];
+    const atSplit=head.split(' @ ');
+    if(atSplit.length>1){set.item=atSplit[1].trim(); head=atSplit[0].trim();}
+    head=head.replace(/\s*\((M|F)\)\s*$/,'').trim();              // gender
+    const nick=head.match(/^(.*?)\s*\(([^)]+)\)\s*$/);
+    set.species = nick ? nick[2].trim() : head;
+    for(const ln of lines.slice(1)){
+      let m;
+      if(m=ln.match(/^Ability:\s*(.+)$/i)) set.ability=m[1].trim();
+      else if(m=ln.match(/^Level:\s*(\d+)/i)) set.level=+m[1];
+      else if(m=ln.match(/^EVs:\s*(.+)$/i)) set.evs=parseStatList(m[1]);
+      else if(m=ln.match(/^IVs:\s*(.+)$/i)) set.ivs=parseStatList(m[1]);
+      else if(m=ln.match(/^([A-Za-z]+)\s+Nature$/i)) { const n=m[1][0].toUpperCase()+m[1].slice(1).toLowerCase(); if(NATURE[n])set.nature=n; }
+      else if(m=ln.match(/^-\s*(.+)$/)) set.moves.push(m[1].replace(/\s*\[[^\]]+\]/,'').trim());
+    }
+    set.name = `${set.species}${set.item?' @ '+set.item:''}`;
+    sets.push(set);
+  }
+  return sets;
+}
+async function applySet(p,set){
+  if(!set) return;
+  $(`${p}_species`).value=set.species;
+  await onSpecies(p);                       // fills base stats/types + default ability
+  $(`${p}_level`).value=set.level||50;
+  if(set.ability) $(`${p}_ability`).value=set.ability;
+  $(`${p}_item`).value=set.item||'';
+  if(set.nature) $(`${p}_nature`).value=set.nature;
+  STATS.forEach(s=>{$(`${p}_i_${s}`).value=(set.ivs[s]!=null)?set.ivs[s]:31;});  // EVs unsupported in this hack
+  [0,1,2,3].forEach(i=>$(`${p}_m${i}`).value=set.moves[i]||'');
+  refreshStats(p); recalc();
+}
+function exportSet(p){
+  const s=monSpec(p); if(!s.species){return '';}
+  const ivs=Object.entries(s.ivs).filter(([k,v])=>v!=31).map(([k,v])=>`${v} ${SLAB[k]}`).join(' / ');
+  let out=`${s.species}${s.item?' @ '+s.item:''}\n`;
+  if(s.ability)out+=`Ability: ${s.ability}\n`;
+  out+=`Level: ${s.level}\n${s.nature} Nature\n`;
+  if(ivs)out+=`IVs: ${ivs}\n`;
+  s.moves.forEach(mv=>out+=`- ${mv}\n`);
+  return out;
+}
+
+async function init(){
+  $('panel_p1').innerHTML=panelHTML('p1'); $('panel_p2').innerHTML=panelHTML('p2');
+  META=await (await fetch('/api/meta')).json();
+  fillList('species',META.species);fillList('moves',META.moves);
+  fillList('abilities',META.abilities);fillList('items',META.items);
+  fillList('trainers',META.trainers.map(t=>t.name));
+  ['p1','p2'].forEach(p=>{
+    $(`${p}_species`).addEventListener('change',()=>onSpecies(p));
+    $('card_'+p);
+    $(`${p}_nature`).addEventListener('change',()=>{refreshStats(p);recalc();});
+    $(`${p}_hp`).addEventListener('input',()=>{refreshStats(p);recalc();});
+    $(`${p}_level`).addEventListener('input',()=>{refreshStats(p);recalc();});
+    STATS.forEach(s=>['b','i'].forEach(k=>$(`${p}_${k}_${s}`).addEventListener('input',()=>{refreshStats(p);recalc();})));
+    $('panel_'+p).addEventListener('input',recalc);
+  });
+  // field toggles
+  $('fmt').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    $('fmt').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');FIELD.fmt=b.dataset.v;recalc();});
+  $('weather').querySelectorAll('button').forEach(b=>b.onclick=()=>toggleGroup('weather',b,'w','weather'));
+  $('terrain').querySelectorAll('button').forEach(b=>b.onclick=()=>toggleGroup('terrain',b,'t','terrain'));
+  $('rooms').querySelectorAll('button').forEach(b=>b.onclick=function(){
+    this.classList.toggle('on');
+    const key=this.dataset.r=='trickroom'?'trickroom':this.dataset.r;
+    FIELD[key]=this.classList.contains('on');recalc();});
+  document.querySelectorAll('#fmt ~ * input, .sideflags input').forEach(i=>i.addEventListener('input',recalc));
+  document.querySelectorAll('.sideflags input').forEach(i=>i.addEventListener('change',recalc));
+  // ai side
+  $('aiside').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    $('aiside').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    setAiOutline();recalc();}); setAiOutline();
+  $('mode').addEventListener('change',recalc);
+  $('addBench').onclick=()=>addBenchRow();
+  $('trainer').addEventListener('change',loadTrainer);
+  $('active').addEventListener('change',applyTrainerActive);
+  // import/export
+  $('doImport').onclick=()=>{
+    TEAM=parseShowdown($('importbox').value);
+    renderBox();
+    $('importMsg').textContent = TEAM.length?`Imported ${TEAM.length}: ${TEAM.map(s=>s.species).join(', ')}`:'No sets found.';
+  };
+  $('exportP1').onclick=()=>{$('importbox').value=exportSet('p1');};
+}
+function toggleGroup(grp,btn,attr,key){
+  const on=btn.classList.contains('on');
+  $(grp).querySelectorAll('button').forEach(x=>x.classList.remove('on'));
+  if(!on){btn.classList.add('on');FIELD[key]=btn.dataset[attr];}else{FIELD[key]=null;}
+  recalc();
+}
+function setAiOutline(){
+  const v=document.querySelector('#aiside button.on').dataset.v;
+  $('card_p1').classList.toggle('ai',v=='p1'); $('card_p2').classList.toggle('ai',v=='p2');
+}
+let TRAINER=null;
+async function loadTrainer(){
+  const name=$('trainer').value.trim(); if(!name)return;
+  const tr=await (await fetch('/api/trainer?name='+encodeURIComponent(name))).json();
+  if(tr.error){return;} TRAINER=tr;
+  $('active').innerHTML=tr.pokemon.map((p,i)=>`<option value="${i}">${p.species} (Lv ${p.level||'?'})</option>`).join('');
+  applyTrainerActive();
+}
+function applyTrainerActive(){
+  if(!TRAINER)return;
+  const aiSide=document.querySelector('#aiside button.on').dataset.v;
+  const p = aiSide=='none'?'p2':aiSide;
+  const idx=+$('active').value||0; const mon=TRAINER.pokemon[idx];
+  $(`${p}_species`).value=mon.species;
+  $(`${p}_level`).value=mon.level||50;
+  $(`${p}_ability`).value=mon.ability||''; $(`${p}_item`).value=mon.item&&mon.item!='None'?mon.item:'';
+  if(mon.nature) $(`${p}_nature`).value=mon.nature;
+  [0,1,2,3].forEach(i=>$(`${p}_m${i}`).value=mon.moves[i]||'');
+  // fill bench with the rest
+  $('bench').innerHTML='';
+  TRAINER.pokemon.forEach((m,i)=>{ if(i!=idx) addBenchRow(m.species, m.moves.join(', '), m.level||50);});
+  onSpecies(p).then(()=>{STATS.forEach(()=>{}); ['hp'].forEach(()=>{}); refreshStats(p); recalc();});
+}
+init();
+</script>
+</body>
+</html>

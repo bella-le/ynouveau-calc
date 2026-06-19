@@ -1,0 +1,352 @@
+Ability Name,Detailed Description,Changes
+Reworked,,
+Adaptability,"At the end of each turn, raise one of this Pokemon's stats by 1 stage, until all stats have been raised by 1. The stat changes every turn, beginning with the lowest stat and raising in ascending order.",Reworked
+Aerilate,All Normal-type moves used by this Pokemon become Flying-type and deal 20% more damage.,Power Boost %: 30 → 20%
+Blaze,"Raises the power of this Pokemon's Fire-type moves by 20%. If their HP is below 33%, instead raise the power of their Fire-type moves by 50%.",New: Passive 20% boost to Fire moves.
+Color Change,"The first time this Pokemon is targeted by a damaging move, their type changes to a type that resists the incoming damage.
+
+If the user is mono-typed and already the expected type, this ability won't trigger.","Reworked
+View Chart"
+Contrary,"The first time this Pokemon uses a move that would lower one or more of their stats, they will instead raise those stats.",Reworked
+Cursed Body,"When this Pokemon is hit by a damaging move, that move becomes disabled for 4 turns.",Disable %: 30 → 100%
+Effect Spore,"When this Pokemon uses a damaging move, there is a 40% chance for the opposing Pokemon to become either paralyzed, poisoned, or asleep.
+
+There is a 15% chance of paralysis, 15% chance of poison, and 10% chance of sleep.
+
+Does not work on Grass-type Pokemon or if the opposing Pokemon is holding Safety Goggles.",Reworked
+Flame Body,"When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes burned.
+
+Halves the amount of steps required to hatch Eggs.",Burn %: 30 → 100%
+Flower Gift,"If there is harsh sunlight, raises the Attack and Special Defense of this Pokemon and its allies by 25%.",Atk & SpD Boost %: 50 → 25%
+Gale Wings,"If this Pokemon is at full HP, their Flying-type moves have their priority increased by 1.",New: Only active at full HP.
+Gluttony,"Berries that would normally be eaten at 33% HP or lower are now eaten at 50% HP or lower instead.
+
+Berry effects are doubled.",New: Berry effects are doubled.
+Grass Pelt,"When this Pokemon takes damage from Grass- or Water-type moves, the damage taken is reduced by 50% and their Defense is raised by 1 stage.",Reworked
+Hustle,"Raises this Pokemon's Attack and Speed by 50%, but reduces the accuracy of all non-status moves by 20%.
+
+Increases the chance of encountering higher level wild Pokemon.","New: Increases Speed by 50%.
+New: Accuracy drop affects Special moves."
+Hydration,"If there is rain, this Pokemon is prevented from being afflicted by non-volatile status conditions and Yawn.
+
+At the end of each turn, if there is rain, this Pokemon cures themselves of any non-volatile status conditions.",New: Prevents being afflicted by status conditions if it is raining.
+Ice Body,"At the end of each turn, if there is hail, restore 12.5% of this Pokemon's maximum HP.",Heal %: 6.25 → 12.5%
+Illuminate,"Light moves used by this Pokemon have their power raised by 20%.
+
+Increases the chance of encountering wild Pokemon.",Reworked
+Inner Focus,"Prevents this Pokemon from flinching, becoming confused, and being affected by Intimidate, Vex, and Fearsome.","New: Prevents Confusion, Intimidate, Vex, Fearsome."
+Iron Fist,Punching moves used by this Pokemon have their power raised by 30%.,Power Boost %: 20 → 30%
+Leaf Guard,"If there is harsh sunlight, this Pokemon is prevented from being afflicted by non-volatile status conditions and Yawn.
+
+At the end of each turn, if there is harsh sunlight, this Pokemon cures themselves of any non-volatile status conditions.",New: Cures non-volatile status conditions at the end of the turn if there is harsh sunlight.
+Limber,Prevents this Pokemon from being paralyzed or having their speed lowered.,New: Speed can't be lowered.
+Mega Launcher,"Aura, Ball, Bomb, and Pulse moves used by this Pokemon have their power raised by 30%.","Power Boost %: 50 → 30%
+Larger Move List"
+Mold Breaker,"When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",New: Now ignores additional abilities.
+Overgrow,"Raises the power of this Pokemon's Grass-type moves by 20%. If their HP is below 33%, instead raise the power of their Grass-type moves by 50%.",New: Passive 20% boost to Grass moves.
+Parental Bond,"When this Pokemon uses a damaging move, it strikes a second time for 25% damage. Does not affect status, multi-strike, self-KO, or spread moves in doubles.",Second Move Power %: 50 → 25%
+Pixilate,All Normal-type moves used by this Pokemon become Fairy-type and deal 20% more damage.,Power Boost %: 30 → 20%
+Poison Point,"When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes poisoned.",Poison %: 30 → 100%
+Protean,"The first time this Pokemon uses a move, their type changes to the chosen move's type.
+
+If the user is mono-typed and already the expected type, this ability won't trigger.",New: Only activates once per switch in.
+Rain Dish,"At the end of each turn, if there is rain, this Pokemon restores 12.5% of their maximum HP.",Heal %: 6.25 → 12.5%
+Rattled,"When this Pokemon is hit by super effective damage, or affected by Intimidate, Vex, or Fearsome, their Speed is raised by 2 stages.",Reworked
+Refrigerate,All Normal-type moves used by this Pokemon become Ice-type and deal 20% more damage.,Power Boost %: 30 → 20%
+Regenerator,"When this Pokemon switches out, they restore 20% of their maximum HP.",Heal %: 33 → 20%
+Sand Force,"If there is a sandstorm, the power of this Pokemon's Ground-, Rock-, and Steel-type moves are raised by 50%.
+
+Grants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",Power Boost %: 30 → 50%
+Sand Veil,"If there is a sandstorm, this Pokemon's Defense and Special Defense are raised by 25%.
+
+Grants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",Reworked
+Shed Skin,"When this Pokemon is afflicted by a non-volatile status condition, they will cure themselves of it after 2 turns.",Reworked
+Skill Link,"Multi-strike moves used by this Pokemon that hit 2 to 5 times will strike either 4 or 5 times.
+
+There is a 67% chance of the move striking 5 times, and a 33% chance of the move striking 4 times.",Hit Count: 5 → 4 or 5
+Slow Start,"For the first 3 turns that this Pokemon is in battle, their Attack and Speed are halved.",Turns to Remove: 5 → 3
+Snow Cloak,"If there is hail, this Pokemon's Defense and Special Defense are raised by 25%.
+
+Grants immunity to damage caused by hail, if this Pokemon would otherwise take damage.",Reworked
+Snow Warning,"When this Pokemon enters battle, they summon hail for 5 turns.
+
+Grants immunity to damage caused by hail, if this Pokemon would otherwise take damage.",New: Grants immunity to hail damage.
+Solar Power,"If there is harsh sunlight, this Pokemon's Special Attack is raised by 50%.",Removed: Lose HP at the end of every turn if in harsh sunlight.
+Static,"When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes paralyzed.","Paralyze %: 30 → 100%
+Removed: No longer has an out of combat effect."
+Strong Jaw,Biting moves used by this Pokemon have their power raised by 30%.,"Power Boost %: 50 → 30%
+Larger Move List"
+Swarm,"Raises the power of this Pokemon's Bug-type moves by 20%. If their HP is below 33%, instead raise the power of their Bug-type moves by 50%.",New: Passive 20% boost to Bug moves.
+Synchronize,"When this Pokemon is burned, fatigued, paralyzed, or poisoned by an opposing Pokemon, the attacking Pokemon is also afflicted by the same status condition.
+
+Has a 50% chance to cause Pokemon found in wild encounters to share the same nature as this Pokemon.",New: Now includes Fatigue.
+Torrent,"Raises the power of this Pokemon's Water-type moves by 20%. If their HP is below 33%, instead raise the power of their Water-type moves by 50%.",New: Passive 20% boost to Water moves.
+Tough Claws,Moves used by this Pokemon that make contact have their power raised by 20%.,Power Boost %: 30 → 20%
+,,
+Gen 7+,,
+Anger Shell,"When this Pokemon falls below 50% HP, their Attack, Special Attack, and Speed are raised by 1 stage and their Defense and Special Defense are lowered by 1 stage.",N/A
+Berserk,"When this Pokemon falls below 50% HP, their Special Attack is raised by 1 stage.",N/A
+Corrosion,"This Pokemon can poison Poison- and Steel-type Pokemon.
+
+When this Pokemon uses a Poison-type damaging move on an opposing Steel-type Pokemon, the damage dealt becomes super effective.",New: Poison damage deals supereffective damage to Steel-type Pokemon.
+Electric Surge,"When this Pokemon enters battle, they summon Electric Terrain for 5 turns.",N/A
+Galvanize,All Normal-type moves used by this Pokemon become Electric-type and deal 20% more damage.,N/A
+Grassy Surge,"When this Pokemon enters battle, they summon Grassy Terrain for 5 turns.",N/A
+Merciless,"When this Pokemon uses a damaging move against an opposing Pokemon that is poisoned, the attack becomes a critical hit.",N/A
+Misty Surge,"When this Pokemon enters battle, they summon Misty Terrain for 5 turns.",N/A
+Psychic Surge,"When this Pokemon enters battle, they summon Psychic Terrain for 5 turns.",N/A
+Sharpness,Slicing and Drilling moves used by this Pokemon have their power raised by 20%.,"Power Boost %: 50 → 20%
+Larger Move List"
+Slush Rush,"If there is hail, this Pokemon's Speed is doubled.
+
+Grants immunity to damage caused by a hail, if this Pokemon would otherwise take damage.",New: Grants immunity to hail damage.
+Stamina,"When this Pokemon takes damage, their Defense is raised by 1 stage.",N/A
+Surge Surfer,"If terrain is present, this Pokemon's speed is doubled.
+
+If this Pokemon is Flying-type or otherwise floating, the effects of terrains will still affect them.","New: Boost is applied on all terrains.
+New: Flying-type and floating Pokemon are affected by terrains."
+Water Bubble,"Raises the power of this Pokemon's Water-type moves by 30%.
+
+When this Pokemon takes damage from Fire-type moves, the damage taken is reduced by 50%.
+
+Prevents this Pokemon from being burned.",Power Boost %: 100 → 30%
+,,
+Renamed & Duplicate,,
+Amplifier,"Sound moves used by this Pokemon have their power raised by 30%.
+
+When this Pokemon takes damage from sound moves, the damage taken is reduced by 50%.","Renamed: Punk Rock
+Larger Move List"
+Cheerleader,Raises the power of this Pokemon and their allies' moves by 20%.,"Renamed: Power Spot
+Reworked"
+Evaporation,"All Water-type attacks target this Pokemon.
+
+Grants immunity to Water-type moves.
+
+When this Pokemon is hit by an Water-type move, their Special Attack is raised by 1 stage.",Duplicate: Storm Drain
+Force of Will,"When this Pokemon uses a damaging move, it strikes a second time for 25% damage. Does not affect status, multi-strike, self-KO, or spread moves in doubles.","Duplicate: Parental Bond
+Second Move Power %: 50 → 25%"
+Fur Coat,"When this Pokemon is hit by a damaging move with a secondary effect, they will be unaffected by the secondary effect.",Duplicate: Shield Dust
+Mastery,Raises this Pokemon's STAB modifier to 1.8x instead of 1.5x.,"Renamed: Adaptability
+STAB Bonus: 2x → 1.8x"
+Mystic Shroud,"If this Pokemon is at full HP, they take 50% less damage.",Duplicate: Multiscale
+Triangulation,"Raises this Pokemon's accuracy by 30%.
+
+Increases the chance of wild Pokemon holding an item.",Duplicate: Compound Eyes
+Vigilance,Grants immunity to moves with increased priority that target this Pokemon or its allies.,Renamed: Dazzling/Queenly Majesty
+,,
+Custom,,
+Backlash,"When this Pokemon is hit by a damaging move, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",New
+Channel,"If this Pokemon is afflicted by a non-volatile status condition, their Special Attack is raised by 50%.
+
+This Pokemon does not lose Special Attack due to being fatigued.",New
+Enervate,"When this Pokemon is hit by a damaging move that does not make contact, the attacking Pokemon becomes fatigued.",New
+Essence Drain,"At the end of each turn, this Pokemon heals for 4% of their maximum HP.
+
+At the end of each turn, opposing Pokemon lose 4% of their maximum HP.",New
+Fearsome,"When this Pokemon enters the battle, they lower the Speed of all opposing Pokemon by 1 stage.",New
+Kingfisher,"When attacking a Water-type Pokemon, this Pokemon's Attack and Special Attack are raised by 50%.",New
+Lockdown,"When this Pokemon uses a move that makes contact, there is a 30% chance that the opposing Pokemon becomes trapped.",New
+Magma Splash,"When this Pokemon is hit by a damaging move, the attacking Pokemon takes damage equal to 6.25% of their maximum HP and has a 30% chance of becoming burned.",New
+Spirit Siphon,"When this Pokemon uses a damaging move, there is a 30% chance for the opposing Pokemon's Special Attack to be lowered by 1 stage.",New
+Steel Toe,Kicking moves used by this Pokemon have their power raised by 20%.,New
+Tectonic,"Raises the power of this Pokemon's Ground-type moves by 20%.
+
+When this Pokemon takes damage from Ground-type moves, the damage taken is reduced by 50%.",New
+Twilight Surge,"When this Pokemon enters battle, they summon Twilight Terrain for 5 turns.",New
+Venom Ejection,"When this Pokemon uses a damaging move, there is a 30% chance that the opposing Pokemon becomes poisoned.",New
+Vex,"When this Pokemon enters the battle, they lower the Special Attack of all opposing Pokemon by 1 stage.",New
+Wyvernize,All Normal-type moves used by this Pokemon become Dragon-type and deal 20% more damage.,New
+,,
+Unchanged,,
+Aftermath,"If this Pokemon faints due to damage from a contact move, the attacking Pokemon takes 25% of their maximum HP in damage.",N/A
+Air Lock,Negates the effects of weather.,N/A
+Analytic,"If this Pokemon moves last, the power of their moves is raised by 30%.",N/A
+Arena Trap,"Prevents opposing Pokemon from switching out.
+
+Increases the chance of encountering wild Pokemon.",N/A
+Bad Dreams,"At the end of each turn, opposing Pokemon that are sleeping lose 12.5% of their maximum HP.",N/A
+Battle Armor,Prevents this Pokemon from being critically hit.,N/A
+Cheek Pouch,"After this Pokemon consumes a berry, they restore 33% of their maximum HP.",N/A
+Chlorophyll,"If there is harsh sunlight, this Pokemon's Speed is doubled.",N/A
+Clear Body,Prevents this Pokemon's stats from being lowered by opposing Pokemon.,N/A
+Cloud Nine,Negates the effects of weather.,N/A
+Competitive,Raises this Pokemon's Special Attack by 2 stages whenever one or more of their stats is lowered by the opposing Pokemon.,N/A
+Compound Eyes,"Raises this Pokemon's accuracy by 30%.
+
+Increases the chance of wild Pokemon holding an item.",N/A
+Dark Aura,Raises the power of all Dark-type moves in battle by 33%.,N/A
+Defiant,Raises this Pokemon's Attack by 2 stages whenever one or more of their stats is lowered by the opposing Pokemon.,N/A
+Download,"When this Pokemon enters battle, they raise either their Attack or Special Attack by 1 stage based on the opposing Pokemon's lowest defensive stat.",N/A
+Drizzle,"When this Pokemon enters battle, they summon rain for 5 turns.",N/A
+Drought,"When this Pokemon enters battle, they summon harsh sunlight for 5 turns.",N/A
+Dry Skin,"Grants immunity to Water-type moves.
+
+When this Pokemon is hit by a Water-type move, they restore 25% of their maximum HP. At the end of each turn, if there is rain, this Pokemon restores 12.5% of their maximum HP.
+
+When this Pokemon is hit by a Fire type attack, the attack deals 25% more damage. At the end of each turn, if there is harsh sunlight, this Pokemon loses 12.5% of their maximum HP.",N/A
+Early Bird,"Reduces the amount of time this Pokemon spends asleep by 50%, rounding down.",N/A
+Fairy Aura,Raises the power of all Fairy-type moves in battle by 33%.,N/A
+Filter,"When this Pokemon is hit by a super effective move, the damage taken is reduced by 25%.",N/A
+Flash Fire,"Grants immunity to Fire-type moves.
+
+When this Pokemon is hit by a Fire-type move, the power of their Fire-type moves is increased by 50%.",N/A
+Flower Veil,"Prevents friendly Grass-type Pokemon's stats from being lowered by opposing Pokemon.
+
+Prevents friendly Grass-type Pokemon from being afflicted by non-volatile status conditions and Yawn.",N/A
+Gooey,"When this Pokemon is hit by a move that makes contact, the Speed of the attacking Pokemon is decreased by 1 stage.",N/A
+Guts,"If this Pokemon is afflicted by a non-volatile status condition, their Attack is raised by 50%.
+
+This Pokemon does not lose Attack due to being burned.",N/A
+Harvest,"At the end of each turn, if this Pokemon has consumed a berry, there is a 50% chance (100% in harsh sunlight) of that berry being restored.",N/A
+Heatproof,"When this Pokemon takes damage from Fire-type moves or burn, the damage taken is reduced by 50%.",N/A
+Illusion,This Pokemon appears as the last Pokemon in the party to the opponent.,N/A
+Imposter,This Pokemon transforms into the opponent when it switches in.,N/A
+Infiltrator,"This Pokemon bypasses the opposing Pokemon's Light Screen, Reflect, Mist, Safeguard, and Substitute effects.",N/A
+Insomnia,Prevents this Pokemon from falling asleep.,N/A
+Intimidate,"When this Pokemon enters the battle, they lower the Attack of all opposing Pokemon by 1 stage.
+
+Decreases the chance of encountering wild Pokemon.",N/A
+Iron Barbs,"When this Pokemon is hit by a move that makes contact, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",N/A
+Levitate,Grants immunity to Ground-type moves.,N/A
+Lightning Rod,"All Electric-type attacks target this Pokemon.
+
+Grants immunity to Electric-type moves.
+
+When this Pokemon is hit by an Electric-type move, their Special Attack is raised by 1 stage.",N/A
+Magic Bounce,"When this Pokemon is targeted by a status move, it may bounce it back to the attacking Pokemon.",N/A
+Magic Guard,Prevents this Pokemon from taking indirect damage.,N/A
+Magician,"When this Pokemon hits an opposing Pokemon with a damaging move, and if this Pokemon is not holding an item, they steal the held item of the target.",N/A
+Marvel Scale,"If this Pokemon is afflicted by a non-volatile status condition, their Defense is raised by 50%.",N/A
+Motor Drive,"Grants immunity to Electric-type moves.
+
+When this Pokemon is hit by an Electric-type move, their Speed is raised by 1 stage.",N/A
+Moxie,"When this Pokemon causes another Pokemon to faint with a damaging move, their Attack is raised by 1 stage.",N/A
+Multiscale,"If this Pokemon is at full HP, they take 50% less damage.",N/A
+Multitype,"Unique to Arceus.
+
+This Pokemon's type changes depending on their held plate. Prevents item loss.",N/A
+Natural Cure,"When this Pokemon switches out, they are cured of any status conditions they may have.",N/A
+No Guard,All moves used by or against this Pokemon cannot miss.,N/A
+Poison Heal,"At the end of each turn, if this Pokemon is poisoned, they restore 12.5% of their maximum HP instead of taking damage.",N/A
+Poison Touch,"When this Pokemon uses a move that makes contact, there is a 30% chance that the opposing Pokemon becomes poisoned.",N/A
+Prankster,Status moves used by this Pokemon have their priority increased by 1.,N/A
+Quick Feet,"If this Pokemon is afflicted by a non-volatile status condition, their Speed is raised by 50%.
+
+This Pokemon does not lose Speed due to being paralyzed.",N/A
+Reckless,Moves used by this Pokemon that have recoil or crash damage have their power raised by 20%.,N/A
+Rock Head,"When this Pokemon uses a move that has recoil, they take no recoil damage.",N/A
+Rough Skin,"When this Pokemon is hit by a move that makes contact, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",N/A
+Sand Rush,"If there is a sandstorm, this Pokemon's Speed is doubled.
+
+Grants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",N/A
+Sand Stream,"When this Pokemon enters battle, they summon a sandstorm for 5 turns.",N/A
+Sap Sipper,"Grants immunity to Grass-type moves.
+
+When this Pokemon is hit by a Grass-type move, their Attack is raised by 1 stage.",N/A
+Scrappy,This Pokemon can hit Ghost-types with damage dealing Normal- and Fighting-type moves.,N/A
+Serene Grace,Moves used by this Pokemon have their secondary effect chance doubled.,N/A
+Shadow Tag,Prevents opposing Pokemon from switching out.,N/A
+Sheer Force,"Moves used by this Pokemon with secondary effects have their power raised by 30%, but the secondary effects are removed.",N/A
+Shell Armor,Prevents this Pokemon from being critically hit.,N/A
+Shield Dust,"When this Pokemon is hit by a damaging move with a secondary effect, they will be unaffected by the secondary effect.",N/A
+Solid Rock,"When this Pokemon is hit by a super effective move, the damage taken is reduced by 25%.",N/A
+Speed Boost,"At the end of each turn, this Pokemon's Speed is raised by 1 stage.",N/A
+Stance Change,"Unique to Aegislash.
+
+If this Pokemon uses a damaging move, they change to Blade Forme.
+
+If this Pokemon uses King's Shield, they change to Shield Forme.",N/A
+Stench,"Moves used by this Pokemon that do not have a chance to flinch gain a 10% chance to flinch in addition to their normal effects.
+
+Decreases the chance of encountering wild Pokemon.",N/A
+Storm Drain,"All Water-type attacks target this Pokemon.
+
+Grants immunity to Water-type moves.
+
+When this Pokemon is hit by an Water-type move, their Special Attack is raised by 1 stage.",N/A
+Sturdy,"If this Pokemon has full HP and is hit by a move that would cause them to faint, they will instead survive with 1 HP.",N/A
+Super Luck,Moves used by this Pokemon have their critical hit ratio raised by 1 stage.,N/A
+Sweet Veil,Prevents this Pokemon and it's allies from falling asleep.,N/A
+Swift Swim,"If there is rain, this Pokemon's Speed is doubled.",N/A
+Technician,Moves used by this Pokemon with a base power of 60 or less have their power raised by 50%.,N/A
+Telepathy,"When an ally uses a move that would damage this Pokemon, they instead take no damage.",N/A
+Teravolt,"When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",N/A
+Thick Fat,"When this Pokemon takes damage from Fire- or Ice-type moves, the damage taken is reduced by 50%.",N/A
+Tinted Lens,"When this Pokemon uses a damaging move that is not very effective, its damage is doubled.",N/A
+Trace,"When this Pokemon enters battle, they copy a random opposing Pokemon's ability, replacing Trace.",N/A
+Truant,"Every second turn, this Pokemon becomes unable to use a move.",N/A
+Turboblaze,"When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",N/A
+Unaware,"When this Pokemon uses a damaging move or is hit by a damaging move, the other Pokemon's stat stages are ignored during damage and accuracy calculation.",N/A
+Unburden,"If this Pokemon has used or lost their held item, their Speed is doubled.",N/A
+Unnerve,Prevents opposing Pokemon from consuming any held Berries.,N/A
+Vital Spirit,"Prevents this Pokemon from falling asleep.
+
+Increases the chance of encountering higher level wild Pokemon.",N/A
+Volt Absorb,"Grants immunity to Electric-type moves.
+
+When this Pokemon is hit by a Electric-type move, they restore 25% of their maximum HP.",N/A
+Water Absorb,"Grants immunity to Water-type moves.
+
+When this Pokemon is hit by a Water-type move, they restore 25% of their maximum HP.",N/A
+White Smoke,"Prevents this Pokemon's stats from being lowered by opposing Pokemon.
+
+Decreases the chance of encountering wild Pokemon.",N/A
+Wonder Guard,Prevents this Pokemon from being damaged by moves that are not super effective.,N/A
+,,
+Unused,,
+Anger Point,"If this Pokemon is critically hit, their Attack is raised to the maximum (+6 stages).",N/A
+Anticipation,Alerts this Pokemon of certain dangerous moves.,N/A
+Aroma Veil,"Protects allies from Taunt, Torment, Encore, Disable, Cursed Body, Heal Block, and infatuation.",N/A
+Aura Break,Reverses the effects of Dark Aura and Fairy Aura.,N/A
+Big Pecks,Prevents this Pokemon's Defense from being lowered by opposing Pokemon.,N/A
+Bulletproof,This Pokemon is unaffected by Ball and Bomb moves.,N/A
+Cute Charm,Can infatuate Pokemon of the opposite gender when struck.\n\nIncreases the chance of encountering opposite-gendered wild Pokemon.,N/A
+Damp,Prevents the use of the moves Self-Destruct and Explosion.,N/A
+Defeatist,"If this Pokemon falls below 50% HP, their Attack and Special Attack are halved.",N/A
+Flare Boost,"If this Pokemon is burned, their Special Attack is raised by 50%.",N/A
+Forecast,Changes type according to weather.,N/A
+Forewarn,Informs the player which of the opponent's moves has the highest base power.,N/A
+Friend Guard,Reduces damage done from opposing Pokemon to other allies by 25%.,N/A
+Frisk,Reveals the opposing Pokemon's item.,N/A
+Healer,"At the end of each turn, this Pokemon has a 30% chance of healing an ally's status condition.",N/A
+Heavy Metal,This Pokemon's weight is doubled.,N/A
+Honey Gather,Adds a chance of finding Honey after each battle.,N/A
+Huge Power,Doubles this Pokemon's Attack.,N/A
+Hyper Cutter,Prevents this Pokemon's Attack from being lowered by opposing Pokemon.,N/A
+Immunity,Prevents this Pokemon from being poisoned.,N/A
+Justified,"When this Pokemon is hit by a damaging Dark-type move, their Attack is raised by 1 stage.",N/A
+Keen Eye,Prevents this Pokemon's accuracy from being lowered by opposing Pokemon.\n\nThis Pokemon ignores opposing Pokemon's evasion stages.\n\nDecreases the chance of encountering wild Pokemon.,N/A
+Klutz,Prevents the effects of held items on this Pokemon from applying.,N/A
+Light Metal,This Pokemon's weight is halved.,N/A
+Liquid Ooze,"When this Pokemon is hit by a draining move, the attacker takes damage instead of healing.",N/A
+Magma Armor,Cannot be frozen.\n\nHalves the amount of steps required to hatch Eggs.,N/A
+Magnet Pull,Prevents opposing Steel-type Pokemon from switching.\n\nIncreases the chance of encountering Steel-type wild Pokemon.,N/A
+Minus,"If allied with a Pokemon with Plus or Minus, its Special Attack increases by 50%.",N/A
+Moody,"At the end of each turn, this Pokemon randomly raises one stat by 2 stages and lowers another by 1 stage.",N/A
+Mummy,"When this Pokemon is hit by a contact move, the attacking Pokemon's ability is changed to Mummy.",N/A
+Normalize,All moves used by this Pokemon become Normal-type.,N/A
+Oblivious,"Grants immunity to infatuation, Captivate, and Taunt.",N/A
+Overcoat,"Grants immunity to powder and spore moves, as well as a damage caused by hail and sandstorm.",N/A
+Own Tempo,Prevents this Pokemon from being confused.,N/A
+Pickpocket,"When this Pokemon hits an opposing Pokemon with a contact move, and if this Pokemon is not holding an item, they steal the held item of the target.",N/A
+Pickup,"At the end of each turn, if this Pokemon is not holding an item, they pick up the last item consumed by another Pokemon.\n\nAdds a chance of finding an item after each battle.",N/A
+Plus,"If allied with a Pokemon with Plus or Minus, its Special Attack increases by 50%.",N/A
+Pressure,"When an opposing Pokemon uses a move that targets this Pokemon, that move loses 1 extra PP.\n\nIncreases the chance of encountering higher level wild Pokemon.",N/A
+Pure Power,Doubles this Pokemon's Attack.,N/A
+Rivalry,"When this Pokemon uses a move, if the target has the same gender, the move's power is raised by 25%.\n\nWhen this Pokemon uses a move, if the target has the opposite gender, the move's power is lowered by 25%.\n\nHas no effect when interacting with a Genderless Pokemon.",N/A
+Run Away,Increases the chance of successfully escaping battle with a wild Pokemon.,N/A
+Simple,"If this Pokemon's stat stages are changed, the number of stages changed is doubled.",N/A
+Sniper,"When this Pokemon critically hits a target, the damage is increased from 1.5x to 2.25x.",N/A
+Soundproof,This Pokemon is unaffected by Sound moves.,N/A
+Stall,This Pokemon always moves last in its priority bracket.,N/A
+Steadfast,"When this Pokemon is flinched, their Speed is raised by 1 stage.",N/A
+Sticky Hold,This Pokemon's item cannot be removed.\n\nIncreases the chance of encountering wild Pokemon while fishing.,N/A
+Suction Cups,This Pokemon cannot be forced to switch out.\n\nIncreases chance of encountering wild Pokemon while fishing.,N/A
+Symbiosis,This Pokemon immediately passes its item to an ally after their item is consumed.,N/A
+Tangled Feet,"If this Pokemon is confused, this Pokemon's Evasion is doubled.",N/A
+Toxic Boost,"If this Pokemon is poisoned, the power of their physical moves is raised by 50%.",N/A
+Victory Star,Raises the accuracy of this Pokemon and their allies by 10%.,N/A
+Water Veil,Prevents this Pokemon from being burned.,N/A
+Weak Armor,"When this Pokemon is hit by a physical move, their Speed is raised by 1 stage and their Defense by lowered 1 stage.",N/A
+Wonder Skin,Status moves used against this Pokemon have their accuracy lowered by 50%.,N/A
+Zen Mode,"Unique to Darmanitan.\n\nAt the end of each turn, if this Pokemon is below 50% HP, it transforms into Zen Mode.",N/A

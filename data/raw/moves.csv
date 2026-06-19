@@ -1,0 +1,457 @@
+Name,Type,Category,PP,Pow,Acc,"New
+PP","New
+Pow","New
+Acc",Misc Changes & New Effects,Replaces
+Gen 7+ Moves,,,,,,,,,,
+First Impression,Bug,Physical,10,90,100,10,90,100,,Mind Reader
+Pounce,Bug,Physical,20,50,100,20,50,100,,Sweet Scent
+Silk Trap,Bug,Status,10,-,-,2,-,-,,Electrify
+Obstruct,Dark,Status,10,-,-,2,-,-,Def Stages: -2 → -1,Conversion
+Breaking Swipe,Dragon,Physical,15,60,100,15,60,100,,Scratch
+Zing Zap,Electric,Physical,10,80,100,10,80,100,,Double Team
+Spirit Break,Fairy,Physical,15,75,100,15,75,100,,Sonic Boom
+Body Press,Fighting,Physical,10,80,100,10,80,100,,Flash
+Bitter Blade,Fire,Physical,10,90,100,10,90,100,,Clamp
+Burning Bulwark,Fire,Status,10,-,-,2,-,-,,Conversion 2
+Fire Lash,Fire,Physical,15,80,100,15,80,100,Def Drop: 100 → 10%,Withdraw
+Dual Wingbeat,Flying,Physical,10,40,90,10,40,100,,Wing Attack
+Solar Blade,Grass,Physical,10,125,100,10,125,100,,Minimize
+Strength Sap,Grass,Status,10,-,100,4,-,100,,Odor Sleuth
+Trailblaze,Grass,Physical,20,50,100,20,50,100,,Stomp
+Trop Kick,Grass,Physical,15,70,100,15,70,100,,Karate Chop
+Headlong Rush,Ground,Physical,5,120,100,5,120,100,"Atk Stages: 0 → -1
+SpD Stages: -1 → 0",Horn Attack
+Scorching Sands,Ground,Special,15,70,100,15,70,100,,Psywave
+Ice Hammer,Ice,Physical,10,100,90,5,110,100,,Powder Snow
+Baneful Bunker,Poison,Status,10,-,-,2,-,-,New: Now only protects against Physical and Special moves.,Magnetic Flux
+Esper Wing,Psychic,Special,10,80,100,10,80,100,Speed Raise: 100 → 20%,Bind
+Psychic Fangs,Psychic,Physical,10,85,100,10,85,100,,Smokescreen
+Psychic Terrain,Psychic,Status,10,-,-,3,-,-,,Mud Sport
+Accelerock,Rock,Physical,20,40,100,20,40,100,,Rock Throw
+Smart Strike,Steel,Physical,10,70,-,10,75,-,,Crush Claw
+Steel Beam,Steel,Special,5,140,95,5,140,100,,Double Slap
+Aqua Cutter,Water,Physical,20,70,100,10,80,100,,Dragon Rage
+Aqua Step,Water,Physical,10,80,100,20,50,100,,Lick
+Chilling Water,Water,Special,20,50,100,20,65,100,,Water Gun
+Flip Turn,Water,Physical,20,60,100,3,60,100,,Kinesis
+Life Dew,Water,Status,10,-,-,4,-,-,,Grudge
+Wave Crash,Water,Physical,10,120,100,5,120,100,,Pound
+,,,,,,,,,,
+Custom Moves,,,,,,,,,,
+Scorching Swarm,Bug,Special,0,0,0,5,110,90,Burn: 20%,Fury Attack
+Doom,Dark,Special,0,0,0,5,110,100,No additional effect,Hold Hands
+Gloom,Dark,Special,0,0,0,15,70,100,Speed Drop: 30%,Celebrate
+Twilight Terrain,Dark,Status,0,0,0,3,-,-,Creates Twilight Terrain,Water Sport
+Vicious Beating,Dark,Physical,0,0,0,5,120,100,"Def Stages: -1
+SpD Stages: -1",Hold Back
+Weary Gaze,Dark,Special,0,0,0,30,45,100,Fatigue: 20%,Happy Hour
+Bolt Kick,Electric,Physical,0,0,0,5,100,100,Flinch: 10%,Simple Beam
+Tussle,Fairy,Physical,0,0,0,20,50,100,Paralyze: 10%,Vise Grip
+Vacuum Burst,Fighting,Special,0,0,0,20,60,100,SpA Raise: 10%,Memento
+Haunt,Ghost,Special,0,0,0,5,120,100,"SpA Stages: -1
+SpD Stages: -1",Flower Shield
+Soul Cleave,Ghost,Physical,0,0,0,10,95,100,Fatigue: 10%,Fairy Lock
+Chroma Crash,Normal,Physical,0,0,0,15,75,100,"Changes type based on held plate. Only works with Eevee, not Eeveelutions.",Present
+Exhaust,Psychic,Status,0,0,0,3,-,90,"Inflicts Fatigue.
+
+Can't miss if used by a Psychic-type.",Sand Attack
+Fate's Flourish,Psychic,Physical,0,0,0,5,120,90,Crit Stages: 1,Rolling Kick
+Psysmack,Psychic,Physical,0,0,0,20,60,100,Fatigue: 30%,Camouflage
+Meteor,Rock,Special,0,0,0,5,110,90,"Burn: 30%
+Targets: All Adjacent",Topsy-Turvy
+Pebble Spray,Rock,Special,0,0,0,30,40,-,Targets: All Adjacent Foes,Rototiller
+Disassemble,Steel,Special,0,0,0,5,95,100,Supereffective against Steel-types,Role Play
+,,,,,,,,,,
+Offensive Moves,,,,,,,,,,
+Infestation,Bug,Special,20,20,100,3,20,100,,
+Fell Stinger,Bug,Physical,25,30,100,15,60,100,,
+Fury Cutter,Bug,Physical,20,40,95,20,40,100,,
+Leech Life,Bug,Physical,15,20,100,10,80,100,,
+Megahorn,Bug,Physical,10,120,85,10,120,90,,
+Pin Missile,Bug,Physical,20,25,95,10,25,100,,
+Silver Wind,Bug,Special,5,60,100,20,60,100,"Removed: Omniboost
+Def & SpD Drop: 0 → 10%",
+Twineedle,Bug,Physical,20,25,100,15,35,100,,
+U-turn,Bug,Physical,20,70,100,3,75,100,,
+X-Scissor,Bug,Physical,15,80,100,10,85,100,Crit Stages: 0 → 1,
+Dark Pulse,Dark,Special,15,80,100,10,85,100,,
+Night Daze,Dark,Special,10,85,95,10,90,100,"Removed: Acc Drop
+Fatigue: 0 → 30%",
+Night Slash,Dark,Physical,15,70,100,10,80,100,,
+Snarl,Dark,Special,15,55,95,15,60,100,,
+Sucker Punch,Dark,Physical,5,80,100,5,70,100,,
+Draco Meteor,Dragon,Special,5,130,90,5,130,100,,
+Dragon Claw,Dragon,Physical,15,80,100,15,90,100,,
+Dragon Pulse,Dragon,Special,10,85,100,10,85,100,Burn: 0 → 10%,
+Dragon Rush,Dragon,Physical,10,100,75,10,110,90,,
+Dragon Tail,Dragon,Physical,10,60,90,3,60,100,,
+Dual Chop,Dragon,Physical,15,40,90,15,40,100,,
+Roar of Time,Dragon,Special,5,150,90,5,160,100,,
+Spacial Rend,Dragon,Special,5,100,95,5,100,100,,
+Charge Beam,Electric,Special,10,50,90,2,50,100,SpA Raise: 70 → 100%,
+Electroweb,Electric,Special,15,55,95,15,55,100,,
+Nuzzle,Electric,Special,20,20,100,3,20,100,,
+Parabolic Charge,Electric,Special,20,50,100,10,75,100,,
+Thunder,Electric,Special,10,110,70,5,110,85,,
+Thunder Fang,Electric,Physical,15,65,95,15,75,100,,
+Volt Switch,Electric,Special,20,70,100,3,75,100,,
+Wild Charge,Electric,Physical,15,90,100,10,100,100,Paralyze: 0 → 10%,
+Zap Cannon,Electric,Special,5,120,50,5,85,75,,
+Disarming Voice,Fairy,Special,15,40,-,15,60,-,,
+Draining Kiss,Fairy,Special,10,50,100,10,75,100,Heal: 75 → 50%,
+Light of Ruin,Fairy,Special,5,140,90,5,130,100,"Recoil: 50 → 0%
+SpA Stages: 0 → -2",
+Play Rough,Fairy,Physical,10,90,90,10,90,100,,
+Arm Thrust,Fighting,Physical,20,15,100,10,22,100,,
+Brick Break,Fighting,Physical,15,75,100,15,80,100,,
+Circle Throw,Fighting,Physical,10,60,90,3,60,100,,
+Cross Chop,Fighting,Physical,5,100,80,5,100,90,,
+Flying Press,Fighting,Physical,10,80,95,10,90,100,,
+Focus Blast,Fighting,Special,5,120,70,5,120,85,,
+Hammer Arm,Fighting,Physical,10,100,90,5,110,100,,
+Power-Up Punch,Fighting,Physical,20,40,100,2,50,100,,
+Rock Smash,Fighting,Physical,15,40,100,8,65,100,Def Drop: 50 → 100%,
+Sky Uppercut,Fighting,Physical,15,85,90,15,85,100,,
+Submission,Fighting,Physical,20,80,80,10,100,100,,
+Triple Kick,Fighting,Physical,10,10,90,10,50,95,Dmg Per Hit: 50 → 40 → 30,
+Vital Throw,Fighting,Physical,10,70,-,10,70,-,Priority: -1 → 0,
+Blast Burn,Fire,Special,5,150,90,5,160,100,,
+Blaze Kick,Fire,Physical,10,85,90,10,85,100,,
+Fire Blast,Fire,Special,5,110,85,5,110,90,,
+Fire Fang,Fire,Physical,15,65,95,15,75,100,,
+Fire Spin,Fire,Special,15,35,85,3,20,100,,
+Heat Wave,Fire,Special,10,95,90,10,95,100,,
+Inferno,Fire,Special,5,100,50,5,90,75,,
+Magma Storm,Fire,Special,5,100,75,3,60,100,,
+Mystical Fire,Fire,Special,10,65,100,10,75,100,,
+Overheat,Fire,Special,5,130,90,5,130,100,,
+Sacred Fire,Fire,Physical,5,100,95,5,100,100,,
+V-create,Fire,Physical,5,180,95,5,180,100,,
+Aeroblast,Flying,Special,5,100,95,5,100,100,,
+Air Cutter,Flying,Special,25,60,95,25,65,100,,
+Air Slash,Flying,Special,15,75,95,10,85,100,,
+Bounce,Flying,Physical,5,85,85,5,90,100,,
+Chatter,Flying,Special,20,65,100,3,65,100,,
+Drill Peck,Flying,Physical,20,80,100,15,90,100,,
+Fly,Flying,Physical,15,90,95,15,90,100,,
+Hurricane,Flying,Special,10,110,70,5,110,85,,
+Peck,Flying,Physical,35,35,100,35,45,100,,
+Sky Attack,Flying,Physical,5,140,90,5,140,100,,
+Sky Drop,Flying,Physical,10,60,100,10,75,100,,
+Astonish,Ghost,Physical,15,30,100,20,50,100,,
+Ominous Wind,Ghost,Special,5,60,100,20,60,100,"Removed: Omniboost
+Def & SpD Drop: 0 → 10%",
+Shadow Ball,Ghost,Special,15,80,100,15,85,100,,
+Shadow Claw,Ghost,Physical,15,70,100,10,80,100,,
+Shadow Punch,Ghost,Physical,20,60,-,15,80,-,,
+Absorb,Grass,Special,25,20,100,25,40,100,,
+Bullet Seed,Grass,Physical,30,25,100,10,25,100,,
+Frenzy Plant,Grass,Special,5,150,90,5,170,100,,
+Giga Drain,Grass,Special,10,75,100,10,80,100,,
+Horn Leech,Grass,Physical,10,75,100,10,80,100,,
+Leaf Storm,Grass,Special,5,130,90,5,130,100,,
+Leaf Tornado,Grass,Special,10,65,90,10,70,100,"Removed: Acc Drop
+Fatigue: 0 → 30%",
+Mega Drain,Grass,Special,15,40,100,15,60,100,,
+Needle Arm,Grass,Physical,15,60,100,15,80,100,,
+Petal Blizzard,Grass,Physical,15,90,100,15,90,100,Category: Physical → Special,
+Power Whip,Grass,Physical,10,120,85,10,120,90,,
+Razor Leaf,Grass,Physical,25,55,95,25,60,100,,
+Seed Flare,Grass,Special,5,120,85,5,120,90,SpD Stages: -2 → -1,
+Bone Club,Ground,Physical,20,65,85,15,65,100,Flinch: 10 → 20%,
+Bone Rush,Ground,Physical,10,25,90,10,25,100,,
+Bonemerang,Ground,Physical,10,50,90,10,55,100,,
+Dig,Ground,Physical,10,80,100,10,90,100,Confuse: 0 → 20%,
+Drill Run,Ground,Physical,10,80,95,10,80,100,,
+Fissure,Ground,Physical,5,1,30,5,160,100,New: Recharge,
+Land's Wrath,Ground,Physical,10,90,100,10,85,100,Targets: All Adjacent Foes → Adjacent Any,
+Mud Bomb,Ground,Special,10,65,85,10,80,100,"Removed: Acc Drop
+Speed Drop: 0 → 20%",
+Mud Shot,Ground,Special,15,55,95,15,60,100,,
+Mud-Slap,Ground,Special,10,20,100,30,40,100,"Removed: Acc Drop
+SpD Drop: 0 → 10%",
+Sand Tomb,Ground,Physical,15,35,85,3,20,100,,
+Blizzard,Ice,Special,5,110,70,5,110,85,"Freeze Replacement
+Speed Drop: 10%",
+Freeze-Dry,Ice,Special,20,70,100,20,75,100,Removed: Freeze,
+Freeze Shock,Ice,Physical,5,140,90,5,150,100,,
+Frost Breath,Ice,Special,10,60,90,10,60,100,,
+Glaciate,Ice,Special,10,65,95,10,65,100,,
+Ice Beam,Ice,Special,10,90,100,10,90,100,"Freeze Replacement
+Speed Drop: 10%",
+Ice Burn,Ice,Special,5,140,90,5,150,100,,
+Ice Fang,Ice,Physical,15,65,95,15,75,100,"Freeze Replacement
+Speed Drop: 10%",
+Ice Punch,Ice,Physical,15,75,100,15,75,100,"Freeze Replacement
+Speed Drop: 10%",
+Icicle Crash,Ice,Physical,10,85,90,10,85,100,,
+Icicle Spear,Ice,Physical,30,25,100,10,22,100,,
+Icy Wind,Ice,Special,15,55,95,15,55,100,,
+Sheer Cold,Ice,Special,5,1,30,5,160,100,New: Recharge,
+Barrage,Normal,Physical,20,15,85,10,25,100,"Type: Normal → Psychic
+Category: Physical → Special",
+Comet Punch,Normal,Physical,15,18,85,15,40,100,"Hit Count: 2-5 → 2
+Atk Raise: 0 → 5%
+Atk Stages: 0 → 1",
+Constrict,Normal,Physical,35,10,100,20,50,100,Speed Drop: 10 → 100%,
+Covet,Normal,Physical,25,60,100,25,60,100,Type: Normal → Fairy,
+Cut,Normal,Physical,30,50,95,15,70,-,"Type: Normal → Grass
+Crit Stages: 0 → 1",
+Dizzy Punch,Normal,Physical,10,70,100,10,90,100,Confusion: 20 → 40%,
+Double Hit,Normal,Physical,10,35,90,10,30,100,,
+Egg Bomb,Normal,Physical,10,100,75,10,120,90,"Type: Normal → Grass
+Category: Physical → Special",
+Explosion,Normal,Physical,5,250,100,5,250,100,New: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.,
+Facade,Normal,Physical,20,70,100,20,70,100,New: Boosted by Fatigue,
+Fake Out,Normal,Physical,10,40,100,3,40,100,,
+Feint,Normal,Physical,10,30,100,10,50,100,,
+Frustration,Normal,Physical,20,-,100,10,102,100,,
+Fury Swipes,Normal,Physical,15,18,80,15,20,100,,
+Giga Impact,Normal,Physical,5,150,90,5,180,100,,
+Guillotine,Normal,Physical,5,1,30,5,160,100,"Type: Normal → Steel
+New: Recharge",
+Hidden Power,Normal,Special,15,60,100,15,60,100,"New: Can be Fairy type.
+New: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.",
+Horn Drill,Normal,Physical,5,1,30,5,170,100,"Type: Normal → Bug
+New: Recharge",
+Hyper Beam,Normal,Special,5,150,90,5,180,100,,
+Hyper Fang,Normal,Physical,15,80,90,10,90,100,Flinch: 10 → 20%,
+Mega Kick,Normal,Physical,5,120,75,5,120,90,"Atk Raise: 0 → 10%
+Atk Stages: 0 → 1",
+Mega Punch,Normal,Physical,20,80,85,15,90,100,Flinch: 0 → 20%,
+Pay Day,Normal,Physical,20,40,100,20,60,100,New: No longer provides bonus money.,
+Rage,Normal,Physical,20,20,100,15,70,100,,
+Rapid Spin,Normal,Physical,40,20,100,4,50,100,Speed Stages: 0 → 1,
+Razor Wind,Normal,Special,10,80,100,10,120,100,"Type: Normal → Flying
+Crit Stages: 1 → 2",
+Return,Normal,Physical,20,-,100,10,102,100,,
+Rock Climb,Normal,Physical,20,90,85,10,90,100,Type: Normal → Rock,
+Self-Destruct,Normal,Physical,5,200,100,5,200,100,New: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.,
+Skull Bash,Normal,Physical,10,130,100,10,130,100,Type: Normal → Fighting,
+Slam,Normal,Physical,20,80,75,15,100,90,,
+Slash,Normal,Physical,20,70,100,10,90,100,,
+Snore,Normal,Special,15,50,100,15,70,100,,
+Spike Cannon,Normal,Physical,15,20,100,10,22,100,Type: Normal → Water,
+Strength,Normal,Physical,15,80,100,15,80,100,"Type: Normal → Rock
+Atk Drop: 0 → 20%",
+Super Fang,Normal,Physical,10,-,90,10,-,100,,
+Tackle,Normal,Physical,35,50,100,35,40,100,,
+Tail Slap,Normal,Physical,10,25,85,10,25,100,,
+Take Down,Normal,Physical,20,90,85,15,90,100,,
+Tri Attack,Normal,Special,10,80,100,10,90,100,"Freeze Replacement
+Fatigue: 6.66%",
+Wrap,Normal,Physical,20,15,90,3,20,100,,
+Acid,Poison,Special,30,40,100,30,60,100,,
+Acid Spray,Poison,Special,20,40,100,20,40,100,SpD Stages: -2 → -1,
+Belch,Poison,Special,10,120,90,5,120,100,,
+Cross Poison,Poison,Physical,20,70,100,10,80,100,,
+Gunk Shot,Poison,Physical,5,120,80,5,120,90,,
+Poison Fang,Poison,Physical,15,50,100,15,70,100,Toxic: 50 → 20%,
+Poison Sting,Poison,Physical,35,15,100,35,40,100,,
+Poison Tail,Poison,Physical,25,50,100,25,60,100,,
+Sludge,Poison,Special,20,65,100,20,75,100,,
+Sludge Wave,Poison,Special,10,95,100,10,100,100,,
+Smog,Poison,Special,20,30,70,20,40,100,,
+Dream Eater,Psychic,Special,15,100,100,10,80,100,"Removed: Requires Sleep
+New: Power boosted by 50% against Sleeping targets.",
+Heart Stamp,Psychic,Physical,25,60,100,10,95,100,"Category: Physical → Special
+Flinch: 30 → 10%",
+Hyperspace Hole,Psychic,Special,5,80,-,5,95,-,,
+Luster Purge,Psychic,Special,5,70,100,5,85,100,,
+Mist Ball,Psychic,Special,5,70,100,5,85,100,,
+Psychic,Psychic,Special,10,90,100,10,90,100,"Removed: SpD Drop
+Fatigue: 0 → 10%",
+Psycho Boost,Psychic,Special,5,140,90,5,140,100,,
+Psycho Cut,Psychic,Physical,20,70,100,10,85,100,,
+Stored Power,Psychic,Special,10,20,100,10,50,100,,
+Synchronoise,Psychic,Special,15,120,100,5,70,100,"Targets: All Adjacent → All Adjacent Foes
+Removed: Only damages targets if they share a type with the user.
+New: Fatigues targets that share a type with the user.",
+Zen Headbutt,Psychic,Physical,15,80,90,15,80,100,"Flinch: 20 → 10%
+Fatigue: 0 → 10%",
+Ancient Power,Rock,Special,5,60,100,20,60,100,"Removed: Omniboost
+Def & SpD Drop: 0 → 10%",
+Diamond Storm,Rock,Physical,5,100,95,2,95,100,"Category: Physical → Special
+Def Raise: 50 → 100%",
+Head Smash,Rock,Physical,5,150,80,5,120,100,Recoil: 50 → 33%,
+Power Gem,Rock,Special,20,80,100,15,80,100,SpD Drop: 0 → 10%,
+Rock Blast,Rock,Physical,10,25,90,10,22,100,,
+Rock Slide,Rock,Physical,10,75,90,10,75,100,,
+Rock Tomb,Rock,Physical,15,60,95,15,60,100,,
+Rock Wrecker,Rock,Physical,5,150,90,5,160,100,,
+Stone Edge,Rock,Physical,5,100,80,5,100,90,,
+Gear Grind,Steel,Physical,15,50,85,15,50,100,,
+Iron Tail,Steel,Physical,15,100,75,15,100,90,,
+Metal Claw,Steel,Physical,35,50,95,35,50,100,,
+Meteor Mash,Steel,Physical,10,90,90,10,90,100,,
+Mirror Shot,Steel,Special,10,65,85,10,65,100,"Removed: Acc Drop
+Atk & SpA Drop: 0 → 10%",
+Steel Wing,Steel,Physical,25,70,90,15,85,100,,
+Aqua Tail,Water,Physical,10,90,90,10,90,100,,
+Bubble Beam,Water,Special,20,65,100,20,65,100,Speed Drop: 10 → 30%,
+Crabhammer,Water,Physical,10,100,90,5,130,100,Priority: 0 → -1,
+Dive,Water,Physical,10,80,100,10,90,100,Confusion: 0 → 20%,
+Hydro Cannon,Water,Special,5,150,90,5,160,100,,
+Hydro Pump,Water,Special,5,110,80,5,110,90,,
+Muddy Water,Water,Special,10,90,85,10,90,100,"Removed: Acc Drop
+Speed Drop: 0 → 20%",
+Octazooka,Water,Special,10,65,85,5,85,100,"Removed: Acc Drop
+New: Bypasses Protect & Removes Protection Moves",
+Razor Shell,Water,Physical,10,75,95,10,70,100,Def Drop: 50 → 100%,
+Steam Eruption,Water,Special,5,110,95,5,110,100,,
+Waterfall,Water,Physical,15,80,100,15,85,100,,
+Water Pulse,Water,Special,20,60,100,15,75,100,,
+Water Shuriken,Water,Physical,20,15,100,10,20,100,"Category: Physical → Special
+Hit Count: 2-5 → 3",
+Whirlpool,Water,Special,15,35,85,3,20,100,,
+,,,,,,,,,,
+Status Moves,,,,,,,,,,
+Defend Order,Bug,Status,10,-,-,3,-,-,,
+Heal Order,Bug,Status,10,-,-,3,-,-,,
+Powder,Bug,Status,20,-,100,2,-,100,,
+Quiver Dance,Bug,Status,20,-,-,2,-,-,,
+Rage Powder,Bug,Status,20,-,-,3,-,-,,
+Sticky Web,Bug,Status,20,-,-,2,-,-,,
+String Shot,Bug,Status,40,-,95,8,-,100,,
+Tail Glow,Bug,Status,20,-,-,1,-,-,,
+Dark Void,Dark,Status,10,-,80,2,-,80,,
+Fake Tears,Dark,Status,20,-,-,5,-,-,,
+Flatter,Dark,Status,15,-,100,3,-,100,,
+Hone Claws,Dark,Status,15,-,-,5,-,-,,
+Nasty Plot,Dark,Status,20,-,-,2,-,-,,
+Parting Shot,Dark,Status,20,-,-,3,-,-,,
+Taunt,Dark,Status,15,-,-,3,-,-,,
+Dragon Dance,Dragon,Status,20,-,-,2,-,-,,
+Charge,Electric,Status,20,-,-,5,-,-,,
+Eerie Impulse,Electric,Status,15,-,-,5,-,-,,
+Electric Terrain,Electric,Status,10,-,-,3,-,-,,
+Magnet Rise,Electric,Status,10,-,-,3,-,-,,
+Thunder Wave,Electric,Status,20,-,100,3,-,90,New: Can't miss if used by an Electric-type.,
+Aromatic Mist,Fairy,Status,20,-,-,5,-,-,,
+Baby-Doll Eyes,Fairy,Status,30,-,-,8,-,-,,
+Charm,Fairy,Status,20,-,100,5,-,100,,
+Crafty Shield,Fairy,Status,10,-,-,2,-,-,,
+Geomancy,Fairy,Status,10,-,-,1,-,-,,
+Misty Terrain,Fairy,Status,10,-,-,3,-,-,,
+Moonlight,Fairy,Status,5,-,-,3,-,-,,
+Sweet Kiss,Fairy,Status,10,-,75,3,-,90,New: Can't miss if used by a Fairy-type.,
+Bulk Up,Fighting,Status,20,-,-,3,-,-,,
+Detect,Fighting,Status,5,-,-,2,-,-,,
+Mat Block,Fighting,Status,10,-,-,2,-,-,,
+Quick Guard,Fighting,Status,15,-,-,2,-,-,,
+Sunny Day,Fire,Status,5,-,-,3,-,-,,
+Will-O-Wisp,Fire,Status,15,-,85,3,-,90,New: Can't miss if used by a Fire-type.,
+Defog,Flying,Status,15,-,-,8,-,-,,
+Feather Dance,Flying,Status,15,-,-,5,-,-,,
+Roost,Flying,Status,10,-,-,3,-,-,,
+Tailwind,Flying,Status,15,-,-,3,-,-,,
+Confuse Ray,Ghost,Status,10,-,100,3,-,90,New: Can't miss if used by a Ghost-type.,
+Curse,Ghost,Status,10,-,-,3,-,-,,
+Destiny Bond,Ghost,Status,5,-,-,3,-,-,,
+Aromatherapy,Grass,Status,5,-,-,3,-,-,,
+Cotton Guard,Grass,Status,10,-,-,1,-,-,,
+Cotton Spore,Grass,Status,40,-,100,5,-,100,,
+Grass Whistle,Grass,Status,15,-,55,4,-,85,,
+Grassy Terrain,Grass,Status,10,-,-,3,-,-,,
+Ingrain,Grass,Status,20,-,-,5,-,-,Heal: 6.25 → 8.33%,
+Leech Seed,Grass,Status,10,-,90,3,-,90,New: Can't miss if used by a Grass-type.,
+Sleep Powder,Grass,Status,15,-,75,3,-,80,,
+Spiky Shield,Grass,Status,10,-,-,2,-,-,New: Now only protects against Physical and Special moves.,
+Spore,Grass,Status,15,-,100,2,-,100,,
+Stun Spore,Grass,Status,30,-,75,4,-,90,,
+Synthesis,Grass,Status,5,-,-,3,-,-,,
+Spikes,Ground,Status,20,-,-,5,-,-,,
+Hail,Ice,Status,10,-,-,3,-,-,,
+Haze,Ice,Status,30,-,-,5,-,-,,
+Mist,Ice,Status,30,-,-,3,-,-,,
+Acupressure,Normal,Status,30,-,-,3,-,-,New: Can no longer raise Accuracy or Evasion.,
+Attract,Normal,Status,15,-,100,4,-,100,,
+Baton Pass,Normal,Status,40,-,-,3,-,-,,
+Belly Drum,Normal,Status,10,-,-,2,-,-,,
+Captivate,Normal,Status,20,-,100,5,-,100,,
+Confide,Normal,Status,20,-,-,8,-,-,,
+Defense Curl,Normal,Status,40,-,-,5,-,-,,
+Disable,Normal,Status,20,-,-,3,-,-,,
+Encore,Normal,Status,5,-,100,1,-,100,,
+Endure,Normal,Status,10,-,-,3,-,-,,
+Focus Energy,Normal,Status,30,-,-,5,-,-,,
+Follow Me,Normal,Status,20,-,-,3,-,-,,
+Glare,Normal,Status,30,-,100,3,-,100,,
+Growl,Normal,Status,40,-,100,8,-,100,,
+Growth,Normal,Status,20,-,-,5,-,-,,
+Harden,Normal,Status,30,-,-,5,-,-,,
+Heal Bell,Normal,Status,5,-,-,3,-,-,,
+Helping Hand,Normal,Status,20,-,-,5,-,-,,
+Howl,Normal,Status,40,-,-,5,-,-,,
+Leer,Normal,Status,30,-,100,8,-,100,,
+Lovely Kiss,Normal,Status,10,-,75,3,-,85,,
+Milk Drink,Normal,Status,10,-,-,3,-,-,,
+Morning Sun,Normal,Status,5,-,-,3,-,-,,
+Noble Roar,Normal,Status,30,-,100,5,-,100,,
+Pain Split,Normal,Status,20,-,-,4,-,-,,
+Perish Song,Normal,Status,5,-,-,2,-,-,,
+Play Nice,Normal,Status,20,-,-,8,-,-,,
+Protect,Normal,Status,10,-,-,2,-,-,,
+Recover,Normal,Status,10,-,-,3,-,-,,
+Recycle,Normal,Status,10,-,-,3,-,-,,
+Refresh,Normal,Status,20,-,-,5,-,-,,
+Roar,Normal,Status,20,-,-,3,-,-,,
+Safeguard,Normal,Status,25,-,-,4,-,-,,
+Scary Face,Normal,Status,10,-,-,5,-,-,,
+Screech,Normal,Status,40,-,85,5,-,100,,
+Sharpen,Normal,Status,30,-,-,5,-,-,,
+Shell Smash,Normal,Status,15,-,-,2,-,-,,
+Sing,Normal,Status,15,-,55,3,-,75,,
+Slack Off,Normal,Status,10,-,-,3,-,-,,
+Sleep Talk,Normal,Status,10,-,-,10,-,-,New: Can no longer call Rest.,
+Soft-Boiled,Normal,Status,10,-,-,3,-,-,,
+Stockpile,Normal,Status,20,-,-,3,-,-,,
+Substitute,Normal,Status,10,-,-,3,-,-,,
+Supersonic,Normal,Status,20,-,55,4,-,80,,
+Swagger,Normal,Status,15,-,90,3,-,90,,
+Swords Dance,Normal,Status,20,-,-,2,-,-,,
+Tail Whip,Normal,Status,30,-,100,8,-,100,,
+Teeter Dance,Normal,Status,20,-,100,3,-,100,,
+Tickle,Normal,Status,20,-,100,5,-,100,,
+Whirlwind,Normal,Status,20,-,-,3,-,-,,
+Wish,Normal,Status,10,-,-,3,-,-,,
+Work Up,Normal,Status,30,-,-,4,-,-,,
+Yawn,Normal,Status,10,-,-,4,-,-,,
+Acid Armor,Poison,Status,20,-,-,3,-,-,,
+Coil,Poison,Status,20,-,-,3,-,-,,
+Poison Gas,Poison,Status,40,-,90,4,-,100,,
+Poison Powder,Poison,Status,35,-,75,4,-,100,,
+Toxic,Poison,Status,10,-,90,3,-,90,,
+Toxic Spikes,Poison,Status,20,-,-,4,-,-,,
+Venom Drench,Poison,Status,20,-,100,5,-,100,"New: Always applies -Atk/-SpA
+New: Additionally applies -Spe if the target is poisoned.",
+Agility,Psychic,Status,30,-,-,3,-,-,,
+Ally Switch,Psychic,Status,15,-,-,3,-,-,,
+Amnesia,Psychic,Status,20,-,-,3,-,-,,
+Barrier,Psychic,Status,20,-,-,3,-,-,,
+Calm Mind,Psychic,Status,20,-,-,3,-,-,,
+Cosmic Power,Psychic,Status,20,-,-,3,-,-,,
+Heal Block,Psychic,Status,15,-,-,2,-,-,,
+Heal Pulse,Psychic,Status,10,-,-,3,-,-,,
+Hypnosis,Psychic,Status,20,-,60,3,-,75,,
+Light Screen,Psychic,Status,30,-,-,3,-,-,,
+Magic Coat,Psychic,Status,15,-,-,3,-,-,,
+Magic Room,Psychic,Status,10,-,-,3,-,-,,
+Meditate,Psychic,Status,40,-,-,5,-,-,,
+Psycho Shift,Psychic,Status,10,-,100,3,-,100,,
+Reflect,Psychic,Status,30,-,-,3,-,-,,
+Rest,Psychic,Status,10,-,-,3,-,-,,
+Teleport,Psychic,Status,20,-,-,20,-,-,Priority: 0 → -6,
+Trick Room,Psychic,Status,5,-,-,3,-,-,,
+Wonder Room,Psychic,Status,10,-,-,3,-,-,,
+Rock Polish,Rock,Status,20,-,-,3,-,-,,
+Sandstorm,Rock,Status,10,-,-,3,-,-,,
+Stealth Rock,Rock,Status,20,-,-,3,-,-,,
+Wide Guard,Rock,Status,10,-,-,2,-,-,,
+Autotomize,Steel,Status,15,-,-,3,-,-,,
+Iron Defense,Steel,Status,15,-,-,3,-,-,,
+King's Shield,Steel,Status,10,-,-,2,-,-,,
+Metal Sound,Steel,Status,40,-,85,5,-,100,,
+Shift Gear,Steel,Status,10,-,-,2,-,-,,
+Aqua Ring,Water,Status,20,-,-,5,-,-,Heal: 6.25 → 8.33%,
+Rain Dance,Water,Status,5,-,-,3,-,-,,

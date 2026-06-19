@@ -1,0 +1,410 @@
+First Impression	Bug	Physical
+Pounce	Bug	Physical
+Silk Trap	Bug	Status
+Obstruct	Dark	Status
+Breaking Swipe	Dragon	Physical
+Zing Zap	Electric	Physical
+Spirit Break	Fairy	Physical
+Body Press	Fighting	Physical
+Bitter Blade	Fire	Physical
+Burning Bulwark	Fire	Status
+Fire Lash	Fire	Physical
+Dual Wingbeat	Flying	Physical
+Solar Blade	Grass	Physical
+Strength Sap	Grass	Status
+Trailblaze	Grass	Physical
+Trop Kick	Grass	Physical
+Headlong Rush	Ground	Physical
+Scorching Sands	Ground	Special
+Ice Hammer	Ice	Physical
+Baneful Bunker	Poison	Status
+Esper Wing	Psychic	Special
+Psychic Fangs	Psychic	Physical
+Psychic Terrain	Psychic	Status
+Accelerock	Rock	Physical
+Smart Strike	Steel	Physical
+Steel Beam	Steel	Special
+Aqua Cutter	Water	Physical
+Aqua Step	Water	Physical
+Chilling Water	Water	Special
+Flip Turn	Water	Physical
+Life Dew	Water	Status
+Wave Crash	Water	Physical
+
+Custom Moves
+Scorching Swarm	Bug	Special
+Doom	Dark	Special
+Gloom	Dark	Special
+Twilight Terrain	Dark	Status
+Vicious Beating	Dark	Physical
+Weary Gaze	Dark	Special
+Bolt Kick	Electric	Physical
+Tussle	Fairy	Physical
+Vacuum Burst	Fighting	Special
+Haunt	Ghost	Special
+Soul Cleave	Ghost	Physical
+Chroma Crash	Normal	Physical
+Exhaust	Psychic	Status
+Fate's Flourish	Psychic	Physical
+Psysmack	Psychic	Physical
+Meteor	Rock	Special
+Pebble Spray	Rock	Special
+Disassemble	Steel	Special
+
+Offensive Moves
+Infestation	Bug	Special
+Fell Stinger	Bug	Physical
+Fury Cutter	Bug	Physical
+Leech Life	Bug	Physical
+Megahorn	Bug	Physical
+Pin Missile	Bug	Physical
+Silver Wind	Bug	Special
+Twineedle	Bug	Physical
+U-turn	Bug	Physical
+X-Scissor	Bug	Physical
+Dark Pulse	Dark	Special
+Night Daze	Dark	Special
+Night Slash	Dark	Physical
+Snarl	Dark	Special
+Sucker Punch	Dark	Physical
+Draco Meteor	Dragon	Special
+Dragon Claw	Dragon	Physical
+Dragon Pulse	Dragon	Special
+Dragon Rush	Dragon	Physical
+Dragon Tail	Dragon	Physical
+Dual Chop	Dragon	Physical
+Roar of Time	Dragon	Special
+Spacial Rend	Dragon	Special
+Charge Beam	Electric	Special
+Electroweb	Electric	Special
+Nuzzle	Electric	Special
+Parabolic Charge	Electric	Special
+Thunder	Electric	Special
+Thunder Fang	Electric	Physical
+Volt Switch	Electric	Special
+Wild Charge	Electric	Physical
+Zap Cannon	Electric	Special
+Disarming Voice	Fairy	Special
+Draining Kiss	Fairy	Special
+Light of Ruin	Fairy	Special
+Play Rough	Fairy	Physical
+Arm Thrust	Fighting	Physical
+Brick Break	Fighting	Physical
+Circle Throw	Fighting	Physical
+Cross Chop	Fighting	Physical
+Flying Press	Fighting	Physical
+Focus Blast	Fighting	Special
+Hammer Arm	Fighting	Physical
+Power-Up Punch	Fighting	Physical
+Rock Smash	Fighting	Physical
+Sky Uppercut	Fighting	Physical
+Submission	Fighting	Physical
+Triple Kick	Fighting	Physical
+Vital Throw	Fighting	Physical
+Blast Burn	Fire	Special
+Blaze Kick	Fire	Physical
+Fire Blast	Fire	Special
+Fire Fang	Fire	Physical
+Fire Spin	Fire	Special
+Heat Wave	Fire	Special
+Inferno	Fire	Special
+Magma Storm	Fire	Special
+Mystical Fire	Fire	Special
+Overheat	Fire	Special
+Sacred Fire	Fire	Physical
+V-create	Fire	Physical
+Aeroblast	Flying	Special
+Air Cutter	Flying	Special
+Air Slash	Flying	Special
+Bounce	Flying	Physical
+Chatter	Flying	Special
+Drill Peck	Flying	Physical
+Fly	Flying	Physical
+Hurricane	Flying	Special
+Peck	Flying	Physical
+Sky Attack	Flying	Physical
+Sky Drop	Flying	Physical
+Astonish	Ghost	Physical
+Ominous Wind	Ghost	Special
+Shadow Ball	Ghost	Special
+Shadow Claw	Ghost	Physical
+Shadow Punch	Ghost	Physical
+Absorb	Grass	Special
+Bullet Seed	Grass	Physical
+Frenzy Plant	Grass	Special
+Giga Drain	Grass	Special
+Horn Leech	Grass	Physical
+Leaf Storm	Grass	Special
+Leaf Tornado	Grass	Special
+Mega Drain	Grass	Special
+Needle Arm	Grass	Physical
+Petal Blizzard	Grass	Physical
+Power Whip	Grass	Physical
+Razor Leaf	Grass	Physical
+Seed Flare	Grass	Special
+Bone Club	Ground	Physical
+Bone Rush	Ground	Physical
+Bonemerang	Ground	Physical
+Dig	Ground	Physical
+Drill Run	Ground	Physical
+Fissure	Ground	Physical
+Land's Wrath	Ground	Physical
+Mud Bomb	Ground	Special
+Mud Shot	Ground	Special
+Mud-Slap	Ground	Special
+Sand Tomb	Ground	Physical
+Blizzard	Ice	Special
+Freeze-Dry	Ice	Special
+Freeze Shock	Ice	Physical
+Frost Breath	Ice	Special
+Glaciate	Ice	Special
+Ice Beam	Ice	Special
+Ice Burn	Ice	Special
+Ice Fang	Ice	Physical
+Ice Punch	Ice	Physical
+Icicle Crash	Ice	Physical
+Icicle Spear	Ice	Physical
+Icy Wind	Ice	Special
+Sheer Cold	Ice	Special
+Barrage	Normal	Physical
+Comet Punch	Normal	Physical
+Constrict	Normal	Physical
+Covet	Normal	Physical
+Cut	Normal	Physical
+Dizzy Punch	Normal	Physical
+Double Hit	Normal	Physical
+Egg Bomb	Normal	Physical
+Explosion	Normal	Physical
+Facade	Normal	Physical
+Fake Out	Normal	Physical
+Feint	Normal	Physical
+Frustration	Normal	Physical
+Fury Swipes	Normal	Physical
+Giga Impact	Normal	Physical
+Guillotine	Normal	Physical
+Hidden Power	Normal	Special
+Horn Drill	Normal	Physical
+Hyper Beam	Normal	Special
+Hyper Fang	Normal	Physical
+Mega Kick	Normal	Physical
+Mega Punch	Normal	Physical
+Pay Day	Normal	Physical
+Rage	Normal	Physical
+Rapid Spin	Normal	Physical
+Razor Wind	Normal	Special
+Return	Normal	Physical
+Rock Climb	Normal	Physical
+Self-Destruct	Normal	Physical
+Skull Bash	Normal	Physical
+Slam	Normal	Physical
+Slash	Normal	Physical
+Snore	Normal	Special
+Spike Cannon	Normal	Physical
+Strength	Normal	Physical
+Super Fang	Normal	Physical
+Tackle	Normal	Physical
+Tail Slap	Normal	Physical
+Take Down	Normal	Physical
+Tri Attack	Normal	Special
+Wrap	Normal	Physical
+Acid	Poison	Special
+Acid Spray	Poison	Special
+Belch	Poison	Special
+Cross Poison	Poison	Physical
+Gunk Shot	Poison	Physical
+Poison Fang	Poison	Physical
+Poison Sting	Poison	Physical
+Poison Tail	Poison	Physical
+Sludge	Poison	Special
+Sludge Wave	Poison	Special
+Smog	Poison	Special
+Dream Eater	Psychic	Special
+Heart Stamp	Psychic	Physical
+Hyperspace Hole	Psychic	Special
+Luster Purge	Psychic	Special
+Mist Ball	Psychic	Special
+Psychic	Psychic	Special
+Psycho Boost	Psychic	Special
+Psycho Cut	Psychic	Physical
+Stored Power	Psychic	Special
+Synchronoise	Psychic	Special
+Zen Headbutt	Psychic	Physical
+Ancient Power	Rock	Special
+Diamond Storm	Rock	Physical
+Head Smash	Rock	Physical
+Power Gem	Rock	Special
+Rock Blast	Rock	Physical
+Rock Slide	Rock	Physical
+Rock Tomb	Rock	Physical
+Rock Wrecker	Rock	Physical
+Stone Edge	Rock	Physical
+Gear Grind	Steel	Physical
+Iron Tail	Steel	Physical
+Metal Claw	Steel	Physical
+Meteor Mash	Steel	Physical
+Mirror Shot	Steel	Special
+Steel Wing	Steel	Physical
+Aqua Tail	Water	Physical
+Bubble Beam	Water	Special
+Crabhammer	Water	Physical
+Dive	Water	Physical
+Hydro Cannon	Water	Special
+Hydro Pump	Water	Special
+Muddy Water	Water	Special
+Octazooka	Water	Special
+Razor Shell	Water	Physical
+Steam Eruption	Water	Special
+Waterfall	Water	Physical
+Water Pulse	Water	Special
+Water Shuriken	Water	Physical
+Whirlpool	Water	Special
+
+Status Moves
+Defend Order	Bug	Status
+Heal Order	Bug	Status
+Powder	Bug	Status
+Quiver Dance	Bug	Status
+Rage Powder	Bug	Status
+Sticky Web	Bug	Status
+String Shot	Bug	Status
+Tail Glow	Bug	Status
+Dark Void	Dark	Status
+Fake Tears	Dark	Status
+Flatter	Dark	Status
+Hone Claws	Dark	Status
+Nasty Plot	Dark	Status
+Parting Shot	Dark	Status
+Taunt	Dark	Status
+Dragon Dance	Dragon	Status
+Charge	Electric	Status
+Eerie Impulse	Electric	Status
+Electric Terrain	Electric	Status
+Magnet Rise	Electric	Status
+Thunder Wave	Electric	Status
+Aromatic Mist	Fairy	Status
+Baby-Doll Eyes	Fairy	Status
+Charm	Fairy	Status
+Crafty Shield	Fairy	Status
+Geomancy	Fairy	Status
+Misty Terrain	Fairy	Status
+Moonlight	Fairy	Status
+Sweet Kiss	Fairy	Status
+Bulk Up	Fighting	Status
+Detect	Fighting	Status
+Mat Block	Fighting	Status
+Quick Guard	Fighting	Status
+Sunny Day	Fire	Status
+Will-O-Wisp	Fire	Status
+Defog	Flying	Status
+Feather Dance	Flying	Status
+Roost	Flying	Status
+Tailwind	Flying	Status
+Confuse Ray	Ghost	Status
+Curse	Ghost	Status
+Destiny Bond	Ghost	Status
+Aromatherapy	Grass	Status
+Cotton Guard	Grass	Status
+Cotton Spore	Grass	Status
+Grass Whistle	Grass	Status
+Grassy Terrain	Grass	Status
+Ingrain	Grass	Status
+Leech Seed	Grass	Status
+Sleep Powder	Grass	Status
+Spiky Shield	Grass	Status
+Spore	Grass	Status
+Stun Spore	Grass	Status
+Synthesis	Grass	Status
+Spikes	Ground	Status
+Hail	Ice	Status
+Haze	Ice	Status
+Mist	Ice	Status
+Acupressure	Normal	Status
+Attract	Normal	Status
+Baton Pass	Normal	Status
+Belly Drum	Normal	Status
+Captivate	Normal	Status
+Confide	Normal	Status
+Defense Curl	Normal	Status
+Disable	Normal	Status
+Encore	Normal	Status
+Endure	Normal	Status
+Focus Energy	Normal	Status
+Follow Me	Normal	Status
+Glare	Normal	Status
+Growl	Normal	Status
+Growth	Normal	Status
+Harden	Normal	Status
+Heal Bell	Normal	Status
+Helping Hand	Normal	Status
+Howl	Normal	Status
+Leer	Normal	Status
+Lovely Kiss	Normal	Status
+Milk Drink	Normal	Status
+Morning Sun	Normal	Status
+Noble Roar	Normal	Status
+Pain Split	Normal	Status
+Perish Song	Normal	Status
+Play Nice	Normal	Status
+Protect	Normal	Status
+Recover	Normal	Status
+Recycle	Normal	Status
+Refresh	Normal	Status
+Roar	Normal	Status
+Safeguard	Normal	Status
+Scary Face	Normal	Status
+Screech	Normal	Status
+Sharpen	Normal	Status
+Shell Smash	Normal	Status
+Sing	Normal	Status
+Slack Off	Normal	Status
+Sleep Talk	Normal	Status
+Soft-Boiled	Normal	Status
+Stockpile	Normal	Status
+Substitute	Normal	Status
+Supersonic	Normal	Status
+Swagger	Normal	Status
+Swords Dance	Normal	Status
+Tail Whip	Normal	Status
+Teeter Dance	Normal	Status
+Tickle	Normal	Status
+Whirlwind	Normal	Status
+Wish	Normal	Status
+Work Up	Normal	Status
+Yawn	Normal	Status
+Acid Armor	Poison	Status
+Coil	Poison	Status
+Poison Gas	Poison	Status
+Poison Powder	Poison	Status
+Toxic	Poison	Status
+Toxic Spikes	Poison	Status
+Venom Drench	Poison	Status
+Agility	Psychic	Status
+Ally Switch	Psychic	Status
+Amnesia	Psychic	Status
+Barrier	Psychic	Status
+Calm Mind	Psychic	Status
+Cosmic Power	Psychic	Status
+Heal Block	Psychic	Status
+Heal Pulse	Psychic	Status
+Hypnosis	Psychic	Status
+Light Screen	Psychic	Status
+Magic Coat	Psychic	Status
+Magic Room	Psychic	Status
+Meditate	Psychic	Status
+Psycho Shift	Psychic	Status
+Reflect	Psychic	Status
+Rest	Psychic	Status
+Teleport	Psychic	Status
+Trick Room	Psychic	Status
+Wonder Room	Psychic	Status
+Rock Polish	Rock	Status
+Sandstorm	Rock	Status
+Stealth Rock	Rock	Status
+Wide Guard	Rock	Status
+Autotomize	Steel	Status
+Iron Defense	Steel	Status
+King's Shield	Steel	Status
+Metal Sound	Steel	Status
+Shift Gear	Steel	Status
+Aqua Ring	Water	Status
+Rain Dance	Water	Status

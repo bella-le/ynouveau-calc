@@ -1,0 +1,23 @@
+{
+  "field": {
+    "weather": null,
+    "terrain": null,
+    "trick_room": false,
+    "doubles": false
+  },
+  "ai": {
+    "trainer": "Lass Lise",
+    "active": 1,
+    "hp_pct": 100,
+    "first_turn": true
+  },
+  "opponent": {
+    "species": "Pikachu",
+    "level": 12,
+    "ability": "Static",
+    "item": "Light Ball",
+    "moves": ["Thunder Shock", "Quick Attack", "Nuzzle", "Growl"],
+    "hp_pct": 100
+  },
+  "mode": "mts"
+}

@@ -1,0 +1,902 @@
+{
+  "Adaptability": {
+    "description": "At the end of each turn, raise one of this Pokemon's stats by 1 stage, until all stats have been raised by 1. The stat changes every turn, beginning with the lowest stat and raising in ascending order.",
+    "changes": "Reworked"
+  },
+  "Aerilate": {
+    "description": "All Normal-type moves used by this Pokemon become Flying-type and deal 20% more damage.",
+    "changes": "Power Boost %: 30 → 20%"
+  },
+  "Blaze": {
+    "description": "Raises the power of this Pokemon's Fire-type moves by 20%. If their HP is below 33%, instead raise the power of their Fire-type moves by 50%.",
+    "changes": "New: Passive 20% boost to Fire moves."
+  },
+  "Color Change": {
+    "description": "The first time this Pokemon is targeted by a damaging move, their type changes to a type that resists the incoming damage.\n\nIf the user is mono-typed and already the expected type, this ability won't trigger.",
+    "changes": "Reworked\nView Chart"
+  },
+  "Contrary": {
+    "description": "The first time this Pokemon uses a move that would lower one or more of their stats, they will instead raise those stats.",
+    "changes": "Reworked"
+  },
+  "Cursed Body": {
+    "description": "When this Pokemon is hit by a damaging move, that move becomes disabled for 4 turns.",
+    "changes": "Disable %: 30 → 100%"
+  },
+  "Effect Spore": {
+    "description": "When this Pokemon uses a damaging move, there is a 40% chance for the opposing Pokemon to become either paralyzed, poisoned, or asleep.\n\nThere is a 15% chance of paralysis, 15% chance of poison, and 10% chance of sleep.\n\nDoes not work on Grass-type Pokemon or if the opposing Pokemon is holding Safety Goggles.",
+    "changes": "Reworked"
+  },
+  "Flame Body": {
+    "description": "When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes burned.\n\nHalves the amount of steps required to hatch Eggs.",
+    "changes": "Burn %: 30 → 100%"
+  },
+  "Flower Gift": {
+    "description": "If there is harsh sunlight, raises the Attack and Special Defense of this Pokemon and its allies by 25%.",
+    "changes": "Atk & SpD Boost %: 50 → 25%"
+  },
+  "Gale Wings": {
+    "description": "If this Pokemon is at full HP, their Flying-type moves have their priority increased by 1.",
+    "changes": "New: Only active at full HP."
+  },
+  "Gluttony": {
+    "description": "Berries that would normally be eaten at 33% HP or lower are now eaten at 50% HP or lower instead.\n\nBerry effects are doubled.",
+    "changes": "New: Berry effects are doubled."
+  },
+  "Grass Pelt": {
+    "description": "When this Pokemon takes damage from Grass- or Water-type moves, the damage taken is reduced by 50% and their Defense is raised by 1 stage.",
+    "changes": "Reworked"
+  },
+  "Hustle": {
+    "description": "Raises this Pokemon's Attack and Speed by 50%, but reduces the accuracy of all non-status moves by 20%.\n\nIncreases the chance of encountering higher level wild Pokemon.",
+    "changes": "New: Increases Speed by 50%.\nNew: Accuracy drop affects Special moves."
+  },
+  "Hydration": {
+    "description": "If there is rain, this Pokemon is prevented from being afflicted by non-volatile status conditions and Yawn.\n\nAt the end of each turn, if there is rain, this Pokemon cures themselves of any non-volatile status conditions.",
+    "changes": "New: Prevents being afflicted by status conditions if it is raining."
+  },
+  "Ice Body": {
+    "description": "At the end of each turn, if there is hail, restore 12.5% of this Pokemon's maximum HP.",
+    "changes": "Heal %: 6.25 → 12.5%"
+  },
+  "Illuminate": {
+    "description": "Light moves used by this Pokemon have their power raised by 20%.\n\nIncreases the chance of encountering wild Pokemon.",
+    "changes": "Reworked"
+  },
+  "Inner Focus": {
+    "description": "Prevents this Pokemon from flinching, becoming confused, and being affected by Intimidate, Vex, and Fearsome.",
+    "changes": "New: Prevents Confusion, Intimidate, Vex, Fearsome."
+  },
+  "Iron Fist": {
+    "description": "Punching moves used by this Pokemon have their power raised by 30%.",
+    "changes": "Power Boost %: 20 → 30%"
+  },
+  "Leaf Guard": {
+    "description": "If there is harsh sunlight, this Pokemon is prevented from being afflicted by non-volatile status conditions and Yawn.\n\nAt the end of each turn, if there is harsh sunlight, this Pokemon cures themselves of any non-volatile status conditions.",
+    "changes": "New: Cures non-volatile status conditions at the end of the turn if there is harsh sunlight."
+  },
+  "Limber": {
+    "description": "Prevents this Pokemon from being paralyzed or having their speed lowered.",
+    "changes": "New: Speed can't be lowered."
+  },
+  "Mega Launcher": {
+    "description": "Aura, Ball, Bomb, and Pulse moves used by this Pokemon have their power raised by 30%.",
+    "changes": "Power Boost %: 50 → 30%\nLarger Move List"
+  },
+  "Mold Breaker": {
+    "description": "When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",
+    "changes": "New: Now ignores additional abilities."
+  },
+  "Overgrow": {
+    "description": "Raises the power of this Pokemon's Grass-type moves by 20%. If their HP is below 33%, instead raise the power of their Grass-type moves by 50%.",
+    "changes": "New: Passive 20% boost to Grass moves."
+  },
+  "Parental Bond": {
+    "description": "When this Pokemon uses a damaging move, it strikes a second time for 25% damage. Does not affect status, multi-strike, self-KO, or spread moves in doubles.",
+    "changes": "Second Move Power %: 50 → 25%"
+  },
+  "Pixilate": {
+    "description": "All Normal-type moves used by this Pokemon become Fairy-type and deal 20% more damage.",
+    "changes": "Power Boost %: 30 → 20%"
+  },
+  "Poison Point": {
+    "description": "When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes poisoned.",
+    "changes": "Poison %: 30 → 100%"
+  },
+  "Protean": {
+    "description": "The first time this Pokemon uses a move, their type changes to the chosen move's type.\n\nIf the user is mono-typed and already the expected type, this ability won't trigger.",
+    "changes": "New: Only activates once per switch in."
+  },
+  "Rain Dish": {
+    "description": "At the end of each turn, if there is rain, this Pokemon restores 12.5% of their maximum HP.",
+    "changes": "Heal %: 6.25 → 12.5%"
+  },
+  "Rattled": {
+    "description": "When this Pokemon is hit by super effective damage, or affected by Intimidate, Vex, or Fearsome, their Speed is raised by 2 stages.",
+    "changes": "Reworked"
+  },
+  "Refrigerate": {
+    "description": "All Normal-type moves used by this Pokemon become Ice-type and deal 20% more damage.",
+    "changes": "Power Boost %: 30 → 20%"
+  },
+  "Regenerator": {
+    "description": "When this Pokemon switches out, they restore 20% of their maximum HP.",
+    "changes": "Heal %: 33 → 20%"
+  },
+  "Sand Force": {
+    "description": "If there is a sandstorm, the power of this Pokemon's Ground-, Rock-, and Steel-type moves are raised by 50%.\n\nGrants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",
+    "changes": "Power Boost %: 30 → 50%"
+  },
+  "Sand Veil": {
+    "description": "If there is a sandstorm, this Pokemon's Defense and Special Defense are raised by 25%.\n\nGrants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",
+    "changes": "Reworked"
+  },
+  "Shed Skin": {
+    "description": "When this Pokemon is afflicted by a non-volatile status condition, they will cure themselves of it after 2 turns.",
+    "changes": "Reworked"
+  },
+  "Skill Link": {
+    "description": "Multi-strike moves used by this Pokemon that hit 2 to 5 times will strike either 4 or 5 times.\n\nThere is a 67% chance of the move striking 5 times, and a 33% chance of the move striking 4 times.",
+    "changes": "Hit Count: 5 → 4 or 5"
+  },
+  "Slow Start": {
+    "description": "For the first 3 turns that this Pokemon is in battle, their Attack and Speed are halved.",
+    "changes": "Turns to Remove: 5 → 3"
+  },
+  "Snow Cloak": {
+    "description": "If there is hail, this Pokemon's Defense and Special Defense are raised by 25%.\n\nGrants immunity to damage caused by hail, if this Pokemon would otherwise take damage.",
+    "changes": "Reworked"
+  },
+  "Snow Warning": {
+    "description": "When this Pokemon enters battle, they summon hail for 5 turns.\n\nGrants immunity to damage caused by hail, if this Pokemon would otherwise take damage.",
+    "changes": "New: Grants immunity to hail damage."
+  },
+  "Solar Power": {
+    "description": "If there is harsh sunlight, this Pokemon's Special Attack is raised by 50%.",
+    "changes": "Removed: Lose HP at the end of every turn if in harsh sunlight."
+  },
+  "Static": {
+    "description": "When this Pokemon is hit by a move that makes contact, the attacking Pokemon becomes paralyzed.",
+    "changes": "Paralyze %: 30 → 100%\nRemoved: No longer has an out of combat effect."
+  },
+  "Strong Jaw": {
+    "description": "Biting moves used by this Pokemon have their power raised by 30%.",
+    "changes": "Power Boost %: 50 → 30%\nLarger Move List"
+  },
+  "Swarm": {
+    "description": "Raises the power of this Pokemon's Bug-type moves by 20%. If their HP is below 33%, instead raise the power of their Bug-type moves by 50%.",
+    "changes": "New: Passive 20% boost to Bug moves."
+  },
+  "Synchronize": {
+    "description": "When this Pokemon is burned, fatigued, paralyzed, or poisoned by an opposing Pokemon, the attacking Pokemon is also afflicted by the same status condition.\n\nHas a 50% chance to cause Pokemon found in wild encounters to share the same nature as this Pokemon.",
+    "changes": "New: Now includes Fatigue."
+  },
+  "Torrent": {
+    "description": "Raises the power of this Pokemon's Water-type moves by 20%. If their HP is below 33%, instead raise the power of their Water-type moves by 50%.",
+    "changes": "New: Passive 20% boost to Water moves."
+  },
+  "Tough Claws": {
+    "description": "Moves used by this Pokemon that make contact have their power raised by 20%.",
+    "changes": "Power Boost %: 30 → 20%"
+  },
+  "Anger Shell": {
+    "description": "When this Pokemon falls below 50% HP, their Attack, Special Attack, and Speed are raised by 1 stage and their Defense and Special Defense are lowered by 1 stage.",
+    "changes": "N/A"
+  },
+  "Berserk": {
+    "description": "When this Pokemon falls below 50% HP, their Special Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Corrosion": {
+    "description": "This Pokemon can poison Poison- and Steel-type Pokemon.\n\nWhen this Pokemon uses a Poison-type damaging move on an opposing Steel-type Pokemon, the damage dealt becomes super effective.",
+    "changes": "New: Poison damage deals supereffective damage to Steel-type Pokemon."
+  },
+  "Electric Surge": {
+    "description": "When this Pokemon enters battle, they summon Electric Terrain for 5 turns.",
+    "changes": "N/A"
+  },
+  "Galvanize": {
+    "description": "All Normal-type moves used by this Pokemon become Electric-type and deal 20% more damage.",
+    "changes": "N/A"
+  },
+  "Grassy Surge": {
+    "description": "When this Pokemon enters battle, they summon Grassy Terrain for 5 turns.",
+    "changes": "N/A"
+  },
+  "Merciless": {
+    "description": "When this Pokemon uses a damaging move against an opposing Pokemon that is poisoned, the attack becomes a critical hit.",
+    "changes": "N/A"
+  },
+  "Misty Surge": {
+    "description": "When this Pokemon enters battle, they summon Misty Terrain for 5 turns.",
+    "changes": "N/A"
+  },
+  "Psychic Surge": {
+    "description": "When this Pokemon enters battle, they summon Psychic Terrain for 5 turns.",
+    "changes": "N/A"
+  },
+  "Sharpness": {
+    "description": "Slicing and Drilling moves used by this Pokemon have their power raised by 20%.",
+    "changes": "Power Boost %: 50 → 20%\nLarger Move List"
+  },
+  "Slush Rush": {
+    "description": "If there is hail, this Pokemon's Speed is doubled.\n\nGrants immunity to damage caused by a hail, if this Pokemon would otherwise take damage.",
+    "changes": "New: Grants immunity to hail damage."
+  },
+  "Stamina": {
+    "description": "When this Pokemon takes damage, their Defense is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Surge Surfer": {
+    "description": "If terrain is present, this Pokemon's speed is doubled.\n\nIf this Pokemon is Flying-type or otherwise floating, the effects of terrains will still affect them.",
+    "changes": "New: Boost is applied on all terrains.\nNew: Flying-type and floating Pokemon are affected by terrains."
+  },
+  "Water Bubble": {
+    "description": "Raises the power of this Pokemon's Water-type moves by 30%.\n\nWhen this Pokemon takes damage from Fire-type moves, the damage taken is reduced by 50%.\n\nPrevents this Pokemon from being burned.",
+    "changes": "Power Boost %: 100 → 30%"
+  },
+  "Amplifier": {
+    "description": "Sound moves used by this Pokemon have their power raised by 30%.\n\nWhen this Pokemon takes damage from sound moves, the damage taken is reduced by 50%.",
+    "changes": "Renamed: Punk Rock\nLarger Move List"
+  },
+  "Cheerleader": {
+    "description": "Raises the power of this Pokemon and their allies' moves by 20%.",
+    "changes": "Renamed: Power Spot\nReworked"
+  },
+  "Evaporation": {
+    "description": "All Water-type attacks target this Pokemon.\n\nGrants immunity to Water-type moves.\n\nWhen this Pokemon is hit by an Water-type move, their Special Attack is raised by 1 stage.",
+    "changes": "Duplicate: Storm Drain"
+  },
+  "Force of Will": {
+    "description": "When this Pokemon uses a damaging move, it strikes a second time for 25% damage. Does not affect status, multi-strike, self-KO, or spread moves in doubles.",
+    "changes": "Duplicate: Parental Bond\nSecond Move Power %: 50 → 25%"
+  },
+  "Fur Coat": {
+    "description": "When this Pokemon is hit by a damaging move with a secondary effect, they will be unaffected by the secondary effect.",
+    "changes": "Duplicate: Shield Dust"
+  },
+  "Mastery": {
+    "description": "Raises this Pokemon's STAB modifier to 1.8x instead of 1.5x.",
+    "changes": "Renamed: Adaptability\nSTAB Bonus: 2x → 1.8x"
+  },
+  "Mystic Shroud": {
+    "description": "If this Pokemon is at full HP, they take 50% less damage.",
+    "changes": "Duplicate: Multiscale"
+  },
+  "Triangulation": {
+    "description": "Raises this Pokemon's accuracy by 30%.\n\nIncreases the chance of wild Pokemon holding an item.",
+    "changes": "Duplicate: Compound Eyes"
+  },
+  "Vigilance": {
+    "description": "Grants immunity to moves with increased priority that target this Pokemon or its allies.",
+    "changes": "Renamed: Dazzling/Queenly Majesty"
+  },
+  "Backlash": {
+    "description": "When this Pokemon is hit by a damaging move, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",
+    "changes": "New"
+  },
+  "Channel": {
+    "description": "If this Pokemon is afflicted by a non-volatile status condition, their Special Attack is raised by 50%.\n\nThis Pokemon does not lose Special Attack due to being fatigued.",
+    "changes": "New"
+  },
+  "Enervate": {
+    "description": "When this Pokemon is hit by a damaging move that does not make contact, the attacking Pokemon becomes fatigued.",
+    "changes": "New"
+  },
+  "Essence Drain": {
+    "description": "At the end of each turn, this Pokemon heals for 4% of their maximum HP.\n\nAt the end of each turn, opposing Pokemon lose 4% of their maximum HP.",
+    "changes": "New"
+  },
+  "Fearsome": {
+    "description": "When this Pokemon enters the battle, they lower the Speed of all opposing Pokemon by 1 stage.",
+    "changes": "New"
+  },
+  "Kingfisher": {
+    "description": "When attacking a Water-type Pokemon, this Pokemon's Attack and Special Attack are raised by 50%.",
+    "changes": "New"
+  },
+  "Lockdown": {
+    "description": "When this Pokemon uses a move that makes contact, there is a 30% chance that the opposing Pokemon becomes trapped.",
+    "changes": "New"
+  },
+  "Magma Splash": {
+    "description": "When this Pokemon is hit by a damaging move, the attacking Pokemon takes damage equal to 6.25% of their maximum HP and has a 30% chance of becoming burned.",
+    "changes": "New"
+  },
+  "Spirit Siphon": {
+    "description": "When this Pokemon uses a damaging move, there is a 30% chance for the opposing Pokemon's Special Attack to be lowered by 1 stage.",
+    "changes": "New"
+  },
+  "Steel Toe": {
+    "description": "Kicking moves used by this Pokemon have their power raised by 20%.",
+    "changes": "New"
+  },
+  "Tectonic": {
+    "description": "Raises the power of this Pokemon's Ground-type moves by 20%.\n\nWhen this Pokemon takes damage from Ground-type moves, the damage taken is reduced by 50%.",
+    "changes": "New"
+  },
+  "Twilight Surge": {
+    "description": "When this Pokemon enters battle, they summon Twilight Terrain for 5 turns.",
+    "changes": "New"
+  },
+  "Venom Ejection": {
+    "description": "When this Pokemon uses a damaging move, there is a 30% chance that the opposing Pokemon becomes poisoned.",
+    "changes": "New"
+  },
+  "Vex": {
+    "description": "When this Pokemon enters the battle, they lower the Special Attack of all opposing Pokemon by 1 stage.",
+    "changes": "New"
+  },
+  "Wyvernize": {
+    "description": "All Normal-type moves used by this Pokemon become Dragon-type and deal 20% more damage.",
+    "changes": "New"
+  },
+  "Aftermath": {
+    "description": "If this Pokemon faints due to damage from a contact move, the attacking Pokemon takes 25% of their maximum HP in damage.",
+    "changes": "N/A"
+  },
+  "Air Lock": {
+    "description": "Negates the effects of weather.",
+    "changes": "N/A"
+  },
+  "Analytic": {
+    "description": "If this Pokemon moves last, the power of their moves is raised by 30%.",
+    "changes": "N/A"
+  },
+  "Arena Trap": {
+    "description": "Prevents opposing Pokemon from switching out.\n\nIncreases the chance of encountering wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Bad Dreams": {
+    "description": "At the end of each turn, opposing Pokemon that are sleeping lose 12.5% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Battle Armor": {
+    "description": "Prevents this Pokemon from being critically hit.",
+    "changes": "N/A"
+  },
+  "Cheek Pouch": {
+    "description": "After this Pokemon consumes a berry, they restore 33% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Chlorophyll": {
+    "description": "If there is harsh sunlight, this Pokemon's Speed is doubled.",
+    "changes": "N/A"
+  },
+  "Clear Body": {
+    "description": "Prevents this Pokemon's stats from being lowered by opposing Pokemon.",
+    "changes": "N/A"
+  },
+  "Cloud Nine": {
+    "description": "Negates the effects of weather.",
+    "changes": "N/A"
+  },
+  "Competitive": {
+    "description": "Raises this Pokemon's Special Attack by 2 stages whenever one or more of their stats is lowered by the opposing Pokemon.",
+    "changes": "N/A"
+  },
+  "Compound Eyes": {
+    "description": "Raises this Pokemon's accuracy by 30%.\n\nIncreases the chance of wild Pokemon holding an item.",
+    "changes": "N/A"
+  },
+  "Dark Aura": {
+    "description": "Raises the power of all Dark-type moves in battle by 33%.",
+    "changes": "N/A"
+  },
+  "Defiant": {
+    "description": "Raises this Pokemon's Attack by 2 stages whenever one or more of their stats is lowered by the opposing Pokemon.",
+    "changes": "N/A"
+  },
+  "Download": {
+    "description": "When this Pokemon enters battle, they raise either their Attack or Special Attack by 1 stage based on the opposing Pokemon's lowest defensive stat.",
+    "changes": "N/A"
+  },
+  "Drizzle": {
+    "description": "When this Pokemon enters battle, they summon rain for 5 turns.",
+    "changes": "N/A"
+  },
+  "Drought": {
+    "description": "When this Pokemon enters battle, they summon harsh sunlight for 5 turns.",
+    "changes": "N/A"
+  },
+  "Dry Skin": {
+    "description": "Grants immunity to Water-type moves.\n\nWhen this Pokemon is hit by a Water-type move, they restore 25% of their maximum HP. At the end of each turn, if there is rain, this Pokemon restores 12.5% of their maximum HP.\n\nWhen this Pokemon is hit by a Fire type attack, the attack deals 25% more damage. At the end of each turn, if there is harsh sunlight, this Pokemon loses 12.5% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Early Bird": {
+    "description": "Reduces the amount of time this Pokemon spends asleep by 50%, rounding down.",
+    "changes": "N/A"
+  },
+  "Fairy Aura": {
+    "description": "Raises the power of all Fairy-type moves in battle by 33%.",
+    "changes": "N/A"
+  },
+  "Filter": {
+    "description": "When this Pokemon is hit by a super effective move, the damage taken is reduced by 25%.",
+    "changes": "N/A"
+  },
+  "Flash Fire": {
+    "description": "Grants immunity to Fire-type moves.\n\nWhen this Pokemon is hit by a Fire-type move, the power of their Fire-type moves is increased by 50%.",
+    "changes": "N/A"
+  },
+  "Flower Veil": {
+    "description": "Prevents friendly Grass-type Pokemon's stats from being lowered by opposing Pokemon.\n\nPrevents friendly Grass-type Pokemon from being afflicted by non-volatile status conditions and Yawn.",
+    "changes": "N/A"
+  },
+  "Gooey": {
+    "description": "When this Pokemon is hit by a move that makes contact, the Speed of the attacking Pokemon is decreased by 1 stage.",
+    "changes": "N/A"
+  },
+  "Guts": {
+    "description": "If this Pokemon is afflicted by a non-volatile status condition, their Attack is raised by 50%.\n\nThis Pokemon does not lose Attack due to being burned.",
+    "changes": "N/A"
+  },
+  "Harvest": {
+    "description": "At the end of each turn, if this Pokemon has consumed a berry, there is a 50% chance (100% in harsh sunlight) of that berry being restored.",
+    "changes": "N/A"
+  },
+  "Heatproof": {
+    "description": "When this Pokemon takes damage from Fire-type moves or burn, the damage taken is reduced by 50%.",
+    "changes": "N/A"
+  },
+  "Illusion": {
+    "description": "This Pokemon appears as the last Pokemon in the party to the opponent.",
+    "changes": "N/A"
+  },
+  "Imposter": {
+    "description": "This Pokemon transforms into the opponent when it switches in.",
+    "changes": "N/A"
+  },
+  "Infiltrator": {
+    "description": "This Pokemon bypasses the opposing Pokemon's Light Screen, Reflect, Mist, Safeguard, and Substitute effects.",
+    "changes": "N/A"
+  },
+  "Insomnia": {
+    "description": "Prevents this Pokemon from falling asleep.",
+    "changes": "N/A"
+  },
+  "Intimidate": {
+    "description": "When this Pokemon enters the battle, they lower the Attack of all opposing Pokemon by 1 stage.\n\nDecreases the chance of encountering wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Iron Barbs": {
+    "description": "When this Pokemon is hit by a move that makes contact, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Levitate": {
+    "description": "Grants immunity to Ground-type moves.",
+    "changes": "N/A"
+  },
+  "Lightning Rod": {
+    "description": "All Electric-type attacks target this Pokemon.\n\nGrants immunity to Electric-type moves.\n\nWhen this Pokemon is hit by an Electric-type move, their Special Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Magic Bounce": {
+    "description": "When this Pokemon is targeted by a status move, it may bounce it back to the attacking Pokemon.",
+    "changes": "N/A"
+  },
+  "Magic Guard": {
+    "description": "Prevents this Pokemon from taking indirect damage.",
+    "changes": "N/A"
+  },
+  "Magician": {
+    "description": "When this Pokemon hits an opposing Pokemon with a damaging move, and if this Pokemon is not holding an item, they steal the held item of the target.",
+    "changes": "N/A"
+  },
+  "Marvel Scale": {
+    "description": "If this Pokemon is afflicted by a non-volatile status condition, their Defense is raised by 50%.",
+    "changes": "N/A"
+  },
+  "Motor Drive": {
+    "description": "Grants immunity to Electric-type moves.\n\nWhen this Pokemon is hit by an Electric-type move, their Speed is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Moxie": {
+    "description": "When this Pokemon causes another Pokemon to faint with a damaging move, their Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Multiscale": {
+    "description": "If this Pokemon is at full HP, they take 50% less damage.",
+    "changes": "N/A"
+  },
+  "Multitype": {
+    "description": "Unique to Arceus.\n\nThis Pokemon's type changes depending on their held plate. Prevents item loss.",
+    "changes": "N/A"
+  },
+  "Natural Cure": {
+    "description": "When this Pokemon switches out, they are cured of any status conditions they may have.",
+    "changes": "N/A"
+  },
+  "No Guard": {
+    "description": "All moves used by or against this Pokemon cannot miss.",
+    "changes": "N/A"
+  },
+  "Poison Heal": {
+    "description": "At the end of each turn, if this Pokemon is poisoned, they restore 12.5% of their maximum HP instead of taking damage.",
+    "changes": "N/A"
+  },
+  "Poison Touch": {
+    "description": "When this Pokemon uses a move that makes contact, there is a 30% chance that the opposing Pokemon becomes poisoned.",
+    "changes": "N/A"
+  },
+  "Prankster": {
+    "description": "Status moves used by this Pokemon have their priority increased by 1.",
+    "changes": "N/A"
+  },
+  "Quick Feet": {
+    "description": "If this Pokemon is afflicted by a non-volatile status condition, their Speed is raised by 50%.\n\nThis Pokemon does not lose Speed due to being paralyzed.",
+    "changes": "N/A"
+  },
+  "Reckless": {
+    "description": "Moves used by this Pokemon that have recoil or crash damage have their power raised by 20%.",
+    "changes": "N/A"
+  },
+  "Rock Head": {
+    "description": "When this Pokemon uses a move that has recoil, they take no recoil damage.",
+    "changes": "N/A"
+  },
+  "Rough Skin": {
+    "description": "When this Pokemon is hit by a move that makes contact, the attacking Pokemon takes damage equal to 12.5% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Sand Rush": {
+    "description": "If there is a sandstorm, this Pokemon's Speed is doubled.\n\nGrants immunity to damage caused by a sandstorm, if this Pokemon would otherwise take damage.",
+    "changes": "N/A"
+  },
+  "Sand Stream": {
+    "description": "When this Pokemon enters battle, they summon a sandstorm for 5 turns.",
+    "changes": "N/A"
+  },
+  "Sap Sipper": {
+    "description": "Grants immunity to Grass-type moves.\n\nWhen this Pokemon is hit by a Grass-type move, their Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Scrappy": {
+    "description": "This Pokemon can hit Ghost-types with damage dealing Normal- and Fighting-type moves.",
+    "changes": "N/A"
+  },
+  "Serene Grace": {
+    "description": "Moves used by this Pokemon have their secondary effect chance doubled.",
+    "changes": "N/A"
+  },
+  "Shadow Tag": {
+    "description": "Prevents opposing Pokemon from switching out.",
+    "changes": "N/A"
+  },
+  "Sheer Force": {
+    "description": "Moves used by this Pokemon with secondary effects have their power raised by 30%, but the secondary effects are removed.",
+    "changes": "N/A"
+  },
+  "Shell Armor": {
+    "description": "Prevents this Pokemon from being critically hit.",
+    "changes": "N/A"
+  },
+  "Shield Dust": {
+    "description": "When this Pokemon is hit by a damaging move with a secondary effect, they will be unaffected by the secondary effect.",
+    "changes": "N/A"
+  },
+  "Solid Rock": {
+    "description": "When this Pokemon is hit by a super effective move, the damage taken is reduced by 25%.",
+    "changes": "N/A"
+  },
+  "Speed Boost": {
+    "description": "At the end of each turn, this Pokemon's Speed is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Stance Change": {
+    "description": "Unique to Aegislash.\n\nIf this Pokemon uses a damaging move, they change to Blade Forme.\n\nIf this Pokemon uses King's Shield, they change to Shield Forme.",
+    "changes": "N/A"
+  },
+  "Stench": {
+    "description": "Moves used by this Pokemon that do not have a chance to flinch gain a 10% chance to flinch in addition to their normal effects.\n\nDecreases the chance of encountering wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Storm Drain": {
+    "description": "All Water-type attacks target this Pokemon.\n\nGrants immunity to Water-type moves.\n\nWhen this Pokemon is hit by an Water-type move, their Special Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Sturdy": {
+    "description": "If this Pokemon has full HP and is hit by a move that would cause them to faint, they will instead survive with 1 HP.",
+    "changes": "N/A"
+  },
+  "Super Luck": {
+    "description": "Moves used by this Pokemon have their critical hit ratio raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Sweet Veil": {
+    "description": "Prevents this Pokemon and it's allies from falling asleep.",
+    "changes": "N/A"
+  },
+  "Swift Swim": {
+    "description": "If there is rain, this Pokemon's Speed is doubled.",
+    "changes": "N/A"
+  },
+  "Technician": {
+    "description": "Moves used by this Pokemon with a base power of 60 or less have their power raised by 50%.",
+    "changes": "N/A"
+  },
+  "Telepathy": {
+    "description": "When an ally uses a move that would damage this Pokemon, they instead take no damage.",
+    "changes": "N/A"
+  },
+  "Teravolt": {
+    "description": "When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",
+    "changes": "N/A"
+  },
+  "Thick Fat": {
+    "description": "When this Pokemon takes damage from Fire- or Ice-type moves, the damage taken is reduced by 50%.",
+    "changes": "N/A"
+  },
+  "Tinted Lens": {
+    "description": "When this Pokemon uses a damaging move that is not very effective, its damage is doubled.",
+    "changes": "N/A"
+  },
+  "Trace": {
+    "description": "When this Pokemon enters battle, they copy a random opposing Pokemon's ability, replacing Trace.",
+    "changes": "N/A"
+  },
+  "Truant": {
+    "description": "Every second turn, this Pokemon becomes unable to use a move.",
+    "changes": "N/A"
+  },
+  "Turboblaze": {
+    "description": "When this Pokemon uses a move, the effects of all Pokemon's ignorable abilities are ignored for the execution of that move.",
+    "changes": "N/A"
+  },
+  "Unaware": {
+    "description": "When this Pokemon uses a damaging move or is hit by a damaging move, the other Pokemon's stat stages are ignored during damage and accuracy calculation.",
+    "changes": "N/A"
+  },
+  "Unburden": {
+    "description": "If this Pokemon has used or lost their held item, their Speed is doubled.",
+    "changes": "N/A"
+  },
+  "Unnerve": {
+    "description": "Prevents opposing Pokemon from consuming any held Berries.",
+    "changes": "N/A"
+  },
+  "Vital Spirit": {
+    "description": "Prevents this Pokemon from falling asleep.\n\nIncreases the chance of encountering higher level wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Volt Absorb": {
+    "description": "Grants immunity to Electric-type moves.\n\nWhen this Pokemon is hit by a Electric-type move, they restore 25% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "Water Absorb": {
+    "description": "Grants immunity to Water-type moves.\n\nWhen this Pokemon is hit by a Water-type move, they restore 25% of their maximum HP.",
+    "changes": "N/A"
+  },
+  "White Smoke": {
+    "description": "Prevents this Pokemon's stats from being lowered by opposing Pokemon.\n\nDecreases the chance of encountering wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Wonder Guard": {
+    "description": "Prevents this Pokemon from being damaged by moves that are not super effective.",
+    "changes": "N/A"
+  },
+  "Anger Point": {
+    "description": "If this Pokemon is critically hit, their Attack is raised to the maximum (+6 stages).",
+    "changes": "N/A"
+  },
+  "Anticipation": {
+    "description": "Alerts this Pokemon of certain dangerous moves.",
+    "changes": "N/A"
+  },
+  "Aroma Veil": {
+    "description": "Protects allies from Taunt, Torment, Encore, Disable, Cursed Body, Heal Block, and infatuation.",
+    "changes": "N/A"
+  },
+  "Aura Break": {
+    "description": "Reverses the effects of Dark Aura and Fairy Aura.",
+    "changes": "N/A"
+  },
+  "Big Pecks": {
+    "description": "Prevents this Pokemon's Defense from being lowered by opposing Pokemon.",
+    "changes": "N/A"
+  },
+  "Bulletproof": {
+    "description": "This Pokemon is unaffected by Ball and Bomb moves.",
+    "changes": "N/A"
+  },
+  "Cute Charm": {
+    "description": "Can infatuate Pokemon of the opposite gender when struck.\\n\\nIncreases the chance of encountering opposite-gendered wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Damp": {
+    "description": "Prevents the use of the moves Self-Destruct and Explosion.",
+    "changes": "N/A"
+  },
+  "Defeatist": {
+    "description": "If this Pokemon falls below 50% HP, their Attack and Special Attack are halved.",
+    "changes": "N/A"
+  },
+  "Flare Boost": {
+    "description": "If this Pokemon is burned, their Special Attack is raised by 50%.",
+    "changes": "N/A"
+  },
+  "Forecast": {
+    "description": "Changes type according to weather.",
+    "changes": "N/A"
+  },
+  "Forewarn": {
+    "description": "Informs the player which of the opponent's moves has the highest base power.",
+    "changes": "N/A"
+  },
+  "Friend Guard": {
+    "description": "Reduces damage done from opposing Pokemon to other allies by 25%.",
+    "changes": "N/A"
+  },
+  "Frisk": {
+    "description": "Reveals the opposing Pokemon's item.",
+    "changes": "N/A"
+  },
+  "Healer": {
+    "description": "At the end of each turn, this Pokemon has a 30% chance of healing an ally's status condition.",
+    "changes": "N/A"
+  },
+  "Heavy Metal": {
+    "description": "This Pokemon's weight is doubled.",
+    "changes": "N/A"
+  },
+  "Honey Gather": {
+    "description": "Adds a chance of finding Honey after each battle.",
+    "changes": "N/A"
+  },
+  "Huge Power": {
+    "description": "Doubles this Pokemon's Attack.",
+    "changes": "N/A"
+  },
+  "Hyper Cutter": {
+    "description": "Prevents this Pokemon's Attack from being lowered by opposing Pokemon.",
+    "changes": "N/A"
+  },
+  "Immunity": {
+    "description": "Prevents this Pokemon from being poisoned.",
+    "changes": "N/A"
+  },
+  "Justified": {
+    "description": "When this Pokemon is hit by a damaging Dark-type move, their Attack is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Keen Eye": {
+    "description": "Prevents this Pokemon's accuracy from being lowered by opposing Pokemon.\\n\\nThis Pokemon ignores opposing Pokemon's evasion stages.\\n\\nDecreases the chance of encountering wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Klutz": {
+    "description": "Prevents the effects of held items on this Pokemon from applying.",
+    "changes": "N/A"
+  },
+  "Light Metal": {
+    "description": "This Pokemon's weight is halved.",
+    "changes": "N/A"
+  },
+  "Liquid Ooze": {
+    "description": "When this Pokemon is hit by a draining move, the attacker takes damage instead of healing.",
+    "changes": "N/A"
+  },
+  "Magma Armor": {
+    "description": "Cannot be frozen.\\n\\nHalves the amount of steps required to hatch Eggs.",
+    "changes": "N/A"
+  },
+  "Magnet Pull": {
+    "description": "Prevents opposing Steel-type Pokemon from switching.\\n\\nIncreases the chance of encountering Steel-type wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Minus": {
+    "description": "If allied with a Pokemon with Plus or Minus, its Special Attack increases by 50%.",
+    "changes": "N/A"
+  },
+  "Moody": {
+    "description": "At the end of each turn, this Pokemon randomly raises one stat by 2 stages and lowers another by 1 stage.",
+    "changes": "N/A"
+  },
+  "Mummy": {
+    "description": "When this Pokemon is hit by a contact move, the attacking Pokemon's ability is changed to Mummy.",
+    "changes": "N/A"
+  },
+  "Normalize": {
+    "description": "All moves used by this Pokemon become Normal-type.",
+    "changes": "N/A"
+  },
+  "Oblivious": {
+    "description": "Grants immunity to infatuation, Captivate, and Taunt.",
+    "changes": "N/A"
+  },
+  "Overcoat": {
+    "description": "Grants immunity to powder and spore moves, as well as a damage caused by hail and sandstorm.",
+    "changes": "N/A"
+  },
+  "Own Tempo": {
+    "description": "Prevents this Pokemon from being confused.",
+    "changes": "N/A"
+  },
+  "Pickpocket": {
+    "description": "When this Pokemon hits an opposing Pokemon with a contact move, and if this Pokemon is not holding an item, they steal the held item of the target.",
+    "changes": "N/A"
+  },
+  "Pickup": {
+    "description": "At the end of each turn, if this Pokemon is not holding an item, they pick up the last item consumed by another Pokemon.\\n\\nAdds a chance of finding an item after each battle.",
+    "changes": "N/A"
+  },
+  "Plus": {
+    "description": "If allied with a Pokemon with Plus or Minus, its Special Attack increases by 50%.",
+    "changes": "N/A"
+  },
+  "Pressure": {
+    "description": "When an opposing Pokemon uses a move that targets this Pokemon, that move loses 1 extra PP.\\n\\nIncreases the chance of encountering higher level wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Pure Power": {
+    "description": "Doubles this Pokemon's Attack.",
+    "changes": "N/A"
+  },
+  "Rivalry": {
+    "description": "When this Pokemon uses a move, if the target has the same gender, the move's power is raised by 25%.\\n\\nWhen this Pokemon uses a move, if the target has the opposite gender, the move's power is lowered by 25%.\\n\\nHas no effect when interacting with a Genderless Pokemon.",
+    "changes": "N/A"
+  },
+  "Run Away": {
+    "description": "Increases the chance of successfully escaping battle with a wild Pokemon.",
+    "changes": "N/A"
+  },
+  "Simple": {
+    "description": "If this Pokemon's stat stages are changed, the number of stages changed is doubled.",
+    "changes": "N/A"
+  },
+  "Sniper": {
+    "description": "When this Pokemon critically hits a target, the damage is increased from 1.5x to 2.25x.",
+    "changes": "N/A"
+  },
+  "Soundproof": {
+    "description": "This Pokemon is unaffected by Sound moves.",
+    "changes": "N/A"
+  },
+  "Stall": {
+    "description": "This Pokemon always moves last in its priority bracket.",
+    "changes": "N/A"
+  },
+  "Steadfast": {
+    "description": "When this Pokemon is flinched, their Speed is raised by 1 stage.",
+    "changes": "N/A"
+  },
+  "Sticky Hold": {
+    "description": "This Pokemon's item cannot be removed.\\n\\nIncreases the chance of encountering wild Pokemon while fishing.",
+    "changes": "N/A"
+  },
+  "Suction Cups": {
+    "description": "This Pokemon cannot be forced to switch out.\\n\\nIncreases chance of encountering wild Pokemon while fishing.",
+    "changes": "N/A"
+  },
+  "Symbiosis": {
+    "description": "This Pokemon immediately passes its item to an ally after their item is consumed.",
+    "changes": "N/A"
+  },
+  "Tangled Feet": {
+    "description": "If this Pokemon is confused, this Pokemon's Evasion is doubled.",
+    "changes": "N/A"
+  },
+  "Toxic Boost": {
+    "description": "If this Pokemon is poisoned, the power of their physical moves is raised by 50%.",
+    "changes": "N/A"
+  },
+  "Victory Star": {
+    "description": "Raises the accuracy of this Pokemon and their allies by 10%.",
+    "changes": "N/A"
+  },
+  "Water Veil": {
+    "description": "Prevents this Pokemon from being burned.",
+    "changes": "N/A"
+  },
+  "Weak Armor": {
+    "description": "When this Pokemon is hit by a physical move, their Speed is raised by 1 stage and their Defense by lowered 1 stage.",
+    "changes": "N/A"
+  },
+  "Wonder Skin": {
+    "description": "Status moves used against this Pokemon have their accuracy lowered by 50%.",
+    "changes": "N/A"
+  },
+  "Zen Mode": {
+    "description": "Unique to Darmanitan.\\n\\nAt the end of each turn, if this Pokemon is below 50% HP, it transforms into Zen Mode.",
+    "changes": "N/A"
+  }
+}

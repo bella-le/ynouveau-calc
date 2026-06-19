@@ -1,0 +1,6870 @@
+{
+  "First Impression": {
+    "section": "Gen 7+ Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Mind Reader"
+  },
+  "Pounce": {
+    "section": "Gen 7+ Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Sweet Scent"
+  },
+  "Silk Trap": {
+    "section": "Gen 7+ Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": "Electrify"
+  },
+  "Obstruct": {
+    "section": "Gen 7+ Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "Def Stages: -2 → -1",
+    "replaces": "Conversion"
+  },
+  "Breaking Swipe": {
+    "section": "Gen 7+ Moves",
+    "type": "Dragon",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Scratch"
+  },
+  "Zing Zap": {
+    "section": "Gen 7+ Moves",
+    "type": "Electric",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Double Team"
+  },
+  "Spirit Break": {
+    "section": "Gen 7+ Moves",
+    "type": "Fairy",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Sonic Boom"
+  },
+  "Body Press": {
+    "section": "Gen 7+ Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Flash"
+  },
+  "Bitter Blade": {
+    "section": "Gen 7+ Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Clamp"
+  },
+  "Burning Bulwark": {
+    "section": "Gen 7+ Moves",
+    "type": "Fire",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": "Conversion 2"
+  },
+  "Fire Lash": {
+    "section": "Gen 7+ Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Def Drop: 100 → 10%",
+    "replaces": "Withdraw"
+  },
+  "Dual Wingbeat": {
+    "section": "Gen 7+ Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "40",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Wing Attack"
+  },
+  "Solar Blade": {
+    "section": "Gen 7+ Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "125",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "125",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Minimize"
+  },
+  "Strength Sap": {
+    "section": "Gen 7+ Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Odor Sleuth"
+  },
+  "Trailblaze": {
+    "section": "Gen 7+ Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Stomp"
+  },
+  "Trop Kick": {
+    "section": "Gen 7+ Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Karate Chop"
+  },
+  "Headlong Rush": {
+    "section": "Gen 7+ Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": "Atk Stages: 0 → -1\nSpD Stages: -1 → 0",
+    "replaces": "Horn Attack"
+  },
+  "Scorching Sands": {
+    "section": "Gen 7+ Moves",
+    "type": "Ground",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Psywave"
+  },
+  "Ice Hammer": {
+    "section": "Gen 7+ Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Powder Snow"
+  },
+  "Baneful Bunker": {
+    "section": "Gen 7+ Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "New: Now only protects against Physical and Special moves.",
+    "replaces": "Magnetic Flux"
+  },
+  "Esper Wing": {
+    "section": "Gen 7+ Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Speed Raise: 100 → 20%",
+    "replaces": "Bind"
+  },
+  "Psychic Fangs": {
+    "section": "Gen 7+ Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Smokescreen"
+  },
+  "Psychic Terrain": {
+    "section": "Gen 7+ Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": "Mud Sport"
+  },
+  "Accelerock": {
+    "section": "Gen 7+ Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Rock Throw"
+  },
+  "Smart Strike": {
+    "section": "Gen 7+ Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": "Crush Claw"
+  },
+  "Steel Beam": {
+    "section": "Gen 7+ Moves",
+    "type": "Steel",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Double Slap"
+  },
+  "Aqua Cutter": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Dragon Rage"
+  },
+  "Aqua Step": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Lick"
+  },
+  "Chilling Water": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Water Gun"
+  },
+  "Flip Turn": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Kinesis"
+  },
+  "Life Dew": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": "Grudge"
+  },
+  "Wave Crash": {
+    "section": "Gen 7+ Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": "Pound"
+  },
+  "Scorching Swarm": {
+    "section": "Custom Moves",
+    "type": "Bug",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "90"
+    },
+    "misc": "Burn: 20%",
+    "replaces": "Fury Attack"
+  },
+  "Doom": {
+    "section": "Custom Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "100"
+    },
+    "misc": "No additional effect",
+    "replaces": "Hold Hands"
+  },
+  "Gloom": {
+    "section": "Custom Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "Speed Drop: 30%",
+    "replaces": "Celebrate"
+  },
+  "Twilight Terrain": {
+    "section": "Custom Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "Creates Twilight Terrain",
+    "replaces": "Water Sport"
+  },
+  "Vicious Beating": {
+    "section": "Custom Moves",
+    "type": "Dark",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": "Def Stages: -1\nSpD Stages: -1",
+    "replaces": "Hold Back"
+  },
+  "Weary Gaze": {
+    "section": "Custom Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "30",
+      "pow": "45",
+      "acc": "100"
+    },
+    "misc": "Fatigue: 20%",
+    "replaces": "Happy Hour"
+  },
+  "Bolt Kick": {
+    "section": "Custom Moves",
+    "type": "Electric",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": "Flinch: 10%",
+    "replaces": "Simple Beam"
+  },
+  "Tussle": {
+    "section": "Custom Moves",
+    "type": "Fairy",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": "Paralyze: 10%",
+    "replaces": "Vise Grip"
+  },
+  "Vacuum Burst": {
+    "section": "Custom Moves",
+    "type": "Fighting",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "SpA Raise: 10%",
+    "replaces": "Memento"
+  },
+  "Haunt": {
+    "section": "Custom Moves",
+    "type": "Ghost",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": "SpA Stages: -1\nSpD Stages: -1",
+    "replaces": "Flower Shield"
+  },
+  "Soul Cleave": {
+    "section": "Custom Moves",
+    "type": "Ghost",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "95",
+      "acc": "100"
+    },
+    "misc": "Fatigue: 10%",
+    "replaces": "Fairy Lock"
+  },
+  "Chroma Crash": {
+    "section": "Custom Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": "Changes type based on held plate. Only works with Eevee, not Eeveelutions.",
+    "replaces": "Present"
+  },
+  "Exhaust": {
+    "section": "Custom Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "Inflicts Fatigue.\n\nCan't miss if used by a Psychic-type.",
+    "replaces": "Sand Attack"
+  },
+  "Fate's Flourish": {
+    "section": "Custom Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": "Crit Stages: 1",
+    "replaces": "Rolling Kick"
+  },
+  "Psysmack": {
+    "section": "Custom Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "Fatigue: 30%",
+    "replaces": "Camouflage"
+  },
+  "Meteor": {
+    "section": "Custom Moves",
+    "type": "Rock",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "90"
+    },
+    "misc": "Burn: 30%\nTargets: All Adjacent",
+    "replaces": "Topsy-Turvy"
+  },
+  "Pebble Spray": {
+    "section": "Custom Moves",
+    "type": "Rock",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "30",
+      "pow": "40",
+      "acc": "-"
+    },
+    "misc": "Targets: All Adjacent Foes",
+    "replaces": "Rototiller"
+  },
+  "Disassemble": {
+    "section": "Custom Moves",
+    "type": "Steel",
+    "category": "Special",
+    "old": {
+      "pp": "0",
+      "pow": "0",
+      "acc": "0"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "95",
+      "acc": "100"
+    },
+    "misc": "Supereffective against Steel-types",
+    "replaces": "Role Play"
+  },
+  "Infestation": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fell Stinger": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "30",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fury Cutter": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Leech Life": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Megahorn": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Pin Missile": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "25",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Silver Wind": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "Removed: Omniboost\nDef & SpD Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Twineedle": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "25",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "35",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "U-turn": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "X-Scissor": {
+    "section": "Offensive Moves",
+    "type": "Bug",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": "Crit Stages: 0 → 1",
+    "replaces": null
+  },
+  "Dark Pulse": {
+    "section": "Offensive Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Night Daze": {
+    "section": "Offensive Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nFatigue: 0 → 30%",
+    "replaces": null
+  },
+  "Night Slash": {
+    "section": "Offensive Moves",
+    "type": "Dark",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Snarl": {
+    "section": "Offensive Moves",
+    "type": "Dark",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sucker Punch": {
+    "section": "Offensive Moves",
+    "type": "Dark",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Draco Meteor": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dragon Claw": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dragon Pulse": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": "Burn: 0 → 10%",
+    "replaces": null
+  },
+  "Dragon Rush": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "110",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dragon Tail": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "60",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dual Chop": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Roar of Time": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Spacial Rend": {
+    "section": "Offensive Moves",
+    "type": "Dragon",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Charge Beam": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": "SpA Raise: 70 → 100%",
+    "replaces": null
+  },
+  "Electroweb": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Nuzzle": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Parabolic Charge": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Thunder": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "110",
+      "acc": "70"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "85"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Thunder Fang": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "65",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Volt Switch": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Wild Charge": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": "Paralyze: 0 → 10%",
+    "replaces": null
+  },
+  "Zap Cannon": {
+    "section": "Offensive Moves",
+    "type": "Electric",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "50"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "85",
+      "acc": "75"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Disarming Voice": {
+    "section": "Offensive Moves",
+    "type": "Fairy",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Draining Kiss": {
+    "section": "Offensive Moves",
+    "type": "Fairy",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": "Heal: 75 → 50%",
+    "replaces": null
+  },
+  "Light of Ruin": {
+    "section": "Offensive Moves",
+    "type": "Fairy",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": "Recoil: 50 → 0%\nSpA Stages: 0 → -2",
+    "replaces": null
+  },
+  "Play Rough": {
+    "section": "Offensive Moves",
+    "type": "Fairy",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Arm Thrust": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "15",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "22",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Brick Break": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Circle Throw": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "60",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Cross Chop": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Flying Press": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Focus Blast": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "70"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "85"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hammer Arm": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Power-Up Punch": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Smash": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": "Def Drop: 50 → 100%",
+    "replaces": null
+  },
+  "Sky Uppercut": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "85",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Submission": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "80",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Triple Kick": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "10",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "95"
+    },
+    "misc": "Dmg Per Hit: 50 → 40 → 30",
+    "replaces": null
+  },
+  "Vital Throw": {
+    "section": "Offensive Moves",
+    "type": "Fighting",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "-"
+    },
+    "misc": "Priority: -1 → 0",
+    "replaces": null
+  },
+  "Blast Burn": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Blaze Kick": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fire Blast": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fire Fang": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "65",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fire Spin": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "35",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Heat Wave": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "95",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "95",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Inferno": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "50"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "90",
+      "acc": "75"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Magma Storm": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mystical Fire": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Overheat": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sacred Fire": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "V-create": {
+    "section": "Offensive Moves",
+    "type": "Fire",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "180",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "180",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Aeroblast": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Air Cutter": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Special",
+    "old": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "25",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Air Slash": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Bounce": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "85",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Chatter": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Drill Peck": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fly": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hurricane": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "110",
+      "acc": "70"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "85"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Peck": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "35",
+      "pow": "35",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "35",
+      "pow": "45",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sky Attack": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sky Drop": {
+    "section": "Offensive Moves",
+    "type": "Flying",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Astonish": {
+    "section": "Offensive Moves",
+    "type": "Ghost",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "30",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Ominous Wind": {
+    "section": "Offensive Moves",
+    "type": "Ghost",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "Removed: Omniboost\nDef & SpD Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Shadow Ball": {
+    "section": "Offensive Moves",
+    "type": "Ghost",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Shadow Claw": {
+    "section": "Offensive Moves",
+    "type": "Ghost",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Shadow Punch": {
+    "section": "Offensive Moves",
+    "type": "Ghost",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Absorb": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "25",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "25",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Bullet Seed": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "30",
+      "pow": "25",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Frenzy Plant": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "170",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Giga Drain": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Horn Leech": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Leaf Storm": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Leaf Tornado": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nFatigue: 0 → 30%",
+    "replaces": null
+  },
+  "Mega Drain": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Needle Arm": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Petal Blizzard": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Category: Physical → Special",
+    "replaces": null
+  },
+  "Power Whip": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Razor Leaf": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "55",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Seed Flare": {
+    "section": "Offensive Moves",
+    "type": "Grass",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": "SpD Stages: -2 → -1",
+    "replaces": null
+  },
+  "Bone Club": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": "Flinch: 10 → 20%",
+    "replaces": null
+  },
+  "Bone Rush": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Bonemerang": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "55",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dig": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Confuse: 0 → 20%",
+    "replaces": null
+  },
+  "Drill Run": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fissure": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "1",
+      "acc": "30"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": "New: Recharge",
+    "replaces": null
+  },
+  "Land's Wrath": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": "Targets: All Adjacent Foes → Adjacent Any",
+    "replaces": null
+  },
+  "Mud Bomb": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nSpeed Drop: 0 → 20%",
+    "replaces": null
+  },
+  "Mud Shot": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mud-Slap": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "30",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nSpD Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Sand Tomb": {
+    "section": "Offensive Moves",
+    "type": "Ground",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "35",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Blizzard": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "70"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "85"
+    },
+    "misc": "Freeze Replacement\nSpeed Drop: 10%",
+    "replaces": null
+  },
+  "Freeze-Dry": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": "Removed: Freeze",
+    "replaces": null
+  },
+  "Freeze Shock": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Frost Breath": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "60",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Glaciate": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Ice Beam": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Freeze Replacement\nSpeed Drop: 10%",
+    "replaces": null
+  },
+  "Ice Burn": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Ice Fang": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "65",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": "Freeze Replacement\nSpeed Drop: 10%",
+    "replaces": null
+  },
+  "Ice Punch": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": "Freeze Replacement\nSpeed Drop: 10%",
+    "replaces": null
+  },
+  "Icicle Crash": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Icicle Spear": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Physical",
+    "old": {
+      "pp": "30",
+      "pow": "25",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "22",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Icy Wind": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "55",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sheer Cold": {
+    "section": "Offensive Moves",
+    "type": "Ice",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "1",
+      "acc": "30"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": "New: Recharge",
+    "replaces": null
+  },
+  "Barrage": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "15",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Psychic\nCategory: Physical → Special",
+    "replaces": null
+  },
+  "Comet Punch": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "18",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": "Hit Count: 2-5 → 2\nAtk Raise: 0 → 5%\nAtk Stages: 0 → 1",
+    "replaces": null
+  },
+  "Constrict": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "35",
+      "pow": "10",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": "Speed Drop: 10 → 100%",
+    "replaces": null
+  },
+  "Covet": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Fairy",
+    "replaces": null
+  },
+  "Cut": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "30",
+      "pow": "50",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "-"
+    },
+    "misc": "Type: Normal → Grass\nCrit Stages: 0 → 1",
+    "replaces": null
+  },
+  "Dizzy Punch": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Confusion: 20 → 40%",
+    "replaces": null
+  },
+  "Double Hit": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "35",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "30",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Egg Bomb": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": "Type: Normal → Grass\nCategory: Physical → Special",
+    "replaces": null
+  },
+  "Explosion": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "250",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "250",
+      "acc": "100"
+    },
+    "misc": "New: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.",
+    "replaces": null
+  },
+  "Facade": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "New: Boosted by Fatigue",
+    "replaces": null
+  },
+  "Fake Out": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Feint": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "30",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Frustration": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "102",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fury Swipes": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "18",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Giga Impact": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "180",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Guillotine": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "1",
+      "acc": "30"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Steel\nNew: Recharge",
+    "replaces": null
+  },
+  "Hidden Power": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "New: Can be Fairy type.\nNew: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.",
+    "replaces": null
+  },
+  "Horn Drill": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "1",
+      "acc": "30"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "170",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Bug\nNew: Recharge",
+    "replaces": null
+  },
+  "Hyper Beam": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "180",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hyper Fang": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Flinch: 10 → 20%",
+    "replaces": null
+  },
+  "Mega Kick": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": "Atk Raise: 0 → 10%\nAtk Stages: 0 → 1",
+    "replaces": null
+  },
+  "Mega Punch": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "80",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Flinch: 0 → 20%",
+    "replaces": null
+  },
+  "Pay Day": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "New: No longer provides bonus money.",
+    "replaces": null
+  },
+  "Rage": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rapid Spin": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "40",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": "Speed Stages: 0 → 1",
+    "replaces": null
+  },
+  "Razor Wind": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Flying\nCrit Stages: 1 → 2",
+    "replaces": null
+  },
+  "Return": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "102",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Climb": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "90",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Rock",
+    "replaces": null
+  },
+  "Self-Destruct": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "200",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "200",
+      "acc": "100"
+    },
+    "misc": "New: Changes damage category to either Physical or Special depending on the attacking Pokemon's highest offensive stat.",
+    "replaces": null
+  },
+  "Skull Bash": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "130",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Fighting",
+    "replaces": null
+  },
+  "Slam": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "80",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "100",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Slash": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Snore": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Spike Cannon": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "22",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Water",
+    "replaces": null
+  },
+  "Strength": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Type: Normal → Rock\nAtk Drop: 0 → 20%",
+    "replaces": null
+  },
+  "Super Fang": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tackle": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "35",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "35",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tail Slap": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Take Down": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "90",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tri Attack": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Freeze Replacement\nFatigue: 6.66%",
+    "replaces": null
+  },
+  "Wrap": {
+    "section": "Offensive Moves",
+    "type": "Normal",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "15",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Acid": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "30",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "30",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Acid Spray": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": "SpD Stages: -2 → -1",
+    "replaces": null
+  },
+  "Belch": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "120",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Cross Poison": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Gunk Shot": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Poison Fang": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "Toxic: 50 → 20%",
+    "replaces": null
+  },
+  "Poison Sting": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Physical",
+    "old": {
+      "pp": "35",
+      "pow": "15",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "35",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Poison Tail": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "50",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sludge": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sludge Wave": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "95",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Smog": {
+    "section": "Offensive Moves",
+    "type": "Poison",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "30",
+      "acc": "70"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "40",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dream Eater": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "100",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Removed: Requires Sleep\nNew: Power boosted by 50% against Sleeping targets.",
+    "replaces": null
+  },
+  "Heart Stamp": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "95",
+      "acc": "100"
+    },
+    "misc": "Category: Physical → Special\nFlinch: 30 → 10%",
+    "replaces": null
+  },
+  "Hyperspace Hole": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "80",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "95",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Luster Purge": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mist Ball": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Psychic": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Removed: SpD Drop\nFatigue: 0 → 10%",
+    "replaces": null
+  },
+  "Psycho Boost": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "140",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Psycho Cut": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "70",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Stored Power": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "20",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Synchronoise": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "120",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "Targets: All Adjacent → All Adjacent Foes\nRemoved: Only damages targets if they share a type with the user.\nNew: Fatigues targets that share a type with the user.",
+    "replaces": null
+  },
+  "Zen Headbutt": {
+    "section": "Offensive Moves",
+    "type": "Psychic",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "Flinch: 20 → 10%\nFatigue: 0 → 10%",
+    "replaces": null
+  },
+  "Ancient Power": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": "Removed: Omniboost\nDef & SpD Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Diamond Storm": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "95",
+      "acc": "100"
+    },
+    "misc": "Category: Physical → Special\nDef Raise: 50 → 100%",
+    "replaces": null
+  },
+  "Head Smash": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "120",
+      "acc": "100"
+    },
+    "misc": "Recoil: 50 → 33%",
+    "replaces": null
+  },
+  "Power Gem": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "misc": "SpD Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Rock Blast": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "25",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "22",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Slide": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Tomb": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "60",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Wrecker": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Stone Edge": {
+    "section": "Offensive Moves",
+    "type": "Rock",
+    "category": "Physical",
+    "old": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "100",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Gear Grind": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "50",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Iron Tail": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "100",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "100",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Metal Claw": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "35",
+      "pow": "50",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "35",
+      "pow": "50",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Meteor Mash": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mirror Shot": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nAtk & SpA Drop: 0 → 10%",
+    "replaces": null
+  },
+  "Steel Wing": {
+    "section": "Offensive Moves",
+    "type": "Steel",
+    "category": "Physical",
+    "old": {
+      "pp": "25",
+      "pow": "70",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Aqua Tail": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Bubble Beam": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "65",
+      "acc": "100"
+    },
+    "misc": "Speed Drop: 10 → 30%",
+    "replaces": null
+  },
+  "Crabhammer": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "100",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "130",
+      "acc": "100"
+    },
+    "misc": "Priority: 0 → -1",
+    "replaces": null
+  },
+  "Dive": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Confusion: 0 → 20%",
+    "replaces": null
+  },
+  "Hydro Cannon": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "150",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "160",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hydro Pump": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Muddy Water": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "90",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nSpeed Drop: 0 → 20%",
+    "replaces": null
+  },
+  "Octazooka": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "10",
+      "pow": "65",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": "Removed: Acc Drop\nNew: Bypasses Protect & Removes Protection Moves",
+    "replaces": null
+  },
+  "Razor Shell": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "10",
+      "pow": "75",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "70",
+      "acc": "100"
+    },
+    "misc": "Def Drop: 50 → 100%",
+    "replaces": null
+  },
+  "Steam Eruption": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "110",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Waterfall": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "15",
+      "pow": "80",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "85",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Water Pulse": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "20",
+      "pow": "60",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "15",
+      "pow": "75",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Water Shuriken": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Physical",
+    "old": {
+      "pp": "20",
+      "pow": "15",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": "Category: Physical → Special\nHit Count: 2-5 → 3",
+    "replaces": null
+  },
+  "Whirlpool": {
+    "section": "Offensive Moves",
+    "type": "Water",
+    "category": "Special",
+    "old": {
+      "pp": "15",
+      "pow": "35",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "20",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Defend Order": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Heal Order": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Powder": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Quiver Dance": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rage Powder": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sticky Web": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "String Shot": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "95"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tail Glow": {
+    "section": "Status Moves",
+    "type": "Bug",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "1",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dark Void": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "80"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "80"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Fake Tears": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Flatter": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hone Claws": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Nasty Plot": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Parting Shot": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Taunt": {
+    "section": "Status Moves",
+    "type": "Dark",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Dragon Dance": {
+    "section": "Status Moves",
+    "type": "Dragon",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Charge": {
+    "section": "Status Moves",
+    "type": "Electric",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Eerie Impulse": {
+    "section": "Status Moves",
+    "type": "Electric",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Electric Terrain": {
+    "section": "Status Moves",
+    "type": "Electric",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Magnet Rise": {
+    "section": "Status Moves",
+    "type": "Electric",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Thunder Wave": {
+    "section": "Status Moves",
+    "type": "Electric",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "New: Can't miss if used by an Electric-type.",
+    "replaces": null
+  },
+  "Aromatic Mist": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Baby-Doll Eyes": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Charm": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Crafty Shield": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Geomancy": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "1",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Misty Terrain": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Moonlight": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sweet Kiss": {
+    "section": "Status Moves",
+    "type": "Fairy",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "New: Can't miss if used by a Fairy-type.",
+    "replaces": null
+  },
+  "Bulk Up": {
+    "section": "Status Moves",
+    "type": "Fighting",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Detect": {
+    "section": "Status Moves",
+    "type": "Fighting",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mat Block": {
+    "section": "Status Moves",
+    "type": "Fighting",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Quick Guard": {
+    "section": "Status Moves",
+    "type": "Fighting",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sunny Day": {
+    "section": "Status Moves",
+    "type": "Fire",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Will-O-Wisp": {
+    "section": "Status Moves",
+    "type": "Fire",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "New: Can't miss if used by a Fire-type.",
+    "replaces": null
+  },
+  "Defog": {
+    "section": "Status Moves",
+    "type": "Flying",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Feather Dance": {
+    "section": "Status Moves",
+    "type": "Flying",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Roost": {
+    "section": "Status Moves",
+    "type": "Flying",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tailwind": {
+    "section": "Status Moves",
+    "type": "Flying",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Confuse Ray": {
+    "section": "Status Moves",
+    "type": "Ghost",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "New: Can't miss if used by a Ghost-type.",
+    "replaces": null
+  },
+  "Curse": {
+    "section": "Status Moves",
+    "type": "Ghost",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Destiny Bond": {
+    "section": "Status Moves",
+    "type": "Ghost",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Aromatherapy": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Cotton Guard": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "1",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Cotton Spore": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Grass Whistle": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "55"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "85"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Grassy Terrain": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Ingrain": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "Heal: 6.25 → 8.33%",
+    "replaces": null
+  },
+  "Leech Seed": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": "New: Can't miss if used by a Grass-type.",
+    "replaces": null
+  },
+  "Sleep Powder": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "80"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Spiky Shield": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "New: Now only protects against Physical and Special moves.",
+    "replaces": null
+  },
+  "Spore": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Stun Spore": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Synthesis": {
+    "section": "Status Moves",
+    "type": "Grass",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Spikes": {
+    "section": "Status Moves",
+    "type": "Ground",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hail": {
+    "section": "Status Moves",
+    "type": "Ice",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Haze": {
+    "section": "Status Moves",
+    "type": "Ice",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Mist": {
+    "section": "Status Moves",
+    "type": "Ice",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Acupressure": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "New: Can no longer raise Accuracy or Evasion.",
+    "replaces": null
+  },
+  "Attract": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Baton Pass": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Belly Drum": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Captivate": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Confide": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Defense Curl": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Disable": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Encore": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "1",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Endure": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Focus Energy": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Follow Me": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Glare": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Growl": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Growth": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Harden": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Heal Bell": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Helping Hand": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Howl": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Leer": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Lovely Kiss": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "85"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Milk Drink": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Morning Sun": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Noble Roar": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Pain Split": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Perish Song": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Play Nice": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Protect": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Recover": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Recycle": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Refresh": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Roar": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Safeguard": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "25",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Scary Face": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Screech": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sharpen": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Shell Smash": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sing": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "55"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "75"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Slack Off": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sleep Talk": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "New: Can no longer call Rest.",
+    "replaces": null
+  },
+  "Soft-Boiled": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Stockpile": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Substitute": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Supersonic": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "55"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "80"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Swagger": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Swords Dance": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tail Whip": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "8",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Teeter Dance": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Tickle": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Whirlwind": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Wish": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Work Up": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Yawn": {
+    "section": "Status Moves",
+    "type": "Normal",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Acid Armor": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Coil": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Poison Gas": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Poison Powder": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "35",
+      "pow": "-",
+      "acc": "75"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Toxic": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "90"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "90"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Toxic Spikes": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "4",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Venom Drench": {
+    "section": "Status Moves",
+    "type": "Poison",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": "New: Always applies -Atk/-SpA\nNew: Additionally applies -Spe if the target is poisoned.",
+    "replaces": null
+  },
+  "Agility": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Ally Switch": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Amnesia": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Barrier": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Calm Mind": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Cosmic Power": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Heal Block": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Heal Pulse": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Hypnosis": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "60"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "75"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Light Screen": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Magic Coat": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Magic Room": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Meditate": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Psycho Shift": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "100"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Reflect": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "30",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rest": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Teleport": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "Priority: 0 → -6",
+    "replaces": null
+  },
+  "Trick Room": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Wonder Room": {
+    "section": "Status Moves",
+    "type": "Psychic",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Rock Polish": {
+    "section": "Status Moves",
+    "type": "Rock",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Sandstorm": {
+    "section": "Status Moves",
+    "type": "Rock",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Stealth Rock": {
+    "section": "Status Moves",
+    "type": "Rock",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Wide Guard": {
+    "section": "Status Moves",
+    "type": "Rock",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Autotomize": {
+    "section": "Status Moves",
+    "type": "Steel",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Iron Defense": {
+    "section": "Status Moves",
+    "type": "Steel",
+    "category": "Status",
+    "old": {
+      "pp": "15",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "King's Shield": {
+    "section": "Status Moves",
+    "type": "Steel",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Metal Sound": {
+    "section": "Status Moves",
+    "type": "Steel",
+    "category": "Status",
+    "old": {
+      "pp": "40",
+      "pow": "-",
+      "acc": "85"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "100"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Shift Gear": {
+    "section": "Status Moves",
+    "type": "Steel",
+    "category": "Status",
+    "old": {
+      "pp": "10",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "2",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  },
+  "Aqua Ring": {
+    "section": "Status Moves",
+    "type": "Water",
+    "category": "Status",
+    "old": {
+      "pp": "20",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": "Heal: 6.25 → 8.33%",
+    "replaces": null
+  },
+  "Rain Dance": {
+    "section": "Status Moves",
+    "type": "Water",
+    "category": "Status",
+    "old": {
+      "pp": "5",
+      "pow": "-",
+      "acc": "-"
+    },
+    "new": {
+      "pp": "3",
+      "pow": "-",
+      "acc": "-"
+    },
+    "misc": null,
+    "replaces": null
+  }
+}
